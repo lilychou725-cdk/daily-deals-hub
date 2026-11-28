@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-11-28T08:19:57Z",
+  "updatedAt": "2026-11-28T20:30:05Z",
   "total": 28,
   "sources": [
     {
@@ -270,7 +270,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.34051",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34051",
       "githubUrl": null,
-      "upvotes": 129,
+      "upvotes": 135,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -289,7 +289,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.34232",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34232",
       "githubUrl": "https://github.com/OS-Copilot/OS-Omni",
-      "upvotes": 107,
+      "upvotes": 114,
       "readTime": null,
       "tags": [
         "computer-using agents",
@@ -311,7 +311,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.34813",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34813",
       "githubUrl": null,
-      "upvotes": 61,
+      "upvotes": 63,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -330,7 +330,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.31619",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.31619",
       "githubUrl": "https://github.com/therealram18/vernier",
-      "upvotes": 58,
+      "upvotes": 59,
       "readTime": null,
       "tags": [
         "foundation model",
@@ -393,7 +393,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.34290",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34290",
       "githubUrl": "https://github.com/ghost233lism/StateWeaver",
-      "upvotes": 27,
+      "upvotes": 28,
       "readTime": null,
       "tags": [
         "video foundation models",
@@ -437,9 +437,31 @@
       "arxivUrl": "https://arxiv.org/abs/2611.34852",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34852",
       "githubUrl": "https://github.com/ZJU-REAL/DRBenchPro",
-      "upvotes": 24,
+      "upvotes": 25,
       "readTime": null,
       "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-11-24T19:00:00Z"
+    },
+    {
+      "id": "hf-2611.34693",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
+      "summary": "A fine-grained speculative streaming framework prepares action-conditioned video futures during playback to reduce input-to-display latency in interactive world models while sustaining real-time generation.",
+      "url": "https://huggingface.co/papers/2611.34693",
+      "arxivId": "2611.34693",
+      "arxivUrl": "https://arxiv.org/abs/2611.34693",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34693",
+      "githubUrl": "https://github.com/showlab/ShowNow",
+      "upvotes": 22,
+      "readTime": null,
+      "tags": [
+        "interactive world models",
+        "video generation",
+        "speculative streaming",
         "开源代码"
       ],
       "publishedAt": "2026-11-24T19:00:00Z"
@@ -467,28 +489,6 @@
       "publishedAt": "2026-11-23T19:00:00Z"
     },
     {
-      "id": "hf-2611.34693",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
-      "summary": "A fine-grained speculative streaming framework prepares action-conditioned video futures during playback to reduce input-to-display latency in interactive world models while sustaining real-time generation.",
-      "url": "https://huggingface.co/papers/2611.34693",
-      "arxivId": "2611.34693",
-      "arxivUrl": "https://arxiv.org/abs/2611.34693",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34693",
-      "githubUrl": "https://github.com/showlab/ShowNow",
-      "upvotes": 21,
-      "readTime": null,
-      "tags": [
-        "interactive world models",
-        "video generation",
-        "speculative streaming",
-        "开源代码"
-      ],
-      "publishedAt": "2026-11-24T19:00:00Z"
-    },
-    {
       "id": "hf-2611.33579",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -500,7 +500,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.33579",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.33579",
       "githubUrl": "https://github.com/wongyun-yu/DexEngine",
-      "upvotes": 19,
+      "upvotes": 20,
       "readTime": null,
       "tags": [
         "开源代码"
