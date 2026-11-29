@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-11-29T07:52:42Z",
+  "updatedAt": "2026-11-29T20:49:47Z",
   "total": 28,
   "sources": [
     {
@@ -270,7 +270,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.34051",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34051",
       "githubUrl": null,
-      "upvotes": 137,
+      "upvotes": 140,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -289,7 +289,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.34232",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34232",
       "githubUrl": "https://github.com/OS-Copilot/OS-Omni",
-      "upvotes": 115,
+      "upvotes": 116,
       "readTime": null,
       "tags": [
         "computer-using agents",
@@ -311,7 +311,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.34813",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34813",
       "githubUrl": null,
-      "upvotes": 65,
+      "upvotes": 70,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -404,6 +404,25 @@
       "publishedAt": "2026-11-24T19:00:00Z"
     },
     {
+      "id": "hf-2611.34852",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+      "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a rep…",
+      "url": "https://huggingface.co/papers/2611.34852",
+      "arxivId": "2611.34852",
+      "arxivUrl": "https://arxiv.org/abs/2611.34852",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34852",
+      "githubUrl": "https://github.com/ZJU-REAL/DRBenchPro",
+      "upvotes": 28,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-11-24T19:00:00Z"
+    },
+    {
       "id": "hf-2611.31237",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -426,20 +445,23 @@
       "publishedAt": "2026-11-22T19:00:00Z"
     },
     {
-      "id": "hf-2611.34852",
+      "id": "hf-2611.34693",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-      "summary": "Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but lack a dedicated knowledge-centric evaluation of which research directions a rep…",
-      "url": "https://huggingface.co/papers/2611.34852",
-      "arxivId": "2611.34852",
-      "arxivUrl": "https://arxiv.org/abs/2611.34852",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34852",
-      "githubUrl": "https://github.com/ZJU-REAL/DRBenchPro",
-      "upvotes": 26,
+      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
+      "summary": "A fine-grained speculative streaming framework prepares action-conditioned video futures during playback to reduce input-to-display latency in interactive world models while sustaining real-time generation.",
+      "url": "https://huggingface.co/papers/2611.34693",
+      "arxivId": "2611.34693",
+      "arxivUrl": "https://arxiv.org/abs/2611.34693",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34693",
+      "githubUrl": "https://github.com/showlab/ShowNow",
+      "upvotes": 24,
       "readTime": null,
       "tags": [
+        "interactive world models",
+        "video generation",
+        "speculative streaming",
         "开源代码"
       ],
       "publishedAt": "2026-11-24T19:00:00Z"
@@ -456,7 +478,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.33457",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.33457",
       "githubUrl": "https://github.com/showlab/Play2Evolve",
-      "upvotes": 23,
+      "upvotes": 24,
       "readTime": null,
       "tags": [
         "coding agents",
@@ -465,28 +487,6 @@
         "开源代码"
       ],
       "publishedAt": "2026-11-23T19:00:00Z"
-    },
-    {
-      "id": "hf-2611.34693",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
-      "summary": "A fine-grained speculative streaming framework prepares action-conditioned video futures during playback to reduce input-to-display latency in interactive world models while sustaining real-time generation.",
-      "url": "https://huggingface.co/papers/2611.34693",
-      "arxivId": "2611.34693",
-      "arxivUrl": "https://arxiv.org/abs/2611.34693",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34693",
-      "githubUrl": "https://github.com/showlab/ShowNow",
-      "upvotes": 22,
-      "readTime": null,
-      "tags": [
-        "interactive world models",
-        "video generation",
-        "speculative streaming",
-        "开源代码"
-      ],
-      "publishedAt": "2026-11-24T19:00:00Z"
     },
     {
       "id": "hf-2611.33579",
