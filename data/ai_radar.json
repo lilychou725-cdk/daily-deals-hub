@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-11-28T20:30:05Z",
+  "updatedAt": "2026-11-29T07:52:42Z",
   "total": 28,
   "sources": [
     {
@@ -270,7 +270,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.34051",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34051",
       "githubUrl": null,
-      "upvotes": 135,
+      "upvotes": 137,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -289,7 +289,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.34232",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34232",
       "githubUrl": "https://github.com/OS-Copilot/OS-Omni",
-      "upvotes": 114,
+      "upvotes": 115,
       "readTime": null,
       "tags": [
         "computer-using agents",
@@ -311,7 +311,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.34813",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34813",
       "githubUrl": null,
-      "upvotes": 63,
+      "upvotes": 65,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -330,7 +330,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.31619",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.31619",
       "githubUrl": "https://github.com/therealram18/vernier",
-      "upvotes": 59,
+      "upvotes": 60,
       "readTime": null,
       "tags": [
         "foundation model",
@@ -352,7 +352,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.34457",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34457",
       "githubUrl": "https://github.com/2kxx/ProxyGenBench",
-      "upvotes": 36,
+      "upvotes": 37,
       "readTime": null,
       "tags": [
         "video generators",
@@ -393,7 +393,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.34290",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34290",
       "githubUrl": "https://github.com/ghost233lism/StateWeaver",
-      "upvotes": 28,
+      "upvotes": 29,
       "readTime": null,
       "tags": [
         "video foundation models",
@@ -437,12 +437,34 @@
       "arxivUrl": "https://arxiv.org/abs/2611.34852",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.34852",
       "githubUrl": "https://github.com/ZJU-REAL/DRBenchPro",
-      "upvotes": 25,
+      "upvotes": 26,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-11-24T19:00:00Z"
+    },
+    {
+      "id": "hf-2611.33457",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Playfulness as Feedback for Agentic Game Development",
+      "summary": "Play2Evolve uses AI agents to iteratively playtest, diagnose, and improve generated games through initialization, refinement, and evolution stages, enhancing functionality, visuals, and gameplay quality.",
+      "url": "https://huggingface.co/papers/2611.33457",
+      "arxivId": "2611.33457",
+      "arxivUrl": "https://arxiv.org/abs/2611.33457",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.33457",
+      "githubUrl": "https://github.com/showlab/Play2Evolve",
+      "upvotes": 23,
+      "readTime": null,
+      "tags": [
+        "coding agents",
+        "recursive game development framework",
+        "video generation model",
+        "开源代码"
+      ],
+      "publishedAt": "2026-11-23T19:00:00Z"
     },
     {
       "id": "hf-2611.34693",
@@ -465,28 +487,6 @@
         "开源代码"
       ],
       "publishedAt": "2026-11-24T19:00:00Z"
-    },
-    {
-      "id": "hf-2611.33457",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Playfulness as Feedback for Agentic Game Development",
-      "summary": "Play2Evolve uses AI agents to iteratively playtest, diagnose, and improve generated games through initialization, refinement, and evolution stages, enhancing functionality, visuals, and gameplay quality.",
-      "url": "https://huggingface.co/papers/2611.33457",
-      "arxivId": "2611.33457",
-      "arxivUrl": "https://arxiv.org/abs/2611.33457",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.33457",
-      "githubUrl": "https://github.com/showlab/Play2Evolve",
-      "upvotes": 22,
-      "readTime": null,
-      "tags": [
-        "coding agents",
-        "recursive game development framework",
-        "video generation model",
-        "开源代码"
-      ],
-      "publishedAt": "2026-11-23T19:00:00Z"
     },
     {
       "id": "hf-2611.33579",
