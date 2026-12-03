@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-02T11:12:57Z",
-  "total": 20,
+  "updatedAt": "2026-12-03T15:16:05Z",
+  "total": 28,
   "sources": [
     {
       "id": "ai_news",
@@ -27,9 +27,9 @@
     {
       "id": "arxiv_ai",
       "name": "arXiv cs.AI 最新",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "count": 8,
+      "error": null
     }
   ],
   "benchmarks": [
@@ -90,6 +90,27 @@
     }
   ],
   "items": [
+    {
+      "id": "ainews-7a83223e0e",
+      "section": "briefings",
+      "sourceId": "ai_news",
+      "sourceName": "AI News",
+      "title": "NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": "31 min read",
+      "tags": [
+        "AI日报",
+        "社区一手动态",
+        "31 min read"
+      ],
+      "publishedAt": "2026-12-03T06:03:43Z"
+    },
     {
       "id": "ainews-b0bd07ea6e",
       "section": "briefings",
@@ -238,273 +259,413 @@
       "publishedAt": "2026-11-21T05:02:13Z"
     },
     {
-      "id": "ainews-cae2fd7a9c",
-      "section": "briefings",
-      "sourceId": "ai_news",
-      "sourceName": "AI News",
-      "title": "Anthropic successfully completes largest IPO in history, valued at $1.5T",
-      "summary": "November 19, 2026 — ANT went from $83 at pricing to $111.50 at the open and $97.17 at the close. Plus, Google opens Genie 4 to developers.",
-      "url": "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
+      "id": "hf-2612.04362",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world emb…",
+      "url": "https://huggingface.co/papers/2612.04362",
+      "arxivId": "2612.04362",
+      "arxivUrl": "https://arxiv.org/abs/2612.04362",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04362",
+      "githubUrl": "https://github.com/MirroS-Lab/EmbodiVerse",
+      "upvotes": 131,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-01T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.03216",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+      "summary": "Beers is an end-to-end unified multimodal model that preserves a pretrained vision-language model's visual encoder and language backbone to share computation across understanding, generation, and editing, using a dimension bottleneck and progressive training to achieve strong ge…",
+      "url": "https://huggingface.co/papers/2612.03216",
+      "arxivId": "2612.03216",
+      "arxivUrl": "https://arxiv.org/abs/2612.03216",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.03216",
+      "githubUrl": "https://github.com/ernie-research/Beers",
+      "upvotes": 84,
+      "readTime": null,
+      "tags": [
+        "Vision-Language Models (VLMs)",
+        "Unified Multimodal Models (UMMs)",
+        "diffusion backbones",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-01T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.04349",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+      "summary": "Quartet4D improves 4D question answering in multimodal large language models by constructing and using question-aligned relative trajectories instead of world coordinate trajectories.",
+      "url": "https://huggingface.co/papers/2612.04349",
+      "arxivId": "2612.04349",
+      "arxivUrl": "https://arxiv.org/abs/2612.04349",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04349",
+      "githubUrl": "https://github.com/cvlab-kaist/Quartet4D",
+      "upvotes": 58,
+      "readTime": null,
+      "tags": [
+        "multimodal large language models",
+        "MLLMs",
+        "3D trajectories",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-01T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.03900",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+      "summary": "DiffusionPOND is an online reinforcement learning framework that trains few-step generative models by matching rollout distributions using black-box rewards, removing reliance on pretrained teachers, reward gradients, or explicit likelihoods.",
+      "url": "https://huggingface.co/papers/2612.03900",
+      "arxivId": "2612.03900",
+      "arxivUrl": "https://arxiv.org/abs/2612.03900",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.03900",
+      "githubUrl": "https://github.com/Tencent-TEXCH/DiffusionPOND",
+      "upvotes": 57,
+      "readTime": null,
+      "tags": [
+        "reinforcement learning",
+        "few-step generators",
+        "rollout cost",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-01T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.04359",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+      "summary": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-…",
+      "url": "https://huggingface.co/papers/2612.04359",
+      "arxivId": "2612.04359",
+      "arxivUrl": "https://arxiv.org/abs/2612.04359",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04359",
+      "githubUrl": "https://github.com/cvlab-kaist/WAMderer",
+      "upvotes": 39,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-01T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.04169",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+      "summary": "DriveBlox is a driving video diffusion model conditioned on a code-defined blocks world that enables precise instance and ego-motion control and long-rollout consistency through instance-level KV caching.",
+      "url": "https://huggingface.co/papers/2612.04169",
+      "arxivId": "2612.04169",
+      "arxivUrl": "https://arxiv.org/abs/2612.04169",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04169",
+      "githubUrl": "https://github.com/minseop-kwak/DriveBlox",
+      "upvotes": 39,
+      "readTime": null,
+      "tags": [
+        "video generative models",
+        "driving video diffusion model",
+        "diffusion model",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-01T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.02018",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+      "summary": "A benchmark with three proxy levels evaluates how code agents and omni-reference video models interact in agentic 3D previsualization for controllable video generation.",
+      "url": "https://huggingface.co/papers/2612.02018",
+      "arxivId": "2612.02018",
+      "arxivUrl": "https://arxiv.org/abs/2612.02018",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.02018",
+      "githubUrl": "https://github.com/PrevisWorld/PrevisWorld",
+      "upvotes": 33,
+      "readTime": null,
+      "tags": [
+        "agentic 3D previsualization",
+        "code agents",
+        "omni-reference video models",
+        "开源代码"
+      ],
+      "publishedAt": "2026-11-30T19:00:00Z"
+    },
+    {
+      "id": "hf-2611.36706",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+      "summary": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typi…",
+      "url": "https://huggingface.co/papers/2611.36706",
+      "arxivId": "2611.36706",
+      "arxivUrl": "https://arxiv.org/abs/2611.36706",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.36706",
       "githubUrl": null,
-      "upvotes": null,
-      "readTime": "29 min read",
-      "tags": [
-        "AI日报",
-        "社区一手动态",
-        "29 min read"
-      ],
-      "publishedAt": "2026-11-20T07:12:24Z"
-    },
-    {
-      "id": "hf-2612.02428",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
-      "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through…",
-      "url": "https://huggingface.co/papers/2612.02428",
-      "arxivId": "2612.02428",
-      "arxivUrl": "https://arxiv.org/abs/2612.02428",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.02428",
-      "githubUrl": "https://github.com/GenRender-Hub/Awesome-Generative-Renderers",
-      "upvotes": 108,
+      "upvotes": 29,
       "readTime": null,
       "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-11-30T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.02442",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "summary": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.",
-      "url": "https://huggingface.co/papers/2612.02442",
-      "arxivId": "2612.02442",
-      "arxivUrl": "https://arxiv.org/abs/2612.02442",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.02442",
-      "githubUrl": "https://github.com/microsoft/FreeHand",
-      "upvotes": 90,
-      "readTime": null,
-      "tags": [
-        "agent harnesses",
-        "frontier models",
-        "threshold compaction",
-        "开源代码"
-      ],
-      "publishedAt": "2026-11-30T19:00:00Z"
-    },
-    {
-      "id": "hf-2611.41901",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-      "summary": "A framework organizes environment evolution around traceable training targets to enable data-centric recursive self-improvement for tool-using agents, improving target model performance on several benchmarks.",
-      "url": "https://huggingface.co/papers/2611.41901",
-      "arxivId": "2611.41901",
-      "arxivUrl": "https://arxiv.org/abs/2611.41901",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.41901",
-      "githubUrl": "https://github.com/microsoft/EnvOpt",
-      "upvotes": 60,
-      "readTime": null,
-      "tags": [
-        "data-centric recursive self-improvement",
-        "RSI",
-        "tool-using agents",
-        "开源代码"
-      ],
-      "publishedAt": "2026-11-29T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.02356",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
-      "summary": "Sage-Med-Harness assembles and verifies reusable medical AI agents from a standardized component ecosystem and relation graph, enabling strong performance on viral genomics and pathology tasks.",
-      "url": "https://huggingface.co/papers/2612.02356",
-      "arxivId": "2612.02356",
-      "arxivUrl": "https://arxiv.org/abs/2612.02356",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.02356",
-      "githubUrl": "https://github.com/uni-medical/Sage-Med-Harness",
-      "upvotes": 55,
-      "readTime": null,
-      "tags": [
-        "medical agents",
-        "component ecosystem",
-        "harness composer",
-        "开源代码"
-      ],
-      "publishedAt": "2026-11-30T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.02084",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
-      "summary": "Sage-Interaction is an interaction omni-model that supports real-time full-duplex conversation while asynchronously delegating longer tasks to a backend, trained with a role-playing multi-agent system and asymmetric audio-video supervision.",
-      "url": "https://huggingface.co/papers/2612.02084",
-      "arxivId": "2612.02084",
-      "arxivUrl": "https://arxiv.org/abs/2612.02084",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.02084",
-      "githubUrl": "https://github.com/InternLM/Sage-Interaction",
-      "upvotes": 52,
-      "readTime": null,
-      "tags": [
-        "interaction omni-model",
-        "full-duplex communication",
-        "agentic task delegation",
-        "开源代码"
-      ],
-      "publishedAt": "2026-11-30T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.02431",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
-      "summary": "EvalOpt evolves task evaluators from human feedback with fixed base-model weights, using disagreement-based preference mining and depth-first search to better align evaluations with human preferences on open-ended outputs.",
-      "url": "https://huggingface.co/papers/2612.02431",
-      "arxivId": "2612.02431",
-      "arxivUrl": "https://arxiv.org/abs/2612.02431",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.02431",
-      "githubUrl": "https://github.com/microsoft/EvalOpt",
-      "upvotes": 48,
-      "readTime": null,
-      "tags": [
-        "open-ended tasks",
-        "model-based evaluators",
-        "human preferences",
-        "开源代码"
-      ],
-      "publishedAt": "2026-11-30T19:00:00Z"
-    },
-    {
-      "id": "hf-2611.39353",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
-      "summary": "Visual latent reasoning uses continuous hidden states as intermediate representations and has shown promising gains on multimodal tasks. However, existing systems rely on untested assumptions about where latent states should be extracted, whether they need to change across steps…",
-      "url": "https://huggingface.co/papers/2611.39353",
-      "arxivId": "2611.39353",
-      "arxivUrl": "https://arxiv.org/abs/2611.39353",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.39353",
-      "githubUrl": "https://github.com/Sammy20207109/LIFE-VLR",
-      "upvotes": 32,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-11-28T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.02452",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
-      "summary": "A reinforcement learning post-training framework with spatial and long-horizon consistency rewards improves interactive video world models' scene preservation across viewpoint changes and revisits, supported by new benchmarks.",
-      "url": "https://huggingface.co/papers/2612.02452",
-      "arxivId": "2612.02452",
-      "arxivUrl": "https://arxiv.org/abs/2612.02452",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.02452",
-      "githubUrl": null,
-      "upvotes": 30,
-      "readTime": null,
-      "tags": [
-        "interactive video world models",
-        "reinforcement learning post-training",
-        "spatial consistency"
-      ],
-      "publishedAt": "2026-11-30T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.02077",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
-      "summary": "World action models (WAMs) typically leverage pretrained video generation backbones to couple robot action prediction with future visual dynamics modeling, enabling policies to anticipate how the environment may evolve. Although WAMs differ in how predicted futures are used at i…",
-      "url": "https://huggingface.co/papers/2612.02077",
-      "arxivId": "2612.02077",
-      "arxivUrl": "https://arxiv.org/abs/2612.02077",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.02077",
-      "githubUrl": "https://github.com/Lexie-YU/LeanWAM",
-      "upvotes": 25,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-11-30T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.02403",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
-      "summary": "DominoPlanner composes code tools into executable plans and routes verified controls into frozen video generators, using supervised finetuning and reinforcement learning to improve physically grounded video generation and causal consistency.",
-      "url": "https://huggingface.co/papers/2612.02403",
-      "arxivId": "2612.02403",
-      "arxivUrl": "https://arxiv.org/abs/2612.02403",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.02403",
-      "githubUrl": "https://github.com/inFaaa/DominoPlanner",
-      "upvotes": 21,
-      "readTime": null,
-      "tags": [
-        "physically grounded video generation",
-        "code tool composition",
-        "executable plans",
-        "开源代码"
-      ],
-      "publishedAt": "2026-11-30T19:00:00Z"
-    },
-    {
-      "id": "hf-2611.35688",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
-      "summary": "History-dependent embodied tasks require robots to remember past observations when choosing the next subgoal and target object. Once such a decision is made, a pretrained action policy can execute it from the current observation without retraining. The remaining challenge is to…",
-      "url": "https://huggingface.co/papers/2611.35688",
-      "arxivId": "2611.35688",
-      "arxivUrl": "https://arxiv.org/abs/2611.35688",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.35688",
-      "githubUrl": "https://github.com/jhq1234/MemJev",
-      "upvotes": 21,
-      "readTime": null,
-      "tags": [
-        "开源代码"
+        "热门论文"
       ],
       "publishedAt": "2026-11-25T19:00:00Z"
     },
     {
-      "id": "hf-2611.39488",
+      "id": "hf-2612.02632",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
-      "summary": "Instruction-guided image editors can perform requested edits while overlooking their physical consequences. In multi-turn editing, these consequences depend on states established by earlier edits, requiring both physical updates and state preservation. To this end, we propose DO…",
-      "url": "https://huggingface.co/papers/2611.39488",
-      "arxivId": "2611.39488",
-      "arxivUrl": "https://arxiv.org/abs/2611.39488",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.39488",
-      "githubUrl": "https://github.com/CMLab-Korea/arXiv-DOMINO",
-      "upvotes": 19,
+      "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
+      "summary": "Diffusion transformers (DiTs) dominate visual generation, yet they still rely on guidance to produce high-quality samples, which comes with its own drawbacks. We identify an overlooked bottleneck in the sampling process: each step computes rich internal features, yet consecutive…",
+      "url": "https://huggingface.co/papers/2612.02632",
+      "arxivId": "2612.02632",
+      "arxivUrl": "https://arxiv.org/abs/2612.02632",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.02632",
+      "githubUrl": "https://github.com/DanielGilo/fwdit",
+      "upvotes": 27,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
-      "publishedAt": "2026-11-28T19:00:00Z"
+      "publishedAt": "2026-11-30T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.01618",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+      "summary": "WeGen2 is a unified foundation model for multimodal creation that combines an asymmetrical Mixture-of-Transformer with progressive heterogeneous training to improve generation and editing across text, images, and context.",
+      "url": "https://huggingface.co/papers/2612.01618",
+      "arxivId": "2612.01618",
+      "arxivUrl": "https://arxiv.org/abs/2612.01618",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.01618",
+      "githubUrl": "https://github.com/WeChatCV/WeGen2",
+      "upvotes": 26,
+      "readTime": null,
+      "tags": [
+        "unified foundation model",
+        "multimodal creation",
+        "Asymmetrical Mixture-of-Transformer",
+        "开源代码"
+      ],
+      "publishedAt": "2026-11-30T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.04177",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "JeVLM: System 1.5 Made Easy for VLMs",
+      "summary": "A single frozen vision-language model can interleave fast intuitive decisions with deliberate chain-of-thought reasoning to match stronger reasoning methods while substantially reducing computation.",
+      "url": "https://huggingface.co/papers/2612.04177",
+      "arxivId": "2612.04177",
+      "arxivUrl": "https://arxiv.org/abs/2612.04177",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04177",
+      "githubUrl": "https://github.com/SuhZhang/JeVLM",
+      "upvotes": 19,
+      "readTime": null,
+      "tags": [
+        "System 1 models",
+        "System 2 models",
+        "vision-language models (VLMs)",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-01T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.00589",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "VERVE: Verified Visual Search",
+      "summary": "Recent visual search methods improve perception in high-resolution images, but these gains can come at a cost: reduced ability to recognize when no target satisfies the query (hallucination). We introduce Verified Visual Search (VERVE), a framework for measuring and mitigating t…",
+      "url": "https://huggingface.co/papers/2612.00589",
+      "arxivId": "2612.00589",
+      "arxivUrl": "https://arxiv.org/abs/2612.00589",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.00589",
+      "githubUrl": "https://github.com/ExplainableML/verve",
+      "upvotes": 17,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-11-30T19:00:00Z"
+    },
+    {
+      "id": "arxiv-2612.04357",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given…",
+      "url": "https://arxiv.org/abs/2612.04357",
+      "arxivId": "2612.04357",
+      "arxivUrl": "https://arxiv.org/abs/2612.04357",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04357",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-02T18:59:45Z"
+    },
+    {
+      "id": "arxiv-2612.04353",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+      "summary": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we…",
+      "url": "https://arxiv.org/abs/2612.04353",
+      "arxivId": "2612.04353",
+      "arxivUrl": "https://arxiv.org/abs/2612.04353",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04353",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-02T18:59:21Z"
+    },
+    {
+      "id": "arxiv-2612.04348",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+      "summary": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to…",
+      "url": "https://arxiv.org/abs/2612.04348",
+      "arxivId": "2612.04348",
+      "arxivUrl": "https://arxiv.org/abs/2612.04348",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04348",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-02T18:59:02Z"
+    },
+    {
+      "id": "arxiv-2612.04338",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongl…",
+      "url": "https://arxiv.org/abs/2612.04338",
+      "arxivId": "2612.04338",
+      "arxivUrl": "https://arxiv.org/abs/2612.04338",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04338",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-02T18:55:16Z"
+    },
+    {
+      "id": "arxiv-2612.04336",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "summary": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational soluti…",
+      "url": "https://arxiv.org/abs/2612.04336",
+      "arxivId": "2612.04336",
+      "arxivUrl": "https://arxiv.org/abs/2612.04336",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04336",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-02T18:54:53Z"
+    },
+    {
+      "id": "arxiv-2612.04328",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+      "summary": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of intended human or robot motions, we pr…",
+      "url": "https://arxiv.org/abs/2612.04328",
+      "arxivId": "2612.04328",
+      "arxivUrl": "https://arxiv.org/abs/2612.04328",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04328",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-02T18:50:23Z"
+    },
+    {
+      "id": "arxiv-2612.04327",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+      "summary": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear systems under metric temporal logic specifications remains challenging, due to the…",
+      "url": "https://arxiv.org/abs/2612.04327",
+      "arxivId": "2612.04327",
+      "arxivUrl": "https://arxiv.org/abs/2612.04327",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04327",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-02T18:49:55Z"
+    },
+    {
+      "id": "arxiv-2612.04324",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+      "summary": "Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affords many more, or the reverse. We formalise this as semantic coverage imbalance…",
+      "url": "https://arxiv.org/abs/2612.04324",
+      "arxivId": "2612.04324",
+      "arxivUrl": "https://arxiv.org/abs/2612.04324",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04324",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-02T18:48:04Z"
     }
   ]
 }
