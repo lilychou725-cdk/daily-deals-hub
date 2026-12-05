@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-04T13:28:36Z",
-  "total": 20,
+  "updatedAt": "2026-12-05T08:19:03Z",
+  "total": 28,
   "sources": [
     {
       "id": "ai_news",
@@ -27,9 +27,9 @@
     {
       "id": "arxiv_ai",
       "name": "arXiv cs.AI 最新",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Unknown Error"
+      "ok": true,
+      "count": 8,
+      "error": null
     }
   ],
   "benchmarks": [
@@ -90,6 +90,27 @@
     }
   ],
   "items": [
+    {
+      "id": "ainews-9b3b06ec47",
+      "section": "briefings",
+      "sourceId": "ai_news",
+      "sourceName": "AI News",
+      "title": "Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "summary": "December 4, 2026 — Is this loss?",
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": "25 min read",
+      "tags": [
+        "AI日报",
+        "社区一手动态",
+        "25 min read"
+      ],
+      "publishedAt": "2026-12-05T02:53:58Z"
+    },
     {
       "id": "ainews-06a27c97fa",
       "section": "briefings",
@@ -238,46 +259,6 @@
       "publishedAt": "2026-11-25T04:29:07Z"
     },
     {
-      "id": "ainews-7582e6965e",
-      "section": "briefings",
-      "sourceId": "ai_news",
-      "sourceName": "AI News",
-      "title": "Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
-      "summary": "November 23, 2026 — Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit.",
-      "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": "28 min read",
-      "tags": [
-        "AI日报",
-        "社区一手动态",
-        "28 min read"
-      ],
-      "publishedAt": "2026-11-24T04:14:16Z"
-    },
-    {
-      "id": "hf-2612.05086",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
-      "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a stre…",
-      "url": "https://huggingface.co/papers/2612.05086",
-      "arxivId": "2612.05086",
-      "arxivUrl": "https://arxiv.org/abs/2612.05086",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05086",
-      "githubUrl": "https://github.com/naver-ai/seoul-world-model-2",
-      "upvotes": 74,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-02T19:00:00Z"
-    },
-    {
       "id": "hf-2612.06322",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -289,31 +270,12 @@
       "arxivUrl": "https://arxiv.org/abs/2612.06322",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06322",
       "githubUrl": null,
-      "upvotes": 53,
+      "upvotes": 72,
       "readTime": null,
       "tags": [
         "AI agents",
         "test-time computation",
         "coding agent"
-      ],
-      "publishedAt": "2026-12-02T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.05163",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-      "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution fe…",
-      "url": "https://huggingface.co/papers/2612.05163",
-      "arxivId": "2612.05163",
-      "arxivUrl": "https://arxiv.org/abs/2612.05163",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05163",
-      "githubUrl": null,
-      "upvotes": 36,
-      "readTime": null,
-      "tags": [
-        "热门论文"
       ],
       "publishedAt": "2026-12-02T19:00:00Z"
     },
@@ -329,7 +291,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.05524",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05524",
       "githubUrl": null,
-      "upvotes": 35,
+      "upvotes": 44,
       "readTime": null,
       "tags": [
         "joint trajectory and distribution distillation",
@@ -339,46 +301,21 @@
       "publishedAt": "2026-12-02T19:00:00Z"
     },
     {
-      "id": "hf-2612.04357",
+      "id": "hf-2612.05163",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Grounded Policy Learning for Computer Use Agents",
-      "summary": "Grounded Policy Learning uses reinforcement learning with counterfactual screen pairs to make computer-use agents ground their actions in the current screen, improving task success and screen sensitivity.",
-      "url": "https://huggingface.co/papers/2612.04357",
-      "arxivId": "2612.04357",
-      "arxivUrl": "https://arxiv.org/abs/2612.04357",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04357",
-      "githubUrl": "https://github.com/yanghyeonseo/GPL",
-      "upvotes": 30,
+      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution fe…",
+      "url": "https://huggingface.co/papers/2612.05163",
+      "arxivId": "2612.05163",
+      "arxivUrl": "https://arxiv.org/abs/2612.05163",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05163",
+      "githubUrl": null,
+      "upvotes": 38,
       "readTime": null,
       "tags": [
-        "multi-modal large language models",
-        "computer use agents (CUAs)",
-        "imitation learning",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-01T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.05396",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
-      "summary": "A long-duration benchmark for interactive world models shows that sustained navigation control and spatial memory degrade over hour-long sessions, with many models losing turn direction and revisit success as intervals grow.",
-      "url": "https://huggingface.co/papers/2612.05396",
-      "arxivId": "2612.05396",
-      "arxivUrl": "https://arxiv.org/abs/2612.05396",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05396",
-      "githubUrl": "https://github.com/meituan-longcat/WBench-Long",
-      "upvotes": 29,
-      "readTime": null,
-      "tags": [
-        "interactive world models",
-        "first-person navigation",
-        "spatial memory",
-        "开源代码"
+        "热门论文"
       ],
       "publishedAt": "2026-12-02T19:00:00Z"
     },
@@ -394,7 +331,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.06137",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06137",
       "githubUrl": null,
-      "upvotes": 28,
+      "upvotes": 32,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -402,23 +339,23 @@
       "publishedAt": "2026-12-02T19:00:00Z"
     },
     {
-      "id": "hf-2612.05439",
+      "id": "hf-2612.06310",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
-      "summary": "A multi-view drone dataset and reinforcement learning framework enable active viewpoint selection to improve fine-grained vehicle recognition under limited observation budgets.",
-      "url": "https://huggingface.co/papers/2612.05439",
-      "arxivId": "2612.05439",
-      "arxivUrl": "https://arxiv.org/abs/2612.05439",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05439",
+      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+      "summary": "A training-free role-aware acceleration framework reduces computation for video editing by separately optimizing source and target token processing, improving quality-compute trade-offs up to 10x FLOPs reduction.",
+      "url": "https://huggingface.co/papers/2612.06310",
+      "arxivId": "2612.06310",
+      "arxivUrl": "https://arxiv.org/abs/2612.06310",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06310",
       "githubUrl": null,
-      "upvotes": 22,
+      "upvotes": 28,
       "readTime": null,
       "tags": [
-        "fine-grained vehicle recognition",
-        "multi-view dataset",
-        "reinforcement learning"
+        "video editing models",
+        "pretrained video generation models",
+        "source tokens"
       ],
       "publishedAt": "2026-12-02T19:00:00Z"
     },
@@ -453,12 +390,31 @@
       "arxivUrl": "https://arxiv.org/abs/2611.40817",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.40817",
       "githubUrl": "https://github.com/Skywalker-yqz/CodingDINO",
-      "upvotes": 18,
+      "upvotes": 21,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-11-29T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.05210",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+      "summary": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decoding reduces this cost by letting a cheap draft propose the chunk and the original…",
+      "url": "https://huggingface.co/papers/2612.05210",
+      "arxivId": "2612.05210",
+      "arxivUrl": "https://arxiv.org/abs/2612.05210",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05210",
+      "githubUrl": null,
+      "upvotes": 17,
+      "readTime": null,
+      "tags": [
+        "热门论文"
+      ],
+      "publishedAt": "2026-12-02T19:00:00Z"
     },
     {
       "id": "hf-2612.05233",
@@ -472,12 +428,31 @@
       "arxivUrl": "https://arxiv.org/abs/2612.05233",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05233",
       "githubUrl": "https://github.com/marco-garosi/CoBe",
-      "upvotes": 13,
+      "upvotes": 16,
       "readTime": null,
       "tags": [
         "continual learning",
         "multimodal large language models",
         "base model replacement",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-02T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.05501",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+      "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be sp…",
+      "url": "https://huggingface.co/papers/2612.05501",
+      "arxivId": "2612.05501",
+      "arxivUrl": "https://arxiv.org/abs/2612.05501",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05501",
+      "githubUrl": "https://github.com/RadGB/RadGB",
+      "upvotes": 13,
+      "readTime": null,
+      "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-02T19:00:00Z"
@@ -500,6 +475,185 @@
         "开源代码"
       ],
       "publishedAt": "2026-11-30T19:00:00Z"
+    },
+    {
+      "id": "hf-2611.41408",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+      "summary": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any question arrives, they consolidate the video into compresse…",
+      "url": "https://huggingface.co/papers/2611.41408",
+      "arxivId": "2611.41408",
+      "arxivUrl": "https://arxiv.org/abs/2611.41408",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.41408",
+      "githubUrl": "https://github.com/Shadow-Weave/PMM",
+      "upvotes": 12,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-11-29T19:00:00Z"
+    },
+    {
+      "id": "arxiv-2612.06318",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However,…",
+      "url": "https://arxiv.org/abs/2612.06318",
+      "arxivId": "2612.06318",
+      "arxivUrl": "https://arxiv.org/abs/2612.06318",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06318",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-03T18:59:52Z"
+    },
+    {
+      "id": "arxiv-2612.06312",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-s…",
+      "url": "https://arxiv.org/abs/2612.06312",
+      "arxivId": "2612.06312",
+      "arxivUrl": "https://arxiv.org/abs/2612.06312",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06312",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-03T18:59:23Z"
+    },
+    {
+      "id": "arxiv-2612.06308",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors…",
+      "url": "https://arxiv.org/abs/2612.06308",
+      "arxivId": "2612.06308",
+      "arxivUrl": "https://arxiv.org/abs/2612.06308",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06308",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-03T18:59:09Z"
+    },
+    {
+      "id": "arxiv-2612.06304",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+      "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extrac…",
+      "url": "https://arxiv.org/abs/2612.06304",
+      "arxivId": "2612.06304",
+      "arxivUrl": "https://arxiv.org/abs/2612.06304",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06304",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-03T18:59:00Z"
+    },
+    {
+      "id": "arxiv-2612.06302",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+      "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method…",
+      "url": "https://arxiv.org/abs/2612.06302",
+      "arxivId": "2612.06302",
+      "arxivUrl": "https://arxiv.org/abs/2612.06302",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06302",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-03T18:58:47Z"
+    },
+    {
+      "id": "arxiv-2612.06297",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+      "summary": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigat…",
+      "url": "https://arxiv.org/abs/2612.06297",
+      "arxivId": "2612.06297",
+      "arxivUrl": "https://arxiv.org/abs/2612.06297",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06297",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-03T18:57:03Z"
+    },
+    {
+      "id": "arxiv-2612.06293",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+      "summary": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip th…",
+      "url": "https://arxiv.org/abs/2612.06293",
+      "arxivId": "2612.06293",
+      "arxivUrl": "https://arxiv.org/abs/2612.06293",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06293",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-03T18:56:49Z"
+    },
+    {
+      "id": "arxiv-2612.06285",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "FireAnt: Efficient on-device agentic phone control",
+      "summary": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouche…",
+      "url": "https://arxiv.org/abs/2612.06285",
+      "arxivId": "2612.06285",
+      "arxivUrl": "https://arxiv.org/abs/2612.06285",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06285",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-03T18:54:57Z"
     }
   ]
 }
