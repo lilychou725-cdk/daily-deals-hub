@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-05T08:19:03Z",
+  "updatedAt": "2026-12-05T20:49:45Z",
   "total": 28,
   "sources": [
     {
@@ -270,7 +270,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.06322",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06322",
       "githubUrl": null,
-      "upvotes": 72,
+      "upvotes": 77,
       "readTime": null,
       "tags": [
         "AI agents",
@@ -291,7 +291,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.05524",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05524",
       "githubUrl": null,
-      "upvotes": 44,
+      "upvotes": 48,
       "readTime": null,
       "tags": [
         "joint trajectory and distribution distillation",
@@ -312,7 +312,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.05163",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05163",
       "githubUrl": null,
-      "upvotes": 38,
+      "upvotes": 39,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -331,7 +331,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.06137",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06137",
       "githubUrl": null,
-      "upvotes": 32,
+      "upvotes": 37,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -350,7 +350,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.06310",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06310",
       "githubUrl": null,
-      "upvotes": 28,
+      "upvotes": 32,
       "readTime": null,
       "tags": [
         "video editing models",
@@ -371,7 +371,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.05986",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05986",
       "githubUrl": null,
-      "upvotes": 21,
+      "upvotes": 23,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -409,7 +409,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.05210",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05210",
       "githubUrl": null,
-      "upvotes": 17,
+      "upvotes": 19,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -428,7 +428,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.05233",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05233",
       "githubUrl": "https://github.com/marco-garosi/CoBe",
-      "upvotes": 16,
+      "upvotes": 18,
       "readTime": null,
       "tags": [
         "continual learning",
@@ -450,7 +450,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.05501",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05501",
       "githubUrl": "https://github.com/RadGB/RadGB",
-      "upvotes": 13,
+      "upvotes": 15,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -458,23 +458,26 @@
       "publishedAt": "2026-12-02T19:00:00Z"
     },
     {
-      "id": "hf-2612.02332",
+      "id": "hf-2612.05810",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
-      "summary": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history with a multi-minute…",
-      "url": "https://huggingface.co/papers/2612.02332",
-      "arxivId": "2612.02332",
-      "arxivUrl": "https://arxiv.org/abs/2612.02332",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.02332",
-      "githubUrl": "https://github.com/LumineResearch/Lumine2",
-      "upvotes": 12,
+      "title": "Probabilistic Transformers for Generative Models",
+      "summary": "Probabilistic Transformers model each token as a Gaussian and propagate token-level uncertainty through pretrained Transformer blocks, enabling controlled visual generation and improving results.",
+      "url": "https://huggingface.co/papers/2612.05810",
+      "arxivId": "2612.05810",
+      "arxivUrl": "https://arxiv.org/abs/2612.05810",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05810",
+      "githubUrl": "https://github.com/Hleephilip/ProbFormer_public",
+      "upvotes": 13,
       "readTime": null,
       "tags": [
+        "Transformers",
+        "deterministic token representations",
+        "token-level uncertainty",
         "开源代码"
       ],
-      "publishedAt": "2026-11-30T19:00:00Z"
+      "publishedAt": "2026-12-02T19:00:00Z"
     },
     {
       "id": "hf-2611.41408",
@@ -488,7 +491,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.41408",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.41408",
       "githubUrl": "https://github.com/Shadow-Weave/PMM",
-      "upvotes": 12,
+      "upvotes": 13,
       "readTime": null,
       "tags": [
         "开源代码"
