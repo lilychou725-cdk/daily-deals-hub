@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-05T20:49:45Z",
+  "updatedAt": "2026-12-06T08:01:55Z",
   "total": 28,
   "sources": [
     {
@@ -291,7 +291,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.05524",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05524",
       "githubUrl": null,
-      "upvotes": 48,
+      "upvotes": 49,
       "readTime": null,
       "tags": [
         "joint trajectory and distribution distillation",
@@ -350,7 +350,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.06310",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06310",
       "githubUrl": null,
-      "upvotes": 32,
+      "upvotes": 34,
       "readTime": null,
       "tags": [
         "video editing models",
@@ -398,6 +398,28 @@
       "publishedAt": "2026-11-29T19:00:00Z"
     },
     {
+      "id": "hf-2612.05233",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+      "summary": "A continual learning method stores task-specific bequests of retrieved images, generated questions, and model answers so that a new base model can replace an old one without original data, retain skills, and outperform the unadapted model.",
+      "url": "https://huggingface.co/papers/2612.05233",
+      "arxivId": "2612.05233",
+      "arxivUrl": "https://arxiv.org/abs/2612.05233",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05233",
+      "githubUrl": "https://github.com/marco-garosi/CoBe",
+      "upvotes": 19,
+      "readTime": null,
+      "tags": [
+        "continual learning",
+        "multimodal large language models",
+        "base model replacement",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-02T19:00:00Z"
+    },
+    {
       "id": "hf-2612.05210",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -413,28 +435,6 @@
       "readTime": null,
       "tags": [
         "热门论文"
-      ],
-      "publishedAt": "2026-12-02T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.05233",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
-      "summary": "A continual learning method stores task-specific bequests of retrieved images, generated questions, and model answers so that a new base model can replace an old one without original data, retain skills, and outperform the unadapted model.",
-      "url": "https://huggingface.co/papers/2612.05233",
-      "arxivId": "2612.05233",
-      "arxivUrl": "https://arxiv.org/abs/2612.05233",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05233",
-      "githubUrl": "https://github.com/marco-garosi/CoBe",
-      "upvotes": 18,
-      "readTime": null,
-      "tags": [
-        "continual learning",
-        "multimodal large language models",
-        "base model replacement",
-        "开源代码"
       ],
       "publishedAt": "2026-12-02T19:00:00Z"
     },
