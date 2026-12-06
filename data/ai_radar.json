@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-06T08:01:55Z",
-  "total": 28,
+  "updatedAt": "2026-12-06T20:51:06Z",
+  "total": 32,
   "sources": [
     {
       "id": "ai_news",
@@ -13,9 +13,9 @@
     {
       "id": "the_batch",
       "name": "The Batch (DeepLearning.AI)",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "count": 4,
+      "error": null
     },
     {
       "id": "hf_papers",
@@ -259,6 +259,90 @@
       "publishedAt": "2026-11-25T04:29:07Z"
     },
     {
+      "id": "thebatch-issue-382",
+      "section": "briefings",
+      "sourceId": "the_batch",
+      "sourceName": "The Batch",
+      "title": "Issue #382｜Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
+      "summary": "We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building...",
+      "url": "https://www.deeplearning.ai/the-batch/issue-382/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "AI周报",
+        "Issue #382",
+        "吴恩达团队"
+      ],
+      "publishedAt": "2026-12-04T15:00:00Z"
+    },
+    {
+      "id": "thebatch-issue-381",
+      "section": "briefings",
+      "sourceId": "the_batch",
+      "sourceName": "The Batch",
+      "title": "Issue #381｜Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
+      "summary": "look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
+      "url": "https://www.deeplearning.ai/the-batch/issue-381/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "AI周报",
+        "Issue #381",
+        "吴恩达团队"
+      ],
+      "publishedAt": "2026-11-27T15:00:00Z"
+    },
+    {
+      "id": "thebatch-issue-380",
+      "section": "briefings",
+      "sourceId": "the_batch",
+      "sourceName": "The Batch",
+      "title": "Issue #380｜Jensen Huang’s Nvidia legacy, Claude Fable 5.2 and Anthropic’s IPO, World Labs Releases Atlas to Developers",
+      "summary": "I was saddened to hear about Jensen Huang resigning from Nvidia last week. Yes, Jensen made serious mistakes.",
+      "url": "https://www.deeplearning.ai/the-batch/issue-380/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "AI周报",
+        "Issue #380",
+        "吴恩达团队"
+      ],
+      "publishedAt": "2026-11-20T15:00:00Z"
+    },
+    {
+      "id": "thebatch-issue-379",
+      "section": "briefings",
+      "sourceId": "the_batch",
+      "sourceName": "The Batch",
+      "title": "Issue #379｜GPT-6 Cyber Versus Linux, The Problem With LLM-Powered Search, LLMs Edit Model Weights, Agentic Doc Retrieval",
+      "summary": "Building an agent harness has been a rapidly growing method to build an AI agent.",
+      "url": "https://www.deeplearning.ai/the-batch/issue-379/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "AI周报",
+        "Issue #379",
+        "吴恩达团队"
+      ],
+      "publishedAt": "2026-11-13T15:00:00Z"
+    },
+    {
       "id": "hf-2612.06322",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -270,7 +354,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.06322",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06322",
       "githubUrl": null,
-      "upvotes": 77,
+      "upvotes": 80,
       "readTime": null,
       "tags": [
         "AI agents",
@@ -291,7 +375,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.05524",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05524",
       "githubUrl": null,
-      "upvotes": 49,
+      "upvotes": 50,
       "readTime": null,
       "tags": [
         "joint trajectory and distribution distillation",
@@ -312,7 +396,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.05163",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05163",
       "githubUrl": null,
-      "upvotes": 39,
+      "upvotes": 42,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -331,7 +415,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.06137",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06137",
       "githubUrl": null,
-      "upvotes": 37,
+      "upvotes": 39,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -350,7 +434,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.06310",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06310",
       "githubUrl": null,
-      "upvotes": 34,
+      "upvotes": 35,
       "readTime": null,
       "tags": [
         "video editing models",
@@ -390,7 +474,7 @@
       "arxivUrl": "https://arxiv.org/abs/2611.40817",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.40817",
       "githubUrl": "https://github.com/Skywalker-yqz/CodingDINO",
-      "upvotes": 21,
+      "upvotes": 23,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -469,7 +553,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.05810",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05810",
       "githubUrl": "https://github.com/Hleephilip/ProbFormer_public",
-      "upvotes": 13,
+      "upvotes": 14,
       "readTime": null,
       "tags": [
         "Transformers",
