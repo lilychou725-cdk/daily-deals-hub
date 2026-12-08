@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-08T02:29:25Z",
-  "total": 83,
+  "updatedAt": "2026-12-08T23:43:44Z",
+  "total": 86,
   "sources": [
     {
       "id": "aihot_free_tokens",
@@ -28,7 +28,7 @@
       "id": "nodeseek_deals",
       "name": "NodeSeek 精选福利",
       "ok": true,
-      "count": 2,
+      "count": 4,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "worth": "60% OFF Lifetime",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -116,7 +116,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -133,7 +133,7 @@
       "worth": "Up to 45% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -150,7 +150,7 @@
       "worth": "51% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -167,7 +167,7 @@
       "worth": "25% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -184,7 +184,7 @@
       "worth": "30% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -201,7 +201,7 @@
       "worth": "50% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -218,7 +218,7 @@
       "worth": "30% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -235,7 +235,7 @@
       "worth": "20% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -252,7 +252,7 @@
       "worth": null,
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -269,7 +269,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -286,7 +286,7 @@
       "worth": "30% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -303,7 +303,7 @@
       "worth": null,
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -320,7 +320,7 @@
       "worth": "50% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -337,7 +337,7 @@
       "worth": "50% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -354,7 +354,7 @@
       "worth": "60% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -371,7 +371,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -388,7 +388,7 @@
       "worth": "25% off",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -405,7 +405,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -422,7 +422,7 @@
       "worth": "50% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -439,7 +439,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -456,7 +456,7 @@
       "worth": "50% off",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -473,7 +473,7 @@
       "worth": "40% off",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -490,7 +490,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -507,7 +507,7 @@
       "worth": "30% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
@@ -524,16 +524,31 @@
       "worth": "30% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:29:25Z",
+      "publishedAt": "2026-12-08T23:43:44Z",
       "expiresAt": null
     },
     {
-      "id": "nodeseek-1114271",
-      "title": "赚几块零花钱，0刀5team双倍额度免费fast无质保，50有要的吗？有的话，就私信口令红包",
+      "id": "nodeseek-1116263",
+      "title": "OpenAI看我取消了退订居然给我打8折",
       "category": "AI会员与额度",
-      "summary": "赚几块零花钱，0刀5team双倍额度免费fast无质保，50有要的吗？有的话，就私信口令红包RT",
+      "summary": "这是通例吗？还是说看我用得少，一个月才用了14%的额度，感觉很少用得上，才退的，不如用官KEY了吧",
       "couponCode": null,
-      "url": "https://www.nodeseek.com/post-1114271-1",
+      "url": "https://www.nodeseek.com/post-1116263-1",
+      "source": "NodeSeek 精选福利",
+      "tags": [],
+      "worth": null,
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-08T23:43:23Z",
+      "expiresAt": null
+    },
+    {
+      "id": "nodeseek-1116258",
+      "title": "bero:使用时间每满一年就可以免费用一天",
+      "category": "软件与云服务",
+      "summary": "bero:使用时间每满一年就可以免费用一天",
+      "couponCode": null,
+      "url": "https://www.nodeseek.com/post-1116258-1",
       "source": "NodeSeek 精选福利",
       "tags": [
         "免费白嫖"
@@ -541,22 +556,131 @@
       "worth": null,
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:28:59Z",
+      "publishedAt": "2026-12-08T23:32:29Z",
       "expiresAt": null
     },
     {
-      "id": "nodeseek-1114252",
-      "title": "关于claude封号的一些看法",
+      "id": "nodeseek-1116250",
+      "title": "用 AI 给自己写了个 Telegram 群机器人，卖会员和解封终于不用手动点了",
       "category": "AI会员与额度",
-      "summary": "周边朋友基本都在用claude，只有一个被封了，其他都正常存活都没有加落地，aws或者阿里云直接连的但是他们都有一个共性，用的不多，每周的额度至少都剩一大半会不会claude封号，只封那些低价值贡献客户",
+      "summary": "群里最烦的两件事：一是卖会员全靠手动，开权限、记到期，人一多就乱成一锅粥；二是群被封了只能干等申诉，活跃度直接掉一半。折腾了将近一个月，用vibecoding写了两个机器人：@PayMemberProBot——管会员群员自己在群里点一下就能下单，开通后权限和专属头衔自动挂上；到期自动收回权限，不用你拿小本本记日子；",
       "couponCode": null,
-      "url": "https://www.nodeseek.com/post-1114252-1",
+      "url": "https://www.nodeseek.com/post-1116250-1",
       "source": "NodeSeek 精选福利",
       "tags": [],
       "worth": null,
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T02:23:08Z",
+      "publishedAt": "2026-12-08T23:10:23Z",
+      "expiresAt": null
+    },
+    {
+      "id": "nodeseek-1116247",
+      "title": "Bero-今天圣诞活动是每在我们这里注册满一年，您即可获得一天免费使用您选择的服务的机会，至少一年。",
+      "category": "软件与云服务",
+      "summary": "活动地址：https://bero-host.de/aktion/advent登录后开满15扇门，12月24日送€3.00余额每在我们这里注册满一年，您即可获得一天免费使用您选择的服务的机会，至少一年。我tmd一天也没",
+      "couponCode": null,
+      "url": "https://www.nodeseek.com/post-1116247-1",
+      "source": "NodeSeek 精选福利",
+      "tags": [
+        "免费白嫖"
+      ],
+      "worth": null,
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-08T23:06:20Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-05fa548091",
+      "title": "千问创作首次生成 HappyWan 视频免费",
+      "category": "AI会员与额度",
+      "summary": "登录千问创作网页版或千问 App，在视频生成中选择 HappyWan，可免费生成首段视频，无需开会员。官方未公布活动截止日。 适用：千问创作网页端和千问 App 内的 HappyWan 视频生成",
+      "couponCode": null,
+      "url": "https://create.qianwen.com/",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖"
+      ],
+      "worth": "1 段",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-08T14:04:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-a814fc47ca",
+      "title": "Zed 14 天试用领 5 美元模型额度",
+      "category": "AI会员与额度",
+      "summary": "开启 Zed Pro 试用后获得 5 美元 GPT-6 Luna 用量，与 Delta 共用同一笔试用余额；无需信用卡，到期自动转免费版。 适用：GPT-6 Luna；试用期不含其他托管模型",
+      "couponCode": null,
+      "url": "https://zed.dev/docs/account/plans-and-pricing",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖",
+        "需绑卡记得取消"
+      ],
+      "worth": "≈¥33",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-08T14:02:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-3a65e5e28d",
+      "title": "小米 MiMo 三款 V2.5 语音合成模型限时免费",
+      "category": "AI会员与额度",
+      "summary": "用小米 MiMo 开放平台账号创建普通接口密钥，即可调用语音合成、音色克隆和音色设计模型。三款模型分别按每账号每分钟 100 次请求、1000 万 Token 限流。其他模型和联网服务按各自价格计费。 适用：MiMo V2.5 TTS、MiMo V2.5 TTS VoiceClone、MiMo V2.5 TTS...",
+      "couponCode": null,
+      "url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖"
+      ],
+      "worth": "免费",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-08T14:02:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-94b2af185c",
+      "title": "七牛云免费调用 Nemotron 3 Ultra",
+      "category": "AI会员与额度",
+      "summary": "在七牛云控制台创建 API Key，调用 nvidia/nemotron-3-ultra-550b-a55b0-free，输入和输出均为 0 元。未实名的新用户从首次使用起可试用 24 小时，之后须实名才能继续调用。 适用：仅 Nemotron 3 Ultra 550B A55B 免费版",
+      "couponCode": null,
+      "url": "https://www.qiniu.com/ai/models",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖",
+        "仅新用户"
+      ],
+      "worth": "免费",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-08T14:02:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-432f81f41b",
+      "title": "PhanthyWork 免费套餐每 30 天发 3000 积分",
+      "category": "AI会员与额度",
+      "summary": "使用中国大陆手机号完成注册和短信验证后，免费套餐每 30 天发放 3,000 积分。登录桌面端并通过设备奖励资格核验后即可使用。 适用：免费套餐限时开放全部模型，包括 GLM-5.4、Kimi K3.1 Pro 和 Phai-A1。；GLM-5.3、GLM-5.3 Flash、GLM-5.2、Kimi K3、Ki...",
+      "couponCode": null,
+      "url": "https://code.phanthy.com/token-plan",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖"
+      ],
+      "worth": "3000 积分",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-08T07:09:00Z",
       "expiresAt": null
     },
     {
@@ -764,60 +888,6 @@
       "expiresAt": null
     },
     {
-      "id": "aihot-495bda564d",
-      "title": "小红书 dots3-note Preview 免费调用",
-      "category": "AI会员与额度",
-      "summary": "在 Dots 开放平台用手机号登录并创建 API Key。单个密钥默认每分钟 60 次请求、150 万 Token。恢复收费前，官方会在官网和开放平台提前告知。 适用：Dots 开放平台的 dots3-note-prev（dots3-note Preview）",
-      "couponCode": null,
-      "url": "https://dots.ai/platform/docs",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "AI福利",
-        "免费白嫖"
-      ],
-      "worth": "免费",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-07T14:04:00Z",
-      "expiresAt": null
-    },
-    {
-      "id": "aihot-51c75c88e4",
-      "title": "硅基流动实名认证送 16 元代金券",
-      "category": "AI会员与额度",
-      "summary": "在硅基流动完成实名认证后，手动领一张 16 元通用代金券，老用户也能领；可用于平台上的模型 API。 适用：平台上的所有模型，含 Pro 模型和高速模型；API、批量推理、微调都能用",
-      "couponCode": null,
-      "url": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "AI福利",
-        "免费白嫖"
-      ],
-      "worth": "¥16",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-07T14:02:00Z",
-      "expiresAt": "2026-12-31T16:00:00Z"
-    },
-    {
-      "id": "aihot-d8076e8045",
-      "title": "SoMark OXR 免费解析文档 API",
-      "category": "AI会员与额度",
-      "summary": "无需注册或申请密钥，可用 OXR 免费 API 将 PDF 和文档图片解析为 Markdown 或 JSON。请求需排队，官方不保证稳定性，不建议生产使用。国内用 free-oxr.somark.cn。 适用：仅 OXR 文档解析模型，不含 SoMark 其他服务",
-      "couponCode": null,
-      "url": "https://somark.cn/oxr",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "AI福利",
-        "免费白嫖"
-      ],
-      "worth": "免费",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-07T14:02:00Z",
-      "expiresAt": null
-    },
-    {
       "id": "aihot-447d4807fa",
       "title": "扣子免费版限时每天登录领 120 积分",
       "category": "AI会员与额度",
@@ -883,25 +953,6 @@
         "免费白嫖"
       ],
       "worth": "500 积分",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-06T14:08:00Z",
-      "expiresAt": null
-    },
-    {
-      "id": "aihot-0d685418b3",
-      "title": "Runware 企业邮箱新用户送 2 美元",
-      "category": "AI会员与额度",
-      "summary": "用企业邮箱注册的新用户获赠 2 美元，可用于 Runware 的模型调用，包括自营推理的 DeepSeek V4.1 Flash、GLM-5.3、Kimi K3.1 Pro 等。调用从余额扣减，自动充值需自行设置。约合 DeepSeek V4.1 Flash 2171 万 Token。 适用：所有模型，包括自营推...",
-      "couponCode": null,
-      "url": "https://runware.ai/pricing",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "AI福利",
-        "免费白嫖",
-        "仅新用户"
-      ],
-      "worth": "≈¥13",
       "status": "active",
       "pinned": false,
       "publishedAt": "2026-12-06T14:08:00Z",
@@ -975,7 +1026,7 @@
         "需绑卡记得取消",
         "免绑卡"
       ],
-      "worth": "≈¥333",
+      "worth": "≈¥334",
       "status": "active",
       "pinned": false,
       "publishedAt": "2026-12-06T14:03:00Z",
@@ -1114,24 +1165,6 @@
       "expiresAt": null
     },
     {
-      "id": "aihot-359c7b8a86",
-      "title": "ERNIE 5.5 Flash Preview 限免",
-      "category": "AI会员与额度",
-      "summary": "通过 OpenRouter 调用 baidu/ernie-5.5-flash-preview:free，输入和输出均免费，无需购买额度。与其他免费模型共享每天 50 次、每分钟 20 次上限，失败请求也计入每日次数。 适用：ERNIE 5.5 Flash Preview（baidu/ernie-5.5-flash...",
-      "couponCode": null,
-      "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "每日可领",
-        "免费白嫖"
-      ],
-      "worth": "50 次",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-02T14:09:00Z",
-      "expiresAt": null
-    },
-    {
       "id": "aihot-13d4032247",
       "title": "ACE Music 免费版每天可生成 4 首歌",
       "category": "AI会员与额度",
@@ -1170,7 +1203,7 @@
       "id": "aihot-4014f7f15b",
       "title": "LiveKit 每月送 2.50 美元模型推理额度",
       "category": "AI会员与额度",
-      "summary": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2714 万 Token。 适用：Liv...",
+      "summary": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2717 万 Token。 适用：Liv...",
       "couponCode": null,
       "url": "https://livekit.com/pricing",
       "source": "AI 免费额度 (aihot)",
@@ -1216,6 +1249,24 @@
       "status": "active",
       "pinned": false,
       "publishedAt": "2026-12-01T02:44:47Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-9f9a3a616f",
+      "title": "PhanthyWork 每日签到领 300 积分",
+      "category": "AI会员与额度",
+      "summary": "打开已登录的桌面客户端，联网后自动签到。同一个账号每天最多领一次，换设备也不会多领，错过当天不能补签。 适用：用于 PhanthyWork 的模型调用，包括 GLM-5.4、Kimi K3 和 DeepSeek V4.1 Flash 1017。；GLM-5.3、GLM-5.3 Flash、Kimi K2.7 Co...",
+      "couponCode": null,
+      "url": "https://code.phanthy.com/work/daily",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "每日可领",
+        "免费白嫖"
+      ],
+      "worth": "300 积分",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-11-28T14:05:00Z",
       "expiresAt": null
     },
     {
