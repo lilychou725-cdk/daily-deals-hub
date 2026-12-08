@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-07T08:49:58Z",
+  "updatedAt": "2026-12-08T02:29:27Z",
   "total": 28,
   "sources": [
     {
@@ -270,7 +270,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.04464",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04464",
       "githubUrl": "https://github.com/SecondAct-AI/ORGWorld",
-      "upvotes": 49,
+      "upvotes": 84,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -289,7 +289,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.07395",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.07395",
       "githubUrl": null,
-      "upvotes": 32,
+      "upvotes": 50,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -308,7 +308,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.07890",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.07890",
       "githubUrl": "https://github.com/robingg1/CodeV",
-      "upvotes": 31,
+      "upvotes": 39,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -327,31 +327,12 @@
       "arxivUrl": "https://arxiv.org/abs/2611.35062",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.35062",
       "githubUrl": null,
-      "upvotes": 27,
+      "upvotes": 31,
       "readTime": null,
       "tags": [
         "热门论文"
       ],
       "publishedAt": "2026-11-24T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.04936",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-      "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their e…",
-      "url": "https://huggingface.co/papers/2612.04936",
-      "arxivId": "2612.04936",
-      "arxivUrl": "https://arxiv.org/abs/2612.04936",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04936",
-      "githubUrl": null,
-      "upvotes": 25,
-      "readTime": null,
-      "tags": [
-        "热门论文"
-      ],
-      "publishedAt": "2026-12-02T19:00:00Z"
     },
     {
       "id": "hf-2612.07628",
@@ -365,7 +346,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.07628",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.07628",
       "githubUrl": "https://github.com/SNU-VGILab/pokeworld",
-      "upvotes": 23,
+      "upvotes": 29,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -373,23 +354,26 @@
       "publishedAt": "2026-12-03T19:00:00Z"
     },
     {
-      "id": "hf-2612.03822",
+      "id": "hf-2612.05783",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
-      "summary": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and large language models (LLMs) that write engine code face a vast…",
-      "url": "https://huggingface.co/papers/2612.03822",
-      "arxivId": "2612.03822",
-      "arxivUrl": "https://arxiv.org/abs/2612.03822",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.03822",
-      "githubUrl": "https://github.com/OpenDCAI/GameFactory-3A",
+      "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+      "summary": "DaRo improves diffusion model post-training by matching rollout-state distributions to noised target images using only target images, enhancing image quality and diversity without teacher scores or full rollout backpropagation.",
+      "url": "https://huggingface.co/papers/2612.05783",
+      "arxivId": "2612.05783",
+      "arxivUrl": "https://arxiv.org/abs/2612.05783",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05783",
+      "githubUrl": "https://github.com/baojudezeze/DaRo",
       "upvotes": 23,
       "readTime": null,
       "tags": [
+        "diffusion post-training",
+        "teacher scores",
+        "intermediate predictions",
         "开源代码"
       ],
-      "publishedAt": "2026-12-01T19:00:00Z"
+      "publishedAt": "2026-12-02T19:00:00Z"
     },
     {
       "id": "hf-2612.05000",
@@ -403,7 +387,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.05000",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05000",
       "githubUrl": null,
-      "upvotes": 21,
+      "upvotes": 22,
       "readTime": null,
       "tags": [
         "streaming avatar methods",
@@ -413,59 +397,39 @@
       "publishedAt": "2026-12-02T19:00:00Z"
     },
     {
-      "id": "hf-2612.05284",
+      "id": "hf-2612.05699",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Robots Should Not Start Over",
-      "summary": "A new task episode is not always a new problem. Past attempts may already hold the key to the robot's next success. Successes offer strategies to build on; failures, lessons to carry forward. Carrying these experiences into similar tasks lets the robot build on what came before,…",
-      "url": "https://huggingface.co/papers/2612.05284",
-      "arxivId": "2612.05284",
-      "arxivUrl": "https://arxiv.org/abs/2612.05284",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05284",
-      "githubUrl": "https://github.com/robbyant-research/Agentic-SnowBall",
-      "upvotes": 15,
+      "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+      "summary": "A systematic framework connecting vision-language model capabilities to downstream vision-language-action performance shows that stronger VLM benchmark scores can predict higher closed-loop success and that these capabilities persist through adaptation to shape action prediction…",
+      "url": "https://huggingface.co/papers/2612.05699",
+      "arxivId": "2612.05699",
+      "arxivUrl": "https://arxiv.org/abs/2612.05699",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05699",
+      "githubUrl": null,
+      "upvotes": 21,
       "readTime": null,
       "tags": [
-        "开源代码"
+        "vision-language models",
+        "vision-language-action",
+        "VLA paradigm"
       ],
       "publishedAt": "2026-12-02T19:00:00Z"
     },
     {
-      "id": "hf-2612.05810",
+      "id": "hf-2612.07271",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Probabilistic Transformers for Generative Models",
-      "summary": "Probabilistic Transformers model each token as a Gaussian and propagate token-level uncertainty through pretrained Transformer blocks, enabling controlled visual generation and improving results.",
-      "url": "https://huggingface.co/papers/2612.05810",
-      "arxivId": "2612.05810",
-      "arxivUrl": "https://arxiv.org/abs/2612.05810",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05810",
-      "githubUrl": "https://github.com/Hleephilip/ProbFormer_public",
-      "upvotes": 15,
-      "readTime": null,
-      "tags": [
-        "Transformers",
-        "deterministic token representations",
-        "token-level uncertainty",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-02T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.07941",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is lear…",
-      "url": "https://huggingface.co/papers/2612.07941",
-      "arxivId": "2612.07941",
-      "arxivUrl": "https://arxiv.org/abs/2612.07941",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.07941",
-      "githubUrl": "https://github.com/kdwonn/DPC",
-      "upvotes": 12,
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "summary": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive…",
+      "url": "https://huggingface.co/papers/2612.07271",
+      "arxivId": "2612.07271",
+      "arxivUrl": "https://arxiv.org/abs/2612.07271",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.07271",
+      "githubUrl": "https://github.com/Tongyi-MAI/MobileWorld-Safety",
+      "upvotes": 19,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -484,12 +448,53 @@
       "arxivUrl": "https://arxiv.org/abs/2612.06392",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.06392",
       "githubUrl": "https://github.com/HKU-MMLab/VideoPkg",
-      "upvotes": 12,
+      "upvotes": 19,
       "readTime": null,
       "tags": [
         "Code-as-Action",
         "video agents",
         "vision-language models",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-02T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.05284",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Robots Should Not Start Over",
+      "summary": "A new task episode is not always a new problem. Past attempts may already hold the key to the robot's next success. Successes offer strategies to build on; failures, lessons to carry forward. Carrying these experiences into similar tasks lets the robot build on what came before,…",
+      "url": "https://huggingface.co/papers/2612.05284",
+      "arxivId": "2612.05284",
+      "arxivUrl": "https://arxiv.org/abs/2612.05284",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.05284",
+      "githubUrl": "https://github.com/robbyant-research/Agentic-SnowBall",
+      "upvotes": 17,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-02T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.04855",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
+      "summary": "BLIP-3D unifies text-to-3D, image-to-3D, and multi-view-to-3D generation by conditioning a shared native 3D generator on vision-language and dense visual representations, with dense visual features improving geometry and vision-language representations improving materials and co…",
+      "url": "https://huggingface.co/papers/2612.04855",
+      "arxivId": "2612.04855",
+      "arxivUrl": "https://arxiv.org/abs/2612.04855",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.04855",
+      "githubUrl": "https://github.com/SalesforceAIResearch/BLIP-3D",
+      "upvotes": 16,
+      "readTime": null,
+      "tags": [
+        "BLIP-3D",
+        "text-to-3D",
+        "image-to-3D",
         "开源代码"
       ],
       "publishedAt": "2026-12-02T19:00:00Z"
@@ -533,6 +538,26 @@
         "一手预印本"
       ],
       "publishedAt": "2026-12-04T18:41:24Z"
+    },
+    {
+      "id": "arxiv-2612.07941",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is lear…",
+      "url": "https://arxiv.org/abs/2612.07941",
+      "arxivId": "2612.07941",
+      "arxivUrl": "https://arxiv.org/abs/2612.07941",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.07941",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-04T18:41:07Z"
     },
     {
       "id": "arxiv-2612.07926",
@@ -633,26 +658,6 @@
         "一手预印本"
       ],
       "publishedAt": "2026-12-04T18:01:50Z"
-    },
-    {
-      "id": "arxiv-2612.07885",
-      "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
-      "summary": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agents construct and test transformation pro…",
-      "url": "https://arxiv.org/abs/2612.07885",
-      "arxivId": "2612.07885",
-      "arxivUrl": "https://arxiv.org/abs/2612.07885",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.07885",
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "cs.AI",
-        "一手预印本"
-      ],
-      "publishedAt": "2026-12-04T17:55:23Z"
     }
   ]
 }
