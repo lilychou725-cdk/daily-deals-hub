@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-09T11:54:14Z",
-  "total": 82,
+  "updatedAt": "2026-12-10T03:31:07Z",
+  "total": 78,
   "sources": [
     {
       "id": "aihot_free_tokens",
       "name": "AI 免费额度 (aihot)",
       "ok": true,
-      "count": 34,
+      "count": 30,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "worth": "60% OFF Lifetime",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -116,7 +116,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -133,7 +133,7 @@
       "worth": "Up to 45% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -150,7 +150,7 @@
       "worth": "51% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -167,7 +167,7 @@
       "worth": "25% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -184,7 +184,7 @@
       "worth": "30% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -201,7 +201,7 @@
       "worth": "50% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -218,7 +218,7 @@
       "worth": "30% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -235,7 +235,7 @@
       "worth": "20% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -252,7 +252,7 @@
       "worth": null,
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -269,7 +269,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -286,7 +286,7 @@
       "worth": "30% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -303,7 +303,7 @@
       "worth": null,
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -320,7 +320,7 @@
       "worth": "50% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -337,7 +337,7 @@
       "worth": "50% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -354,7 +354,7 @@
       "worth": "60% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -371,7 +371,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -388,7 +388,7 @@
       "worth": "25% off",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -405,7 +405,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -422,7 +422,7 @@
       "worth": "50% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -439,7 +439,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -456,7 +456,7 @@
       "worth": "50% off",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -473,7 +473,7 @@
       "worth": "40% off",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -490,7 +490,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -507,7 +507,7 @@
       "worth": "30% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
@@ -524,131 +524,54 @@
       "worth": "30% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:54:14Z",
+      "publishedAt": "2026-12-10T03:31:07Z",
       "expiresAt": null
     },
     {
-      "id": "nodeseek-1117708",
-      "title": "（出）Claude api 额度",
-      "category": "AI会员与额度",
-      "summary": "（出）Claude api 额度",
+      "id": "nodeseek-1119027",
+      "title": "115原始会员，自己咸鱼18块钱一个号，可以自己去领65-75t",
+      "category": "软件与云服务",
+      "summary": "115原始会员，自己咸鱼18块钱一个号，可以自己去领65-75t",
       "couponCode": null,
-      "url": "https://www.nodeseek.com/post-1117708-1",
+      "url": "https://www.nodeseek.com/post-1119027-1",
       "source": "NodeSeek 精选福利",
       "tags": [],
       "worth": null,
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T11:53:12Z",
+      "publishedAt": "2026-12-10T03:27:39Z",
       "expiresAt": null
     },
     {
-      "id": "aihot-d6651513ee",
-      "title": "腾讯云混元生 3D 新人领 100 或 500 积分",
-      "category": "AI会员与额度",
-      "summary": "首次开通后，在模型广场的新人免费体验入口选择混元生 3D。Hy3D 3.6、Texture 3.6 和 Polygen 3.0 系列标示 500 积分，其余表列型号 100 积分。实际可领数量以控制台为准。积分仅抵同名默认推理服务，未开启按量付费时用完即停。 适用：Hy3D 3.6、3.1、3.0、Express...",
+      "id": "v2ex_deals-1263525",
+      "title": "115 网盘现在可以领免费空间（非推广）",
+      "category": "生活与工具",
+      "summary": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见 https://115.com/storage/endorse",
       "couponCode": null,
-      "url": "https://cloud.tencent.com/document/product/1823/130053",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "AI福利",
-        "免费白嫖",
-        "仅新用户"
-      ],
-      "worth": "免费",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-09T10:07:00Z",
-      "expiresAt": "2026-12-31T15:59:00Z"
-    },
-    {
-      "id": "v2ex_free-1263410",
-      "title": "「网易云音乐」12 月领免费会员，随机 7 天 左右 ，共 256 天",
-      "category": "软件与云服务",
-      "summary": "1http:/$R3EFNr35d2bdc8$[復淛整段文案并咑閞「网易云音乐」，领免费会员] 黑胶邀请官 五信 送你网易云音乐 12 月黑胶会员卡，领取享 20+会员权益。https://163cn.tv/bmQS3dE3",
-      "couponCode": null,
-      "url": "https://www.v2ex.com/t/1263410",
-      "source": "V2EX 免费赠送",
+      "url": "https://www.v2ex.com/t/1263525",
+      "source": "V2EX 优惠信息",
       "tags": [
         "免费白嫖"
       ],
-      "worth": "免费",
+      "worth": null,
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T09:17:45Z",
+      "publishedAt": "2026-12-10T02:14:42Z",
       "expiresAt": null
     },
     {
-      "id": "aihot-447d4807fa",
-      "title": "扣子免费版限时每天登录领 120 积分",
-      "category": "AI会员与额度",
-      "summary": "个人免费版登录扣子即可领取，每个账号每天一次，无需订阅。12 月 11 日起，扣子更名为 TRAE 轻量版。活动期间日领积分由 60 提高到 120。 适用：可抵扣扣子智能体或工作流里的豆包·2.1·turbo 模型用量。",
+      "id": "v2ex_deals-1263501",
+      "title": "上海联通可以领取 0 元 70G",
+      "category": "生活与工具",
+      "summary": "主卡类套餐（B2I、快卡、流量王三类）的部分套餐 可以联系客服自测",
       "couponCode": null,
-      "url": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "每日可领",
-        "免费白嫖"
-      ],
-      "worth": "120 积分",
+      "url": "https://www.v2ex.com/t/1263501",
+      "source": "V2EX 优惠信息",
+      "tags": [],
+      "worth": null,
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-09T01:19:00Z",
-      "expiresAt": "2026-12-15T16:00:00Z"
-    },
-    {
-      "id": "aihot-a0c9a8c54e",
-      "title": "硅基流动 Xing4.1-Preview 限时免费",
-      "category": "AI会员与额度",
-      "summary": "完成实名认证后可直接通过硅基流动的模型接口调用。限免期间输入、输出和缓存命中均免费，12 月 16 日起恢复收费。 适用：Xing4.1-Preview",
-      "couponCode": null,
-      "url": "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "AI福利",
-        "免费白嫖"
-      ],
-      "worth": "免费",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-09T01:19:00Z",
-      "expiresAt": "2026-12-15T15:59:00Z"
-    },
-    {
-      "id": "aihot-05fa548091",
-      "title": "千问创作首次生成 HappyWan 视频免费",
-      "category": "AI会员与额度",
-      "summary": "登录千问创作网页版或千问 App，在视频生成中选择 HappyWan，可免费生成首段视频，无需开会员。官方未公布活动截止日。 适用：千问创作网页端和千问 App 内的 HappyWan 视频生成",
-      "couponCode": null,
-      "url": "https://create.qianwen.com/",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "AI福利",
-        "免费白嫖"
-      ],
-      "worth": "1 段",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-08T14:04:00Z",
-      "expiresAt": null
-    },
-    {
-      "id": "aihot-a814fc47ca",
-      "title": "Zed 14 天试用领 5 美元模型额度",
-      "category": "AI会员与额度",
-      "summary": "开启 Zed Pro 试用后获得 5 美元 GPT-6 Luna 用量，与 Delta 共用同一笔试用余额；无需信用卡，到期自动转免费版。 适用：GPT-6 Luna；试用期不含其他托管模型",
-      "couponCode": null,
-      "url": "https://zed.dev/docs/account/plans-and-pricing",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "AI福利",
-        "免费白嫖",
-        "需绑卡记得取消"
-      ],
-      "worth": "≈¥33",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-08T14:02:00Z",
+      "publishedAt": "2026-12-10T01:43:42Z",
       "expiresAt": null
     },
     {
@@ -666,301 +589,44 @@
       "worth": "免费",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-08T14:02:00Z",
+      "publishedAt": "2026-12-09T22:41:00Z",
       "expiresAt": null
     },
     {
-      "id": "aihot-94b2af185c",
-      "title": "七牛云免费调用 Nemotron 3 Ultra",
+      "id": "aihot-b3c503363a",
+      "title": "Agnes AI 文本、图片与视频模型限免",
       "category": "AI会员与额度",
-      "summary": "在七牛云控制台创建 API Key，调用 nvidia/nemotron-3-ultra-550b-a55b0-free，输入和输出均为 0 元。未实名的新用户从首次使用起可试用 24 小时，之后须实名才能继续调用。 适用：仅 Nemotron 3 Ultra 550B A55B 免费版",
+      "summary": "在中国站用免费／默认账号创建免费 API 密钥后调用，支持文本、图像生成与编辑、视频生成。每分钟请求数随平台容量动态调整，以控制台显示为准；同类型密钥共用限额。仅指定 Flash 型号免费，Pro 系列及普通 Video 2.5 收费；Agent Plan 订阅密钥按刊例价扣积分，不参与限免。 适用：文本 Agn...",
       "couponCode": null,
-      "url": "https://www.qiniu.com/ai/models",
+      "url": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
       "source": "AI 免费额度 (aihot)",
       "tags": [
         "AI福利",
-        "免费白嫖",
-        "仅新用户"
-      ],
-      "worth": "免费",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-08T14:02:00Z",
-      "expiresAt": null
-    },
-    {
-      "id": "aihot-432f81f41b",
-      "title": "PhanthyWork 免费套餐每 30 天发 3000 积分",
-      "category": "AI会员与额度",
-      "summary": "使用中国大陆手机号完成注册和短信验证后，免费套餐每 30 天发放 3,000 积分。登录桌面端并通过设备奖励资格核验后即可使用。 适用：免费套餐限时开放全部模型，包括 GLM-5.4、Kimi K3.1 Pro 和 Phai-A1。；GLM-5.3、GLM-5.3 Flash、GLM-5.2、Kimi K3、Ki...",
-      "couponCode": null,
-      "url": "https://code.phanthy.com/token-plan",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "AI福利",
-        "免费白嫖"
-      ],
-      "worth": "3000 积分",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-08T07:09:00Z",
-      "expiresAt": null
-    },
-    {
-      "id": "aihot-c25dd752de",
-      "title": "fal HappyWan 登录免费生成 2 段视频",
-      "category": "AI会员与额度",
-      "summary": "首发周用免费 fal 账号登录，在 fal Agent 可免费生成 2 段 480p 视频。未登录没有免费次数，超出赠送次数按平台定价收费。 适用：fal Agent 内的 HappyWan，赠送视频为 480p",
-      "couponCode": null,
-      "url": "https://fal.ai/happy-wan",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "AI福利",
-        "免费白嫖"
-      ],
-      "worth": "2 段",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-08T01:12:00Z",
-      "expiresAt": "2026-12-14T15:59:00Z"
-    },
-    {
-      "id": "aihot-533d2542f0",
-      "title": "电信星辰 MaaS 领 10 亿 Token",
-      "category": "AI会员与额度",
-      "summary": "主账号限领一次，子账号不能领。领券后在电脑端登录星辰 MaaS，到「开通管理」用券 0 元购买资源包。平台另有按量后付费，开通前在控制台确认额度用完后的计费规则。 适用：Xing4.1-Preview",
-      "couponCode": null,
-      "url": "https://console.teleai.com.cn/model-service-web/coupon",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "AI福利",
-        "免费白嫖"
-      ],
-      "worth": "10 亿 Token",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-08T01:11:00Z",
-      "expiresAt": "2026-12-15T15:59:00Z"
-    },
-    {
-      "id": "aihot-64155b4085",
-      "title": "Qoder 国际版 MiniMax M4 每日限免",
-      "category": "AI会员与额度",
-      "summary": "新注册用户和个人版付费老用户（Lite、Pro、Pro+、Ultra）自动获得每日免费额度，各端共享，零积分也能用。每天北京时间 0 点重置，当日用完后继续使用会扣积分。试用期已结束的免费账号、团队版和企业版没有这份额度。12 月 12 日 24 点结束。 适用：Qoder 国际版各适用产品内选择 MiniMax...",
-      "couponCode": null,
-      "url": "https://docs.qoder.com/zh/events/minimax-m4-discount",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "AI福利",
-        "免费白嫖",
-        "仅新用户"
-      ],
-      "worth": "免费",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-08T01:10:00Z",
-      "expiresAt": "2026-12-12T16:00:00Z"
-    },
-    {
-      "id": "aihot-ffc45e71c6",
-      "title": "Qoder 国内版 MiniMax M4 每日限免",
-      "category": "AI会员与额度",
-      "summary": "新注册用户和个人版付费老用户（含会员卡）自动获得每日免费额度，各端共享，零积分也能用。每天北京时间 0 点重置，当日用完后继续使用会扣积分。试用期已结束的免费账号、团队版和企业版没有这份额度。12 月 12 日 24 点结束。 适用：Qoder 国内版各适用产品内选择 MiniMax M4，同一账号多端共享",
-      "couponCode": null,
-      "url": "https://docs.qoder.cn/events/minimax-m4-discount",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "AI福利",
-        "免费白嫖",
-        "仅新用户"
-      ],
-      "worth": "免费",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-08T01:10:00Z",
-      "expiresAt": "2026-12-12T16:00:00Z"
-    },
-    {
-      "id": "aihot-9f806bd343",
-      "title": "Agenta 免费版每月最多 10 天送每日 75 积分",
-      "category": "AI会员与额度",
-      "summary": "使用 Agenta 云端免费版的当天获赠 75 积分，每月最多 10 天。积分可调用产品内置模型和运行智能体，北京时间每天 8 点清零，不累计。无需信用卡，积分用完后新任务不会启动。 适用：Agenta 内置的 Gemini 3.7 Flash、Gemini 3.8 Flash、Gemini 4 Hydrogen...",
-      "couponCode": null,
-      "url": "https://www.agenta.ai/pricing",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "每日可领",
-        "免费白嫖",
-        "需绑卡记得取消",
-        "免绑卡"
-      ],
-      "worth": "75 积分",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-07T14:06:00Z",
-      "expiresAt": null
-    },
-    {
-      "id": "aihot-f75702e54c",
-      "title": "EdgeOne Makers 每月 50 万 Token",
-      "category": "AI会员与额度",
-      "summary": "Makers 免费版每个账号每月共享 50 万 Token，适合演示、教学和技术验证。聊天模型可通过兼容 OpenAI／Anthropic 的 API 调用；Jev 使用原生 System One 决策接口。内置模型勿用于生产环境，自带厂商密钥的调用按厂商账户另计费；额度商业化后可能调整。 适用：内置 DeepS...",
-      "couponCode": null,
-      "url": "https://pages.edgeone.ai/zh/document/limits-and-quotas",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "每月可领",
-        "免费白嫖"
-      ],
-      "worth": "≈¥0.3",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-07T14:06:00Z",
-      "expiresAt": null
-    },
-    {
-      "id": "aihot-cb113b6831",
-      "title": "阿里云在读学生领 300 元模型抵扣金",
-      "category": "AI会员与额度",
-      "summary": "中国高校在读学生完成学生实名认证后可领 300 元，认证有效期内每 12 个月可领一次。后付费调用须满足账户余额要求，余额须大于当月冻结金额。使用不适用的模型、超额或过期会按资费收费。 适用：百炼后付费推理、训练、部署、知识库；可抵高校 AI 通行证和 Qoder CN 专业版首月各一次。不抵三方直供、Happy...",
-      "couponCode": null,
-      "url": "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "AI福利",
-        "免费白嫖",
-        "限量"
-      ],
-      "worth": "¥300",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-07T14:06:00Z",
-      "expiresAt": "2027-03-31T15:59:00Z"
-    },
-    {
-      "id": "aihot-86f8bcee08",
-      "title": "秒悟免费版每天登录领 500 积分",
-      "category": "AI会员与额度",
-      "summary": "免费版每天首次登录获赠 500 积分，可在秒悟的应用内调用模型。例如 DeepSeek V4.1 Flash 每千输入 Token 扣 2 积分、每千输出扣 8 积分。 适用：所有模型，如 Qwen4-Max、DeepSeek V4.1 Flash、Kimi K3.1 Pro、MiniMax M3.1 Flash...",
-      "couponCode": null,
-      "url": "https://docs.meoo.com/pricing",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "每日可领",
-        "免费白嫖"
-      ],
-      "worth": "500 积分",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-07T14:04:00Z",
-      "expiresAt": null
-    },
-    {
-      "id": "aihot-ea70fb940f",
-      "title": "Qoder 国内版免费试用期每天领 100 Credits",
-      "category": "AI会员与额度",
-      "summary": "北京时间每天 10 点至次日 10 点前，在 Qoder CN 桌面端、手机端或 IDE 主动领 100 通用 Credits，每轮一次。免费账号可在两周 Pro 试用期内领取，个人付费订阅和会员卡有效期内也可领。已领额度可在 Qoder CN 全系产品使用，不能当 API。 适用：Qoder CN 的通用 Cr...",
-      "couponCode": null,
-      "url": "https://docs.qoder.cn/events/100credits",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "每日可领",
-        "免费白嫖"
-      ],
-      "worth": "100 Credits",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-07T14:02:00Z",
-      "expiresAt": null
-    },
-    {
-      "id": "v2ex_deals-1262766",
-      "title": "MUSE 免费 150 亿互助",
-      "category": "生活与工具",
-      "summary": "https://t.me/musetokenstorebot?start=ref6289609817 30 亿 https://t.me/xingliumusebot?start=ref6289609817 30 亿 https://t.me/MusePromoteBot?start=ref6289609817...",
-      "couponCode": null,
-      "url": "https://www.v2ex.com/t/1262766",
-      "source": "V2EX 优惠信息",
-      "tags": [
-        "免费白嫖"
-      ],
-      "worth": null,
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-07T06:28:44Z",
-      "expiresAt": null
-    },
-    {
-      "id": "aihot-a33388efe9",
-      "title": "魔搭社区每天送 200 魔粒调模型 API",
-      "category": "AI会员与额度",
-      "summary": "每日登录领 200 魔粒，绑定阿里云账号后每日再领 50。调用魔搭社区推理需绑定已实名的阿里云账号、完善个人信息并验证邮箱。DeepSeek-V4.1-Flash-1017 每次消耗 2 魔粒，其他模型以模型详情页为准。魔粒也可用于社区内的图像、视频、音频生成及训练。 适用：模型详情页标有「魔搭社区」推理入口的部...",
-      "couponCode": null,
-      "url": "https://modelscope.cn/docs/magicube/intro",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "每日可领",
-        "免费白嫖"
-      ],
-      "worth": "200 魔粒",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-07T01:20:00Z",
-      "expiresAt": null
-    },
-    {
-      "id": "aihot-74bfff8739",
-      "title": "TRAE 国内版每月 500 积分",
-      "category": "AI会员与额度",
-      "summary": "TRAE 国内版免费账号每月登录送 500 积分，当月有效，只能在 TRAE 里用。 适用：TRAE 里的所有内置模型，如 GLM-5.3、DeepSeek-V4-Pro 等；Seed-Evolving 只给会员用；DeepSeek V4 Pro",
-      "couponCode": null,
-      "url": "https://www.trae.cn/pricing",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "每月可领",
-        "免费白嫖"
-      ],
-      "worth": "500 积分",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-06T14:08:00Z",
-      "expiresAt": null
-    },
-    {
-      "id": "aihot-9baf215b70",
-      "title": "Fortytwo 免费调用 DeepSeek V4.1 Flash 1017",
-      "category": "AI会员与额度",
-      "summary": "用邮箱开通 Fortytwo 账号，创建 API 密钥后，选择模型 deepseek/deepseek-v4.1-flash-1017:free。每账号每天最多 300 万未缓存输入和 100 万输出 Token，每小时还有 50 万未缓存输入、10 万输出的上限。免费版用量超限时请求会被拒绝。输入输出会用于改进...",
-      "couponCode": null,
-      "url": "https://docs.fortytwo.network/docs/limits",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "每日可领",
         "免费白嫖"
       ],
       "worth": "免费",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-06T14:07:00Z",
+      "publishedAt": "2026-12-09T22:41:00Z",
       "expiresAt": null
     },
     {
-      "id": "aihot-dd0e1067fc",
-      "title": "华为云码道免费版每日签到领 50 积分",
+      "id": "aihot-447d4807fa",
+      "title": "扣子免费版限时每天登录领 120 积分",
       "category": "AI会员与额度",
-      "summary": "在码道的“活动福利”点击“每日领取”，网页端、小程序、桌面端和 IDE 均可参与。积分用完后停止调用。旧 Token 套餐需先切到积分制，已订购的旧积分套餐当前周期按原套餐规格。 适用：码道内置模型，如 Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flash；自接模型费用另计",
+      "summary": "个人免费版登录即可领取，每个账号每天限领 1 次，无需订阅。活动期间每日登录积分由 60 翻倍至 120。12 月 11 日起扣子升级为 TRAE 轻量版（lite.trae.cn），绑定 TRAE 账号后无论是否付费会员，双端积分余额均可共享通用。 适用：可抵扣扣子智能体或工作流里的豆包·2.1·turbo 模...",
       "couponCode": null,
-      "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
+      "url": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
       "source": "AI 免费额度 (aihot)",
       "tags": [
         "每日可领",
         "免费白嫖"
       ],
-      "worth": "50 积分",
+      "worth": "120 积分",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-06T14:04:00Z",
-      "expiresAt": "2026-12-31T15:59:00Z"
+      "publishedAt": "2026-12-09T17:56:00Z",
+      "expiresAt": "2026-12-15T16:00:00Z"
     },
     {
       "id": "aihot-4d9fdd8c4b",
@@ -977,14 +643,14 @@
       "worth": "1 万 Neurons",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-06T14:03:00Z",
+      "publishedAt": "2026-12-09T17:56:00Z",
       "expiresAt": null
     },
     {
       "id": "aihot-17c3b4b539",
       "title": "Rime 每月 50 美元语音模型额度",
       "category": "AI会员与额度",
-      "summary": "可用于 Prism 语音对话、Mist v3 和 Coda v2 语音合成，以及 Rime STT 转文字。50 美元约可合成 1667 分钟 Mist v3。免费额度用完后，需自行升级并绑卡才能继续。免费档限评估和开发，不得上传来电录音、健康信息或他人个人数据，符合条款的输入输出可用于训练。 适用：所有模型；P...",
+      "summary": "全系模型不支持中文（仅支持英语、西语、日语等外语）。每月 50 美元可用于 Prism、Mist v3、Coda v2 语音合成及 Rime STT（约 1667 分钟 Mist v3），用完须自行升级绑卡。免费档限评估和开发，不得上传来电录音或健康信息，输入输出可用于训练。 适用：所有模型；Prism、Mist...",
       "couponCode": null,
       "url": "https://www.rime.ai/pricing",
       "source": "AI 免费额度 (aihot)",
@@ -997,44 +663,194 @@
       "worth": "≈¥334",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-06T14:03:00Z",
-      "expiresAt": null
-    },
-    {
-      "id": "aihot-e0889fb7b0",
-      "title": "Synthesia 免费档每月领 500 积分",
-      "category": "AI会员与额度",
-      "summary": "Basic 免费档每月有 500 积分，另含 10 分钟 Studio 视频创作或配音。积分可在网页生成配图或短视频，一条带声音的 720p Veo 3.1 Fast 短片消耗 48 积分，每月最多生成 3 条这类视频素材。 适用：Synthesia 网页内的 Veo 3.1、Veo 3.1 Fast、FLUX....",
-      "couponCode": null,
-      "url": "https://www.synthesia.io/pricing",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "每月可领",
-        "免费白嫖"
-      ],
-      "worth": "500 积分",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-05T14:10:00Z",
+      "publishedAt": "2026-12-09T17:56:00Z",
       "expiresAt": null
     },
     {
       "id": "aihot-5c4617b615",
       "title": "蚂蚁百灵每月 1 日送 10 元抵扣券",
       "category": "AI会员与额度",
-      "summary": "每月 1 日向已使用百灵新计费平台的计费账户发 10 元 Token 抵扣券，可抵扣模型 API；当月有效、不结转。月中完成升级不补发当月券，从下月 1 日开始发放。 适用：百灵开放平台上的所有模型，按各模型实际计费金额抵扣",
+      "summary": "每月 1 日向已使用百灵新计费平台的计费账户发 10 元 Token 抵扣券（当月有效、不结转；月中升级次月 1 日起发），新用户注册另送 20 元券。需完成支付宝账号绑定后获取密钥，同时兼容 OpenAI 与 Anthropic 协议，默认限流 2 QPS。约合 Ling-3.2-flash 781 万 Tok...",
       "couponCode": null,
       "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
       "source": "AI 免费额度 (aihot)",
       "tags": [
         "每月可领",
-        "免费白嫖"
+        "免费白嫖",
+        "仅新用户"
       ],
       "worth": "¥10",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-05T14:09:00Z",
+      "publishedAt": "2026-12-09T17:56:00Z",
       "expiresAt": null
+    },
+    {
+      "id": "aihot-b1f770fe80",
+      "title": "PhanthyWork 体验版每 30 天发 3000 积分",
+      "category": "AI会员与额度",
+      "summary": "体验版限时免费。使用中国大陆手机号完成注册和短信验证后，免费套餐每 30 天发放 3,000 积分，登录桌面端并通过设备奖励资格核验后即可使用，可与每日自动签到 300 积分叠加。 适用：体验版限时开放全部模型，含 GLM-5.4、GLM-5.3、Kimi K3.1 Pro、DeepSeek V4.1 Flash...",
+      "couponCode": null,
+      "url": "https://code.phanthy.com/token-plan",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "每月可领",
+        "免费白嫖"
+      ],
+      "worth": "3000 积分",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T17:56:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-533d2542f0",
+      "title": "电信星辰 MaaS 领 10 亿 Token",
+      "category": "AI会员与额度",
+      "summary": "主账号限领一次，子账号不能领。领券后须在电脑端登录星辰 MaaS 控制台完成实名认证，到「开通管理」用券 0 元购买资源包。平台另有按量后付费，开通前在控制台确认额度用完后的计费规则。 适用：Xing4.1-Preview",
+      "couponCode": null,
+      "url": "https://console.teleai.com.cn/model-service-web/coupon",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖"
+      ],
+      "worth": "10 亿 Token",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T17:56:00Z",
+      "expiresAt": "2026-12-15T15:59:00Z"
+    },
+    {
+      "id": "aihot-29adbbeb07",
+      "title": "腾讯云 TokenHub 语言与多模态各送 100 万 Token",
+      "category": "AI会员与额度",
+      "summary": "开通 TokenHub 后，在模型广场或开通管理勾选领取（首次调用也可自动领），语言与多模态理解模型提供 100 万 Token 体验包（1 年有效）。每主账号每模型限领一次，仅抵同名默认推理服务（自建服务独立计费），未开后付费自动停止。文档另注主账号下共享额度，实际以控制台展示为准。 适用：TokenHub 全...",
+      "couponCode": null,
+      "url": "https://cloud.tencent.com/document/product/1823/130053",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖"
+      ],
+      "worth": "免费",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T17:56:00Z",
+      "expiresAt": "2026-12-31T15:59:00Z"
+    },
+    {
+      "id": "aihot-2bdbde9155",
+      "title": "微信小程序送 10 亿 Token 与 10 万张生图",
+      "category": "AI会员与额度",
+      "summary": "在微信公众平台报名，小程序账号限一次。额度限小程序基础库、小程序调用云函数或云托管、云开发控制台。hy3 将于 12 月 30 日零点下线并转 hy4-flash，使用 hunyuan-v3 的代码须一并改为 cloudbase。生图需手动切至 hy-image-v3.5-preview，可抵扣赠额。赠送 Tok...",
+      "couponCode": null,
+      "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖"
+      ],
+      "worth": "10 亿 Token",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T17:56:00Z",
+      "expiresAt": "2026-12-31T15:59:00Z"
+    },
+    {
+      "id": "aihot-a3868c158d",
+      "title": "Agenta 免费版注册赠 500 积分",
+      "category": "AI会员与额度",
+      "summary": "注册 Agenta 云端免费版，组织获赠 500 积分（12 个月有效）；另每月最多 10 天每日赠 75 积分（北京时间 8 点清零）。免绑卡、用完即停。智能体运行时按 50 积分/小时扣分，Gemini 3.7/3.8 Flash 将于 2027 年 1 月起单价翻倍。 适用：Agenta 内置的 Gemin...",
+      "couponCode": null,
+      "url": "https://www.agenta.ai/pricing",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖",
+        "需绑卡记得取消",
+        "免绑卡",
+        "仅新用户"
+      ],
+      "worth": "500 积分",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T17:56:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-79e00ba21c",
+      "title": "Qoder 新人 300 Credits 加两周 Pro",
+      "category": "AI会员与额度",
+      "summary": "在 Qoder CN 官网注册后，首次登录国内版客户端可获 2 周 Pro 试用及 300 Credits；2 周试用期内每日北京时间 10:00 后还可在桌面端、手机端或 IDE 另领 100 通用 Credits（领取后 30 天有效）。额度支持全家桶客户端，不能当 API 使用。 适用：Qoder CN 试...",
+      "couponCode": null,
+      "url": "https://docs.qoder.cn/product-overview/billing-description",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖"
+      ],
+      "worth": "300 Credits",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T17:56:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-92704f58a9",
+      "title": "模思 MOSS-Live-1.1 实时音视频对话限免",
+      "category": "AI会员与额度",
+      "summary": "在 MOSS 开放平台创建接口密钥，通过 WebSocket /v1/realtime 调用 moss-live-1.1 进行实时语音、视频与屏幕共享对话。原价活跃语音 ¥0.25/分、活跃视频 ¥0.40/分，限免期间对话与会话内 WebSearch 均为 ¥0（0 积分、不冻结额度）。每用户最多 3 路并发，...",
+      "couponCode": null,
+      "url": "https://platform.moss.cn/docs/models/moss-live-1.1",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖"
+      ],
+      "worth": "免费",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T17:56:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-490cf0a4ef",
+      "title": "OpenCode 限时免费用 Hy4 flash、DeepSeek 等模型",
+      "category": "AI会员与额度",
+      "summary": "在 OpenCode 内选用免费模型。Hy4 flash 和 DeepSeek V4.1 Flash 零留存不训练。Muse Ember 1.1 限部分地区、有每日上限且留存 30 天（不训练）；SubQ Savant 1.4 有每日上限且留存防滥用。Tidepool Alpha、Seaglass Alpha、I...",
+      "couponCode": null,
+      "url": "https://opencode.ai/docs/console/models/",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖"
+      ],
+      "worth": "免费",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T17:56:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-2bf9b52cf7",
+      "title": "ScaleDown 12 月限免五款专用模型",
+      "category": "AI会员与额度",
+      "summary": "官方文档说明 12 月自助注册创建 API 密钥即可免费使用五款专用解码模型（分类、字段提取、工具调用、长文摘要、上下文压缩），无需绑卡；定价页另标注新账户赠送 5000 万 Token 起步额度，具体可用限额以控制台为准。 适用：Classify、Extract、Toolcall、Summarize、Compr...",
+      "couponCode": null,
+      "url": "https://docs.scaledown.ai/introduction",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖",
+        "需绑卡记得取消",
+        "免绑卡"
+      ],
+      "worth": "免费",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T17:56:00Z",
+      "expiresAt": "2026-12-31T15:59:00Z"
     },
     {
       "id": "aihot-63e0d4b21f",
@@ -1052,25 +868,133 @@
       "worth": "100 积分",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-05T14:08:00Z",
+      "publishedAt": "2026-12-09T16:37:00Z",
       "expiresAt": null
     },
     {
-      "id": "aihot-c2800190da",
-      "title": "EKHOS AI 每天免费本地转写 1 次，最长 30 分钟",
+      "id": "aihot-dd0e1067fc",
+      "title": "华为云码道免费版每日签到领 50 积分",
       "category": "AI会员与额度",
-      "summary": "在 Windows 10 或更新版本安装 EKHOS AI。免费档需验证邮箱，每天登录一次，即可在电脑上离线转写音频、视频或录音。每台电脑限一位用户。 适用：EKHOS AI 免费档的本地 Whisper 语音转写",
+      "summary": "在码道的“活动福利”点击“每日领取”，网页端、小程序、桌面端和 IDE 均可参与。积分用完后停止调用。旧 Token 套餐需先切到积分制，已订购的旧积分套餐当前周期按原套餐规格。 适用：码道内置模型，如 Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flash；自接模型费用另计",
       "couponCode": null,
-      "url": "https://ekhos.ai/membership-account/pricing/",
+      "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
       "source": "AI 免费额度 (aihot)",
       "tags": [
         "每日可领",
         "免费白嫖"
       ],
-      "worth": "1 次",
+      "worth": "50 积分",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-04T14:07:00Z",
+      "publishedAt": "2026-12-09T16:37:00Z",
+      "expiresAt": "2026-12-31T15:59:00Z"
+    },
+    {
+      "id": "aihot-86f8bcee08",
+      "title": "秒悟免费版每天登录领 500 积分",
+      "category": "AI会员与额度",
+      "summary": "免费版每天首次登录获赠 500 积分，可在秒悟的应用内调用模型。例如 DeepSeek V4.1 Flash 每千输入 Token 扣 2 积分、每千输出扣 8 积分。 适用：所有模型，如 Qwen4-Max、DeepSeek V4.1 Flash、Kimi K3.1 Pro、MiniMax M3.1 Flash...",
+      "couponCode": null,
+      "url": "https://docs.meoo.com/pricing",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "每日可领",
+        "免费白嫖"
+      ],
+      "worth": "500 积分",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T16:37:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-a33388efe9",
+      "title": "魔搭社区每天送 200 魔粒调模型 API",
+      "category": "AI会员与额度",
+      "summary": "每日登录领 200 魔粒，绑定阿里云账号后每日再领 50。调用魔搭社区推理需绑定已实名的阿里云账号、完善个人信息并验证邮箱。DeepSeek-V4.1-Flash-1017 每次消耗 2 魔粒，其他模型以模型详情页为准。魔粒也可用于社区内的图像、视频、音频生成及训练。 适用：模型详情页标有「魔搭社区」推理入口的部...",
+      "couponCode": null,
+      "url": "https://modelscope.cn/docs/magicube/intro",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "每日可领",
+        "免费白嫖"
+      ],
+      "worth": "200 魔粒",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T16:37:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-13d4032247",
+      "title": "ACE Music 免费版每天可生成 4 首歌",
+      "category": "AI会员与额度",
+      "summary": "从 ACE Music 注册的免费账号每日刷新，具体额度看账号的“订阅”页。从 ACE Studio 注册的免费账号在 ACE Music 每月刷新 100 积分。v1 系列作品在免费档仅供试听，不能下载或商用。ACE-Step v1.5 XL 基础生成免费，可下载 MP3 并按条款商用。 适用：ACE Musi...",
+      "couponCode": null,
+      "url": "https://acemusic.ai/zh/pricing/",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "每日可领",
+        "免费白嫖"
+      ],
+      "worth": "4 首歌",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T16:37:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-9baf215b70",
+      "title": "Fortytwo 免费调用 DeepSeek V4.1 Flash 1017",
+      "category": "AI会员与额度",
+      "summary": "用邮箱开通 Fortytwo 账号，创建 API 密钥后，选择模型 deepseek/deepseek-v4.1-flash-1017:free。每账号每天最多 300 万未缓存输入和 100 万输出 Token，每小时还有 50 万未缓存输入、10 万输出的上限。免费版用量超限时请求会被拒绝。输入输出会用于改进...",
+      "couponCode": null,
+      "url": "https://docs.fortytwo.network/docs/limits",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "每日可领",
+        "免费白嫖"
+      ],
+      "worth": "免费",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T16:37:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-9f9a3a616f",
+      "title": "PhanthyWork 每日签到领 300 积分",
+      "category": "AI会员与额度",
+      "summary": "打开已登录的桌面客户端，联网后自动签到。同一个账号每天最多领一次，换设备也不会多领，错过当天不能补签。 适用：用于 PhanthyWork 的模型调用，包括 GLM-5.4、Kimi K3 和 DeepSeek V4.1 Flash 1017。；GLM-5.3、GLM-5.3 Flash、Kimi K2.7 Co...",
+      "couponCode": null,
+      "url": "https://code.phanthy.com/work/daily",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "每日可领",
+        "免费白嫖"
+      ],
+      "worth": "300 积分",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T16:37:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-0dd73b7283",
+      "title": "TRAE 每天签到领 100 积分",
+      "category": "AI会员与额度",
+      "summary": "在 TRAE 国内版点头像，菜单里点“签到”，免费账号每天领 100 积分（会员 200）；积分只能在 TRAE 里用。 适用：TRAE 里的所有内置模型，如 GLM-5.3、DeepSeek-V4-Pro 等；Seed-Evolving 只给会员用；DeepSeek V4 Pro",
+      "couponCode": null,
+      "url": "https://docs.trae.cn/ide_plans-and-billing",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "每日可领",
+        "免费白嫖"
+      ],
+      "worth": "100 积分",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T16:37:00Z",
       "expiresAt": null
     },
     {
@@ -1090,7 +1014,25 @@
       "worth": "≈¥33",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-03T14:06:00Z",
+      "publishedAt": "2026-12-09T16:37:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-4014f7f15b",
+      "title": "LiveKit 每月送 2.50 美元模型推理额度",
+      "category": "AI会员与额度",
+      "summary": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2718 万 Token。 适用：Liv...",
+      "couponCode": null,
+      "url": "https://livekit.com/pricing",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "每月可领",
+        "免费白嫖"
+      ],
+      "worth": "≈¥17",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T16:37:00Z",
       "expiresAt": null
     },
     {
@@ -1110,7 +1052,130 @@
       "worth": "1 万 积分",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-03T14:06:00Z",
+      "publishedAt": "2026-12-09T16:37:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-74bfff8739",
+      "title": "TRAE 国内版每月 500 积分",
+      "category": "AI会员与额度",
+      "summary": "TRAE 国内版免费账号每月登录送 500 积分，当月有效，只能在 TRAE 里用。 适用：TRAE 里的所有内置模型，如 GLM-5.3、DeepSeek-V4-Pro 等；Seed-Evolving 只给会员用；DeepSeek V4 Pro",
+      "couponCode": null,
+      "url": "https://www.trae.cn/pricing",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "每月可领",
+        "免费白嫖"
+      ],
+      "worth": "500 积分",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T16:37:00Z",
+      "expiresAt": null
+    },
+    {
+      "id": "aihot-a0c9a8c54e",
+      "title": "硅基流动 Xing4.1-Preview 限时免费",
+      "category": "AI会员与额度",
+      "summary": "完成实名认证后可直接通过硅基流动的模型接口调用。限免期间输入、输出和缓存命中均免费，12 月 16 日起恢复收费。 适用：Xing4.1-Preview",
+      "couponCode": null,
+      "url": "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖"
+      ],
+      "worth": "免费",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T16:37:00Z",
+      "expiresAt": "2026-12-15T15:59:00Z"
+    },
+    {
+      "id": "aihot-64155b4085",
+      "title": "Qoder 国际版 MiniMax M4 每日限免",
+      "category": "AI会员与额度",
+      "summary": "新注册用户和个人版付费老用户（Lite、Pro、Pro+、Ultra）自动获得每日免费额度，各端共享，零积分也能用。每天北京时间 0 点重置，当日用完后继续使用会扣积分。试用期已结束的免费账号、团队版和企业版没有这份额度。12 月 12 日 24 点结束。 适用：Qoder 国际版各适用产品内选择 MiniMax...",
+      "couponCode": null,
+      "url": "https://docs.qoder.com/zh/events/minimax-m4-discount",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖",
+        "仅新用户"
+      ],
+      "worth": "免费",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T16:37:00Z",
+      "expiresAt": "2026-12-12T16:00:00Z"
+    },
+    {
+      "id": "v2ex_deals-1263466",
+      "title": "115 周年庆福利，免费领取几十 T 空间，我领了 60T",
+      "category": "生活与工具",
+      "summary": "https://i.imgur.com/zhyCQ4n.png 14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接：https://115.com/storage/endorse 看看你们能领到多少",
+      "couponCode": null,
+      "url": "https://www.v2ex.com/t/1263466",
+      "source": "V2EX 优惠信息",
+      "tags": [
+        "免费白嫖"
+      ],
+      "worth": null,
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T16:29:46Z",
+      "expiresAt": null
+    },
+    {
+      "id": "v2ex_deals-1263432",
+      "title": "亚马逊免费鸡（AWS 免费 200 刀 Lightsail 5 刀+15 刀/月）",
+      "category": "生活与工具",
+      "summary": "!sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp !zZUrzQjX5EvxM4wTR4UJl6CXxnBxNQcW.webp",
+      "couponCode": null,
+      "url": "https://www.v2ex.com/t/1263432",
+      "source": "V2EX 优惠信息",
+      "tags": [
+        "免费白嫖"
+      ],
+      "worth": null,
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T11:35:21Z",
+      "expiresAt": null
+    },
+    {
+      "id": "v2ex_free-1263410",
+      "title": "「网易云音乐」12 月领免费会员，随机 7 天 左右 ，共 256 天",
+      "category": "软件与云服务",
+      "summary": "1http:/$R3EFNr35d2bdc8$[復淛整段文案并咑閞「网易云音乐」，领免费会员] 黑胶邀请官 五信 送你网易云音乐 12 月黑胶会员卡，领取享 20+会员权益。https://163cn.tv/bmQS3dE3",
+      "couponCode": null,
+      "url": "https://www.v2ex.com/t/1263410",
+      "source": "V2EX 免费赠送",
+      "tags": [
+        "免费白嫖"
+      ],
+      "worth": "免费",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-09T09:17:45Z",
+      "expiresAt": null
+    },
+    {
+      "id": "v2ex_deals-1262766",
+      "title": "MUSE 免费 150 亿互助",
+      "category": "生活与工具",
+      "summary": "https://t.me/musetokenstorebot?start=ref6289609817 30 亿 https://t.me/xingliumusebot?start=ref6289609817 30 亿 https://t.me/MusePromoteBot?start=ref6289609817...",
+      "couponCode": null,
+      "url": "https://www.v2ex.com/t/1262766",
+      "source": "V2EX 优惠信息",
+      "tags": [
+        "免费白嫖"
+      ],
+      "worth": null,
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-07T06:28:44Z",
       "expiresAt": null
     },
     {
@@ -1133,24 +1198,6 @@
       "expiresAt": null
     },
     {
-      "id": "aihot-13d4032247",
-      "title": "ACE Music 免费版每天可生成 4 首歌",
-      "category": "AI会员与额度",
-      "summary": "从 ACE Music 注册的免费账号每日刷新，具体额度看账号的“订阅”页。从 ACE Studio 注册的免费账号在 ACE Music 每月刷新 100 积分。v1 系列作品在免费档仅供试听，不能下载或商用。ACE-Step v1.5 XL 基础生成免费，可下载 MP3 并按条款商用。 适用：ACE Musi...",
-      "couponCode": null,
-      "url": "https://acemusic.ai/zh/pricing/",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "每日可领",
-        "免费白嫖"
-      ],
-      "worth": "4 首歌",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-02T14:05:00Z",
-      "expiresAt": null
-    },
-    {
       "id": "v2ex_free-1261522",
       "title": "[网易云音乐] 黑胶邀请官 牛面 送你网易云音乐 12 月黑胶会员卡，领取享 20+会员权益。https://163cn.tv/bmjEsyHa",
       "category": "软件与云服务",
@@ -1165,24 +1212,6 @@
       "status": "active",
       "pinned": false,
       "publishedAt": "2026-12-02T03:41:28Z",
-      "expiresAt": null
-    },
-    {
-      "id": "aihot-4014f7f15b",
-      "title": "LiveKit 每月送 2.50 美元模型推理额度",
-      "category": "AI会员与额度",
-      "summary": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2717 万 Token。 适用：Liv...",
-      "couponCode": null,
-      "url": "https://livekit.com/pricing",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "每月可领",
-        "免费白嫖"
-      ],
-      "worth": "≈¥17",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-01T14:06:00Z",
       "expiresAt": null
     },
     {
@@ -1217,42 +1246,6 @@
       "status": "active",
       "pinned": false,
       "publishedAt": "2026-12-01T02:44:47Z",
-      "expiresAt": null
-    },
-    {
-      "id": "aihot-9f9a3a616f",
-      "title": "PhanthyWork 每日签到领 300 积分",
-      "category": "AI会员与额度",
-      "summary": "打开已登录的桌面客户端，联网后自动签到。同一个账号每天最多领一次，换设备也不会多领，错过当天不能补签。 适用：用于 PhanthyWork 的模型调用，包括 GLM-5.4、Kimi K3 和 DeepSeek V4.1 Flash 1017。；GLM-5.3、GLM-5.3 Flash、Kimi K2.7 Co...",
-      "couponCode": null,
-      "url": "https://code.phanthy.com/work/daily",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "每日可领",
-        "免费白嫖"
-      ],
-      "worth": "300 积分",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-11-28T14:05:00Z",
-      "expiresAt": null
-    },
-    {
-      "id": "aihot-ba00aa4be9",
-      "title": "书生·端砚测试期每月送免费墨点",
-      "category": "AI会员与额度",
-      "summary": "测试期每月赠送墨点，具体数量在「科研模型」查看；创建 API Key 后可调用平台模型，多个 Key 共用余额。调用按模型当前价格扣点，可在用量查询中查看消耗。 适用：Token Plan 所有模型，如 DeepSeek-V4.1-Flash-1017、GLM-5.3、Qwen3.8-27B；各模型按当前价格消耗...",
-      "couponCode": null,
-      "url": "https://www.shlab.org.cn/news/5444294",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "每月可领",
-        "免费白嫖"
-      ],
-      "worth": "免费",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-11-27T14:11:00Z",
       "expiresAt": null
     },
     {
@@ -1320,38 +1313,6 @@
       "expiresAt": null
     },
     {
-      "id": "v2ex_deals-1257579",
-      "title": "20261117 移动领 1-9 元话费",
-      "category": "生活与工具",
-      "summary": "打开中国移动 APP - 下方中间点击“灵犀” - 发送口令“甘蔗节节高”（今天 10 点开始）",
-      "couponCode": null,
-      "url": "https://www.v2ex.com/t/1257579",
-      "source": "V2EX 优惠信息",
-      "tags": [],
-      "worth": null,
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-11-17T01:12:23Z",
-      "expiresAt": null
-    },
-    {
-      "id": "v2ex_deals-1257151",
-      "title": "BLG 夺冠，B 站给所有人送大会员！定好闹钟今天 12 点！",
-      "category": "软件与云服务",
-      "summary": "BLG 3:1 拿下 S16 冠军，LPL 时隔五年再捧杯。B 站当场宣布：给所有人送大会员！ · 时间：11 月 15 日 12:00 — 11 月 16 日 12:00，限时 24 小时 · 领法：打开 B 站，搜索「大会员」，点领取，站内直接到账 领完可以顺手在「订阅精灵」小程序里记了一笔：免费领的会员也有...",
-      "couponCode": null,
-      "url": "https://www.v2ex.com/t/1257151",
-      "source": "V2EX 优惠信息",
-      "tags": [
-        "免费白嫖"
-      ],
-      "worth": null,
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-11-15T01:25:33Z",
-      "expiresAt": null
-    },
-    {
       "id": "v2ex_free-1257065",
       "title": "「网易云音乐」11 月领免费会员，随机 7 天 左右 ，共 256 天",
       "category": "软件与云服务",
@@ -1366,36 +1327,6 @@
       "status": "active",
       "pinned": false,
       "publishedAt": "2026-11-14T09:22:22Z",
-      "expiresAt": null
-    },
-    {
-      "id": "v2ex_deals-1256334",
-      "title": "20261112 移动领 1-9 元话费",
-      "category": "生活与工具",
-      "summary": "打开中国移动 APP - 下方中间点击“灵犀” - 发送口令“银杏叶黄时”（今天 10 点开始）",
-      "couponCode": null,
-      "url": "https://www.v2ex.com/t/1256334",
-      "source": "V2EX 优惠信息",
-      "tags": [],
-      "worth": null,
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-11-12T01:27:35Z",
-      "expiresAt": null
-    },
-    {
-      "id": "v2ex_deals-1256283",
-      "title": "2026 年 11 月百度网盘 SVIP 怎么买优惠？",
-      "category": "软件与云服务",
-      "summary": "目前官方各平台活动价 196 元（加赠季度会员，折合年均 156.8 元） 京东还可以走返利 不知还有无更优惠的价格？ 去年的讨论帖 /t/1170836",
-      "couponCode": null,
-      "url": "https://www.v2ex.com/t/1256283",
-      "source": "V2EX 优惠信息",
-      "tags": [],
-      "worth": null,
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-11-11T13:20:24Z",
       "expiresAt": null
     },
     {
