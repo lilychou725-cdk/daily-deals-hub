@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-11T06:05:04Z",
-  "total": 79,
+  "updatedAt": "2026-12-12T06:04:09Z",
+  "total": 80,
   "sources": [
     {
       "id": "aihot_free_tokens",
@@ -28,7 +28,7 @@
       "id": "nodeseek_deals",
       "name": "NodeSeek 精选福利",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "worth": "60% OFF Lifetime",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -116,7 +116,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -133,7 +133,7 @@
       "worth": "Up to 45% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -150,7 +150,7 @@
       "worth": "51% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -167,7 +167,7 @@
       "worth": "25% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -184,7 +184,7 @@
       "worth": "30% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -201,7 +201,7 @@
       "worth": "50% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -218,7 +218,7 @@
       "worth": "30% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -235,7 +235,7 @@
       "worth": "20% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -252,7 +252,7 @@
       "worth": null,
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -269,7 +269,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -286,7 +286,7 @@
       "worth": "30% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -303,7 +303,7 @@
       "worth": null,
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -320,7 +320,7 @@
       "worth": "50% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -337,7 +337,7 @@
       "worth": "50% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -354,7 +354,7 @@
       "worth": "60% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -371,7 +371,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -388,7 +388,7 @@
       "worth": "25% off",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -405,7 +405,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -422,7 +422,7 @@
       "worth": "50% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -439,7 +439,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -456,7 +456,7 @@
       "worth": "50% off",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -473,7 +473,7 @@
       "worth": "40% off",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -490,7 +490,7 @@
       "worth": "40% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -507,7 +507,7 @@
       "worth": "30% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
@@ -524,37 +524,52 @@
       "worth": "30% OFF",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T06:05:04Z",
+      "publishedAt": "2026-12-12T06:04:09Z",
       "expiresAt": null
     },
     {
-      "id": "nodeseek-1121787",
-      "title": "zoro云圣诞有折扣吗",
-      "category": "黑五与促销",
-      "summary": "rt",
+      "id": "nodeseek-1124030",
+      "title": "6.3+重置 GPT上大分",
+      "category": "AI会员与额度",
+      "summary": "这个版本的GPT应该没有人喷了吧6.3astra还说额度x3，准备蹬冒烟",
       "couponCode": null,
-      "url": "https://www.nodeseek.com/post-1121787-1",
+      "url": "https://www.nodeseek.com/post-1124030-1",
       "source": "NodeSeek 精选福利",
       "tags": [],
       "worth": null,
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T05:54:57Z",
+      "publishedAt": "2026-12-12T06:02:22Z",
       "expiresAt": null
     },
     {
-      "id": "nodeseek-1121785",
-      "title": "华为云sg机器有办法找客服优化吗",
+      "id": "nodeseek-1124027",
+      "title": "【TQ】cloudleadinno德国9929三网优化三刀每月",
       "category": "软件与云服务",
-      "summary": "之前薅羊毛活动时候，看见有人说开的sg可以找客服优化下。延迟没有问题，但是10%左右的丢包率完全不可用。只要能把这个丢包优化好就行了，我需要部署个udp的小东西上去。",
+      "summary": "IPv4回程IPv4大包回程UDP回程教育网回程国际互联单线程测速报告链接：https://tcpquality.ibsgss.uk/r/rLDvDFEMPW抽奖得来的，没想到是线路机。网络很优，带宽快跑满了",
       "couponCode": null,
-      "url": "https://www.nodeseek.com/post-1121785-1",
+      "url": "https://www.nodeseek.com/post-1124027-1",
       "source": "NodeSeek 精选福利",
       "tags": [],
       "worth": null,
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T05:53:06Z",
+      "publishedAt": "2026-12-12T05:58:53Z",
+      "expiresAt": null
+    },
+    {
+      "id": "nodeseek-1124022",
+      "title": "6.3astra这额度真是神了啊",
+      "category": "AI会员与额度",
+      "summary": "只用6.3astra，预计额度来到3000多刀了",
+      "couponCode": null,
+      "url": "https://www.nodeseek.com/post-1124022-1",
+      "source": "NodeSeek 精选福利",
+      "tags": [],
+      "worth": null,
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-12T05:57:40Z",
       "expiresAt": null
     },
     {
@@ -574,8 +589,27 @@
       "worth": "¥25",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-11T02:05:00Z",
+      "publishedAt": "2026-12-12T04:41:00Z",
       "expiresAt": null
+    },
+    {
+      "id": "aihot-d3e1a2a91e",
+      "title": "TRAE 国内版新用户限时免费用 MiniMax M4",
+      "category": "AI会员与额度",
+      "summary": "北京时间 12 月 9 日 0 点至 12 月 16 日 23:59 新注册 TRAE 国内版账号的用户，登录国内版桌面端即可限时免费使用 MiniMax M4。具体可用量以客户端提示为准。 适用：TRAE 国内版桌面端内的 MiniMax M4；MiniMax-M4",
+      "couponCode": null,
+      "url": "https://forum.trae.cn/t/topic/610660",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖",
+        "仅新用户"
+      ],
+      "worth": "免费",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-12T03:41:00Z",
+      "expiresAt": "2026-12-16T15:59:00Z"
     },
     {
       "id": "aihot-4d9fdd8c4b",
@@ -592,7 +626,7 @@
       "worth": "1 万 Neurons",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T22:41:00Z",
+      "publishedAt": "2026-12-11T22:41:00Z",
       "expiresAt": null
     },
     {
@@ -612,7 +646,7 @@
       "worth": "≈¥334",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T22:41:00Z",
+      "publishedAt": "2026-12-11T22:41:00Z",
       "expiresAt": null
     },
     {
@@ -631,7 +665,7 @@
       "worth": "¥10",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T22:41:00Z",
+      "publishedAt": "2026-12-11T22:41:00Z",
       "expiresAt": null
     },
     {
@@ -649,8 +683,26 @@
       "worth": "3000 积分",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T22:41:00Z",
+      "publishedAt": "2026-12-11T22:41:00Z",
       "expiresAt": null
+    },
+    {
+      "id": "aihot-51c75c88e4",
+      "title": "硅基流动实名认证送 16 元代金券",
+      "category": "AI会员与额度",
+      "summary": "在硅基流动完成实名认证后，手动领一张 16 元通用代金券，老用户也能领；可用于平台上的模型 API。 适用：平台上的所有模型，含 Pro 模型和高速模型；API、批量推理、微调都能用",
+      "couponCode": null,
+      "url": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
+      "source": "AI 免费额度 (aihot)",
+      "tags": [
+        "AI福利",
+        "免费白嫖"
+      ],
+      "worth": "¥16",
+      "status": "active",
+      "pinned": false,
+      "publishedAt": "2026-12-11T22:41:00Z",
+      "expiresAt": "2026-12-31T16:00:00Z"
     },
     {
       "id": "aihot-29adbbeb07",
@@ -667,25 +719,7 @@
       "worth": "免费",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T22:41:00Z",
-      "expiresAt": "2026-12-31T15:59:00Z"
-    },
-    {
-      "id": "aihot-2bdbde9155",
-      "title": "微信小程序送 10 亿 Token 与 10 万张生图",
-      "category": "AI会员与额度",
-      "summary": "在微信公众平台报名，小程序账号限一次。额度限小程序基础库、小程序调用云函数或云托管、云开发控制台。hy3 将于 12 月 30 日零点下线并转 hy4-flash，使用 hunyuan-v3 的代码须一并改为 cloudbase。生图需手动切至 hy-image-v3.5-preview，可抵扣赠额。赠送 Tok...",
-      "couponCode": null,
-      "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "AI福利",
-        "免费白嫖"
-      ],
-      "worth": "10 亿 Token",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-10T22:41:00Z",
+      "publishedAt": "2026-12-11T22:41:00Z",
       "expiresAt": "2026-12-31T15:59:00Z"
     },
     {
@@ -706,7 +740,7 @@
       "worth": "500 积分",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T22:41:00Z",
+      "publishedAt": "2026-12-11T22:41:00Z",
       "expiresAt": null
     },
     {
@@ -724,7 +758,7 @@
       "worth": "300 Credits",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T22:41:00Z",
+      "publishedAt": "2026-12-11T22:41:00Z",
       "expiresAt": null
     },
     {
@@ -743,7 +777,7 @@
       "worth": "100 积分",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": null
     },
     {
@@ -761,7 +795,7 @@
       "worth": "50 积分",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": "2026-12-31T15:59:00Z"
     },
     {
@@ -779,7 +813,7 @@
       "worth": "120 积分",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": "2026-12-15T16:00:00Z"
     },
     {
@@ -797,7 +831,7 @@
       "worth": "500 积分",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": null
     },
     {
@@ -815,7 +849,7 @@
       "worth": "200 魔粒",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": null
     },
     {
@@ -833,7 +867,7 @@
       "worth": "4 首歌",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": null
     },
     {
@@ -851,7 +885,7 @@
       "worth": "免费",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": null
     },
     {
@@ -869,7 +903,7 @@
       "worth": "300 积分",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": null
     },
     {
@@ -887,7 +921,7 @@
       "worth": "100 积分",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": null
     },
     {
@@ -907,25 +941,7 @@
       "worth": "≈¥33",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
-      "expiresAt": null
-    },
-    {
-      "id": "aihot-4014f7f15b",
-      "title": "LiveKit 每月送 2.50 美元模型推理额度",
-      "category": "AI会员与额度",
-      "summary": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2717 万 Token。 适用：Liv...",
-      "couponCode": null,
-      "url": "https://livekit.com/pricing",
-      "source": "AI 免费额度 (aihot)",
-      "tags": [
-        "每月可领",
-        "免费白嫖"
-      ],
-      "worth": "≈¥17",
-      "status": "active",
-      "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": null
     },
     {
@@ -945,7 +961,7 @@
       "worth": "1 万 积分",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": null
     },
     {
@@ -963,7 +979,7 @@
       "worth": "500 积分",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": null
     },
     {
@@ -981,7 +997,7 @@
       "worth": "10 亿 Token",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": "2026-12-15T15:59:00Z"
     },
     {
@@ -999,7 +1015,7 @@
       "worth": "免费",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": "2026-12-15T15:59:00Z"
     },
     {
@@ -1018,7 +1034,7 @@
       "worth": "免费",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": "2026-12-12T16:00:00Z"
     },
     {
@@ -1037,7 +1053,7 @@
       "worth": "免费",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": "2026-12-12T16:00:00Z"
     },
     {
@@ -1055,7 +1071,7 @@
       "worth": "免费",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": "2026-12-17T04:00:00Z"
     },
     {
@@ -1076,25 +1092,22 @@
       "worth": "≈¥167",
       "status": "active",
       "pinned": false,
-      "publishedAt": "2026-12-10T16:41:00Z",
+      "publishedAt": "2026-12-11T16:41:00Z",
       "expiresAt": null
     },
     {
-      "id": "aihot-b4d57425ce",
-      "title": "LandingAI 新用户领 1000 文档识别积分",
+      "id": "aihot-4014f7f15b",
+      "title": "LiveKit 每月送 2.50 美元模型推理额度",
       "category": "AI会员与额度",
-      "summary": "新账号自动进入 Explore 档，获 1000 积分，官网体验台和模型接口共用。以 DPT-3 Pro 处理典型商务文档为例，标准档约 1.5 积分一页，这份额度约可处理 660 页。用完后可按需购买积分。 适用：LandingAI 文档识别额度，可用于 DPT-3 Pro、DPT-3 Verity 等文档解析...",
+      "summary": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2720 万 Token。 适用：Liv...",
       "couponCode": null,
-      "url": "https://landing.ai/pricing-agentic-apis",
+      "url": "https://livekit.com/pricing",
       "source": "AI 免费额度 (aihot)",
       "tags": [
-        "AI福利",
-        "免费白嫖",
-        "需绑卡记得取消",
-        "免绑卡",
-        "仅新用户"
+        "每月可领",
+        "免费白嫖"
       ],
-      "worth": "≈¥67",
+      "worth": "≈¥17",
       "status": "active",
       "pinned": false,
       "publishedAt": "2026-12-10T16:41:00Z",
