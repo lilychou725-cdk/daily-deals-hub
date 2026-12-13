@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-12T06:04:11Z",
+  "updatedAt": "2026-12-13T04:49:52Z",
   "total": 20,
   "sources": [
     {
@@ -102,7 +102,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.17181",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17181",
       "githubUrl": "https://github.com/Halley-Lab/Awesome-3D-Coding",
-      "upvotes": 122,
+      "upvotes": 130,
       "readTime": null,
       "tags": [
         "3D generative models",
@@ -124,7 +124,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.14777",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.14777",
       "githubUrl": "https://github.com/GenuX-Tech/ObjectAnchor",
-      "upvotes": 87,
+      "upvotes": 93,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -143,32 +143,13 @@
       "arxivUrl": "https://arxiv.org/abs/2612.17246",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17246",
       "githubUrl": "https://github.com/muzishen/Awesome-Latent-Knowledge",
-      "upvotes": 85,
+      "upvotes": 87,
       "readTime": null,
       "tags": [
         "large foundation models",
         "latent knowledge",
         "parametric knowledge",
         "开源代码"
-      ],
-      "publishedAt": "2026-12-09T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.17172",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-      "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based a…",
-      "url": "https://huggingface.co/papers/2612.17172",
-      "arxivId": "2612.17172",
-      "arxivUrl": "https://arxiv.org/abs/2612.17172",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17172",
-      "githubUrl": null,
-      "upvotes": 50,
-      "readTime": null,
-      "tags": [
-        "热门论文"
       ],
       "publishedAt": "2026-12-09T19:00:00Z"
     },
@@ -184,10 +165,71 @@
       "arxivUrl": "https://arxiv.org/abs/2612.15631",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.15631",
       "githubUrl": "https://github.com/QwenLM/Qwen-SVG",
-      "upvotes": 49,
+      "upvotes": 57,
       "readTime": null,
       "tags": [
         "开源代码"
+      ],
+      "publishedAt": "2026-12-08T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.17172",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based a…",
+      "url": "https://huggingface.co/papers/2612.17172",
+      "arxivId": "2612.17172",
+      "arxivUrl": "https://arxiv.org/abs/2612.17172",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17172",
+      "githubUrl": null,
+      "upvotes": 52,
+      "readTime": null,
+      "tags": [
+        "热门论文"
+      ],
+      "publishedAt": "2026-12-09T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.15464",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+      "summary": "EditAnimate enables text-guided edits to motion attributes in character image animation while preserving the reference video's remaining motion, using instruction contrast in a flow-matching objective to avoid copying the reference motion.",
+      "url": "https://huggingface.co/papers/2612.15464",
+      "arxivId": "2612.15464",
+      "arxivUrl": "https://arxiv.org/abs/2612.15464",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.15464",
+      "githubUrl": null,
+      "upvotes": 42,
+      "readTime": null,
+      "tags": [
+        "character image animation",
+        "video generative models",
+        "fine-tuning"
+      ],
+      "publishedAt": "2026-12-08T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.15910",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+      "summary": "StruC generates editable SVGs from raster images by learning layered contour occupancy and local contour fragments with structured latent flow models, improving structural recovery and editability.",
+      "url": "https://huggingface.co/papers/2612.15910",
+      "arxivId": "2612.15910",
+      "arxivUrl": "https://arxiv.org/abs/2612.15910",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.15910",
+      "githubUrl": null,
+      "upvotes": 40,
+      "readTime": null,
+      "tags": [
+        "image-conditioned SVG generation",
+        "spatially structured contour representation",
+        "contour occupancy"
       ],
       "publishedAt": "2026-12-08T19:00:00Z"
     },
@@ -203,7 +245,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.16918",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.16918",
       "githubUrl": "https://github.com/Weiyu0726/MiDiVLA",
-      "upvotes": 35,
+      "upvotes": 37,
       "readTime": null,
       "tags": [
         "vision-language-action models",
@@ -214,25 +256,26 @@
       "publishedAt": "2026-12-09T19:00:00Z"
     },
     {
-      "id": "hf-2612.15910",
+      "id": "hf-2612.17346",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "StruC: Structured SVG Generation via Contour Latent Flow",
-      "summary": "StruC generates editable SVGs from raster images by learning layered contour occupancy and local contour fragments with structured latent flow models, improving structural recovery and editability.",
-      "url": "https://huggingface.co/papers/2612.15910",
-      "arxivId": "2612.15910",
-      "arxivUrl": "https://arxiv.org/abs/2612.15910",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.15910",
-      "githubUrl": null,
-      "upvotes": 35,
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "summary": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
+      "url": "https://huggingface.co/papers/2612.17346",
+      "arxivId": "2612.17346",
+      "arxivUrl": "https://arxiv.org/abs/2612.17346",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17346",
+      "githubUrl": "https://github.com/Hongyang-Du/code_as_pixels",
+      "upvotes": 36,
       "readTime": null,
       "tags": [
-        "image-conditioned SVG generation",
-        "spatially structured contour representation",
-        "contour occupancy"
+        "diffusion",
+        "flow-matching models",
+        "image generation",
+        "开源代码"
       ],
-      "publishedAt": "2026-12-08T19:00:00Z"
+      "publishedAt": "2026-12-09T19:00:00Z"
     },
     {
       "id": "hf-2612.15230",
@@ -265,7 +308,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.16321",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.16321",
       "githubUrl": null,
-      "upvotes": 31,
+      "upvotes": 32,
       "readTime": null,
       "tags": [
         "multimodal large language models",
@@ -275,70 +318,23 @@
       "publishedAt": "2026-12-09T19:00:00Z"
     },
     {
-      "id": "hf-2612.17346",
+      "id": "hf-2612.14377",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-      "summary": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
-      "url": "https://huggingface.co/papers/2612.17346",
-      "arxivId": "2612.17346",
-      "arxivUrl": "https://arxiv.org/abs/2612.17346",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17346",
-      "githubUrl": "https://github.com/Hongyang-Du/code_as_pixels",
-      "upvotes": 31,
+      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+      "summary": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-…",
+      "url": "https://huggingface.co/papers/2612.14377",
+      "arxivId": "2612.14377",
+      "arxivUrl": "https://arxiv.org/abs/2612.14377",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.14377",
+      "githubUrl": "https://github.com/kaname-madoka18/MobileRUA",
+      "upvotes": 32,
       "readTime": null,
       "tags": [
-        "diffusion",
-        "flow-matching models",
-        "image generation",
         "开源代码"
       ],
-      "publishedAt": "2026-12-09T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.16851",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
-      "summary": "Planopolis generates detailed semantic urban meshes from semantic and height maps by cascading semantic conditioning across generation stages and using video diffusion for realistic, text-controllable urban appearances.",
-      "url": "https://huggingface.co/papers/2612.16851",
-      "arxivId": "2612.16851",
-      "arxivUrl": "https://arxiv.org/abs/2612.16851",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.16851",
-      "githubUrl": "https://github.com/cvlab-kaist/Planopolis",
-      "upvotes": 29,
-      "readTime": null,
-      "tags": [
-        "3D generative model",
-        "Cascaded Semantic Conditioning",
-        "semantic conditioning",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-09T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.16984",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Can Coding Agents Build Search Engines?",
-      "summary": "A benchmark of 47 realistic tasks evaluates coding agents on building and optimizing search engines, revealing limitations in task adaptation, quality-latency trade-offs, validation feedback use, and generalization to unseen queries.",
-      "url": "https://huggingface.co/papers/2612.16984",
-      "arxivId": "2612.16984",
-      "arxivUrl": "https://arxiv.org/abs/2612.16984",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.16984",
-      "githubUrl": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
-      "upvotes": 29,
-      "readTime": null,
-      "tags": [
-        "coding agents",
-        "LLMs",
-        "open-weight LLMs",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-09T19:00:00Z"
+      "publishedAt": "2026-12-08T19:00:00Z"
     },
     {
       "id": "arxiv-2612.17347",
