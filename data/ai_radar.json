@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-13T04:49:52Z",
+  "updatedAt": "2026-12-14T03:57:33Z",
   "total": 20,
   "sources": [
     {
@@ -102,7 +102,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.17181",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17181",
       "githubUrl": "https://github.com/Halley-Lab/Awesome-3D-Coding",
-      "upvotes": 130,
+      "upvotes": 138,
       "readTime": null,
       "tags": [
         "3D generative models",
@@ -113,23 +113,23 @@
       "publishedAt": "2026-12-09T19:00:00Z"
     },
     {
-      "id": "hf-2612.14777",
+      "id": "hf-2612.17172",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
-      "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly esta…",
-      "url": "https://huggingface.co/papers/2612.14777",
-      "arxivId": "2612.14777",
-      "arxivUrl": "https://arxiv.org/abs/2612.14777",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.14777",
-      "githubUrl": "https://github.com/GenuX-Tech/ObjectAnchor",
-      "upvotes": 93,
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based a…",
+      "url": "https://huggingface.co/papers/2612.17172",
+      "arxivId": "2612.17172",
+      "arxivUrl": "https://arxiv.org/abs/2612.17172",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17172",
+      "githubUrl": null,
+      "upvotes": 98,
       "readTime": null,
       "tags": [
-        "开源代码"
+        "热门论文"
       ],
-      "publishedAt": "2026-12-08T19:00:00Z"
+      "publishedAt": "2026-12-09T19:00:00Z"
     },
     {
       "id": "hf-2612.17246",
@@ -143,7 +143,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.17246",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17246",
       "githubUrl": "https://github.com/muzishen/Awesome-Latent-Knowledge",
-      "upvotes": 87,
+      "upvotes": 90,
       "readTime": null,
       "tags": [
         "large foundation models",
@@ -165,50 +165,10 @@
       "arxivUrl": "https://arxiv.org/abs/2612.15631",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.15631",
       "githubUrl": "https://github.com/QwenLM/Qwen-SVG",
-      "upvotes": 57,
+      "upvotes": 71,
       "readTime": null,
       "tags": [
         "开源代码"
-      ],
-      "publishedAt": "2026-12-08T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.17172",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-      "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based a…",
-      "url": "https://huggingface.co/papers/2612.17172",
-      "arxivId": "2612.17172",
-      "arxivUrl": "https://arxiv.org/abs/2612.17172",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17172",
-      "githubUrl": null,
-      "upvotes": 52,
-      "readTime": null,
-      "tags": [
-        "热门论文"
-      ],
-      "publishedAt": "2026-12-09T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.15464",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
-      "summary": "EditAnimate enables text-guided edits to motion attributes in character image animation while preserving the reference video's remaining motion, using instruction contrast in a flow-matching objective to avoid copying the reference motion.",
-      "url": "https://huggingface.co/papers/2612.15464",
-      "arxivId": "2612.15464",
-      "arxivUrl": "https://arxiv.org/abs/2612.15464",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.15464",
-      "githubUrl": null,
-      "upvotes": 42,
-      "readTime": null,
-      "tags": [
-        "character image animation",
-        "video generative models",
-        "fine-tuning"
       ],
       "publishedAt": "2026-12-08T19:00:00Z"
     },
@@ -224,7 +184,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.15910",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.15910",
       "githubUrl": null,
-      "upvotes": 40,
+      "upvotes": 43,
       "readTime": null,
       "tags": [
         "image-conditioned SVG generation",
@@ -232,28 +192,6 @@
         "contour occupancy"
       ],
       "publishedAt": "2026-12-08T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.16918",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
-      "summary": "A framework learns latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling, uses them as pseudo-labels to pretrain vision-language-action models, and adapts with limited robot data to improve manipulation success.",
-      "url": "https://huggingface.co/papers/2612.16918",
-      "arxivId": "2612.16918",
-      "arxivUrl": "https://arxiv.org/abs/2612.16918",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.16918",
-      "githubUrl": "https://github.com/Weiyu0726/MiDiVLA",
-      "upvotes": 37,
-      "readTime": null,
-      "tags": [
-        "vision-language-action models",
-        "VLA models",
-        "latent actions",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-09T19:00:00Z"
     },
     {
       "id": "hf-2612.17346",
@@ -267,12 +205,34 @@
       "arxivUrl": "https://arxiv.org/abs/2612.17346",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17346",
       "githubUrl": "https://github.com/Hongyang-Du/code_as_pixels",
-      "upvotes": 36,
+      "upvotes": 41,
       "readTime": null,
       "tags": [
         "diffusion",
         "flow-matching models",
         "image generation",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-09T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.16918",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+      "summary": "A framework learns latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling, uses them as pseudo-labels to pretrain vision-language-action models, and adapts with limited robot data to improve manipulation success.",
+      "url": "https://huggingface.co/papers/2612.16918",
+      "arxivId": "2612.16918",
+      "arxivUrl": "https://arxiv.org/abs/2612.16918",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.16918",
+      "githubUrl": "https://github.com/Weiyu0726/MiDiVLA",
+      "upvotes": 38,
+      "readTime": null,
+      "tags": [
+        "vision-language-action models",
+        "VLA models",
+        "latent actions",
         "开源代码"
       ],
       "publishedAt": "2026-12-09T19:00:00Z"
@@ -289,12 +249,56 @@
       "arxivUrl": "https://arxiv.org/abs/2612.15230",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.15230",
       "githubUrl": null,
-      "upvotes": 33,
+      "upvotes": 37,
       "readTime": null,
       "tags": [
         "热门论文"
       ],
       "publishedAt": "2026-12-08T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.16851",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+      "summary": "Planopolis generates detailed semantic urban meshes from semantic and height maps by cascading semantic conditioning across generation stages and using video diffusion for realistic, text-controllable urban appearances.",
+      "url": "https://huggingface.co/papers/2612.16851",
+      "arxivId": "2612.16851",
+      "arxivUrl": "https://arxiv.org/abs/2612.16851",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.16851",
+      "githubUrl": "https://github.com/cvlab-kaist/Planopolis",
+      "upvotes": 33,
+      "readTime": null,
+      "tags": [
+        "3D generative model",
+        "Cascaded Semantic Conditioning",
+        "semantic conditioning",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-09T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.16984",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Can Coding Agents Build Search Engines?",
+      "summary": "A benchmark of 47 realistic tasks evaluates coding agents on building and optimizing search engines, revealing limitations in task adaptation, quality-latency trade-offs, validation feedback use, and generalization to unseen queries.",
+      "url": "https://huggingface.co/papers/2612.16984",
+      "arxivId": "2612.16984",
+      "arxivUrl": "https://arxiv.org/abs/2612.16984",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.16984",
+      "githubUrl": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
+      "upvotes": 33,
+      "readTime": null,
+      "tags": [
+        "coding agents",
+        "LLMs",
+        "open-weight LLMs",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-09T19:00:00Z"
     },
     {
       "id": "hf-2612.16321",
@@ -318,35 +322,37 @@
       "publishedAt": "2026-12-09T19:00:00Z"
     },
     {
-      "id": "hf-2612.14377",
+      "id": "hf-2611.38678",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
-      "summary": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-…",
-      "url": "https://huggingface.co/papers/2612.14377",
-      "arxivId": "2612.14377",
-      "arxivUrl": "https://arxiv.org/abs/2612.14377",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.14377",
-      "githubUrl": "https://github.com/kaname-madoka18/MobileRUA",
+      "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+      "summary": "Causal Self Forcing trains few-step autoregressive video world models by having a Diffusion-Forcing teacher score on-policy student rollouts under noised history, improving long video generation over matched distillation baselines and larger models.",
+      "url": "https://huggingface.co/papers/2611.38678",
+      "arxivId": "2611.38678",
+      "arxivUrl": "https://arxiv.org/abs/2611.38678",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.38678",
+      "githubUrl": null,
       "upvotes": 32,
       "readTime": null,
       "tags": [
-        "开源代码"
+        "Distribution Matching Distillation (DMD)",
+        "autoregressive video world models",
+        "bidirectional teachers"
       ],
-      "publishedAt": "2026-12-08T19:00:00Z"
+      "publishedAt": "2026-11-27T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.17347",
+      "id": "arxiv-2612.18514",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after w…",
-      "url": "https://arxiv.org/abs/2612.17347",
-      "arxivId": "2612.17347",
-      "arxivUrl": "https://arxiv.org/abs/2612.17347",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17347",
+      "title": "Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals",
+      "summary": "Ethical response refusals are a key mechanism for aligning large language models (LLMs) with safety constraints, yet recent evidence shows that users systematically penalize such refusals in comparative evaluations. While this \"refusal penalty\" is well documented, little is know…",
+      "url": "https://arxiv.org/abs/2612.18514",
+      "arxivId": "2612.18514",
+      "arxivUrl": "https://arxiv.org/abs/2612.18514",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.18514",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -354,19 +360,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-10T18:59:59Z"
+      "publishedAt": "2026-12-11T13:48:02Z"
     },
     {
-      "id": "arxiv-2612.17336",
+      "id": "arxiv-2612.18501",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Agentic Video Motion Editing with Point Tracks",
-      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instructio…",
-      "url": "https://arxiv.org/abs/2612.17336",
-      "arxivId": "2612.17336",
-      "arxivUrl": "https://arxiv.org/abs/2612.17336",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17336",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics…",
+      "url": "https://arxiv.org/abs/2612.18501",
+      "arxivId": "2612.18501",
+      "arxivUrl": "https://arxiv.org/abs/2612.18501",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.18501",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -374,19 +380,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-10T18:59:33Z"
+      "publishedAt": "2026-12-11T13:36:29Z"
     },
     {
-      "id": "arxiv-2612.17333",
+      "id": "arxiv-2612.18500",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access…",
-      "url": "https://arxiv.org/abs/2612.17333",
-      "arxivId": "2612.17333",
-      "arxivUrl": "https://arxiv.org/abs/2612.17333",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17333",
+      "title": "EO-DINO: Self-Distillation with No Labels for Earth Observation",
+      "summary": "We introduce EO-DINO, an Earth observation foundation model that extends DINO-style self-distillation to optical and radar imagery through sensor-specific inputs and a shared encoder. The model combines a shared vision encoder with three lightweight sensor-specific input adapter…",
+      "url": "https://arxiv.org/abs/2612.18500",
+      "arxivId": "2612.18500",
+      "arxivUrl": "https://arxiv.org/abs/2612.18500",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.18500",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -394,19 +400,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-10T18:59:30Z"
+      "publishedAt": "2026-12-11T13:36:22Z"
     },
     {
-      "id": "arxiv-2612.17326",
+      "id": "arxiv-2612.18498",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
-      "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, proces…",
-      "url": "https://arxiv.org/abs/2612.17326",
-      "arxivId": "2612.17326",
-      "arxivUrl": "https://arxiv.org/abs/2612.17326",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17326",
+      "title": "ResGate: A Category Firewall for Selectively Serving Abliterated Language Models",
+      "summary": "Standard language models frequently refuse legitimate cybersecurity prompts, leading security researchers to remove refusal directions from open-weight models (\"abliteration\"). However, an abliterated model complies not only with cybersecurity requests, but also with far more da…",
+      "url": "https://arxiv.org/abs/2612.18498",
+      "arxivId": "2612.18498",
+      "arxivUrl": "https://arxiv.org/abs/2612.18498",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.18498",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -414,19 +420,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-10T18:58:48Z"
+      "publishedAt": "2026-12-11T13:33:49Z"
     },
     {
-      "id": "arxiv-2612.17324",
+      "id": "arxiv-2612.18491",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
-      "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a…",
-      "url": "https://arxiv.org/abs/2612.17324",
-      "arxivId": "2612.17324",
-      "arxivUrl": "https://arxiv.org/abs/2612.17324",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17324",
+      "title": "Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses",
+      "summary": "Indexed-block accesses, where each index identifies a contiguous sequence of elements in memory rather than a single element, arise in data-intensive workloads such as graph processing and LLM inference employing contextual sparsity and vector quantization. Efficient support for…",
+      "url": "https://arxiv.org/abs/2612.18491",
+      "arxivId": "2612.18491",
+      "arxivUrl": "https://arxiv.org/abs/2612.18491",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.18491",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -434,19 +440,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-10T18:58:45Z"
+      "publishedAt": "2026-12-11T13:27:00Z"
     },
     {
-      "id": "arxiv-2612.17322",
+      "id": "arxiv-2612.18456",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
-      "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempted to optimize the system throughput of warehouses by optimi…",
-      "url": "https://arxiv.org/abs/2612.17322",
-      "arxivId": "2612.17322",
-      "arxivUrl": "https://arxiv.org/abs/2612.17322",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17322",
+      "title": "AI for the Energy System - Review of a joint Workshop by IEA Wind Tasks 51 and 63",
+      "summary": "This paper reports the findings of a workshop on AI in the Energy System held in April 2026 in Paris and organised jointly by IEA Wind Tasks 51 and 25/63. Electric grid systems aiming to operate with high penetrations of weatherdriven renewable generation and other weather-relat…",
+      "url": "https://arxiv.org/abs/2612.18456",
+      "arxivId": "2612.18456",
+      "arxivUrl": "https://arxiv.org/abs/2612.18456",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.18456",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -454,19 +460,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-10T18:58:23Z"
+      "publishedAt": "2026-12-11T12:55:47Z"
     },
     {
-      "id": "arxiv-2612.17319",
+      "id": "arxiv-2612.18450",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
-      "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with ver…",
-      "url": "https://arxiv.org/abs/2612.17319",
-      "arxivId": "2612.17319",
-      "arxivUrl": "https://arxiv.org/abs/2612.17319",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17319",
+      "title": "ReachabilityBench: Diagnosing LLMs on Controlled Method-Reachability Tasks",
+      "summary": "Large language models have been used for a variety of software engineering tasks. Existing benchmarks assess these models mostly based on the correctness of their answers. However, such an assessment provides little information about why models produce correct or incorrect answe…",
+      "url": "https://arxiv.org/abs/2612.18450",
+      "arxivId": "2612.18450",
+      "arxivUrl": "https://arxiv.org/abs/2612.18450",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.18450",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -474,19 +480,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-10T18:57:36Z"
+      "publishedAt": "2026-12-11T12:49:53Z"
     },
     {
-      "id": "arxiv-2612.17312",
+      "id": "arxiv-2612.18449",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
-      "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient c…",
-      "url": "https://arxiv.org/abs/2612.17312",
-      "arxivId": "2612.17312",
-      "arxivUrl": "https://arxiv.org/abs/2612.17312",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.17312",
+      "title": "Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models",
+      "summary": "Fast-WAM enables efficient robot control without generating future videos at inference, but exhibits weaker generalization than future-conditioned and joint-prediction variants on more challenging benchmarks such as LIBERO-Plus. We investigate a possible representation bottlenec…",
+      "url": "https://arxiv.org/abs/2612.18449",
+      "arxivId": "2612.18449",
+      "arxivUrl": "https://arxiv.org/abs/2612.18449",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.18449",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -494,7 +500,7 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-10T18:56:02Z"
+      "publishedAt": "2026-12-11T12:49:03Z"
     }
   ]
 }
