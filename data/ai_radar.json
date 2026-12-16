@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-16T06:05:10Z",
+  "updatedAt": "2026-12-16T21:20:37Z",
   "total": 20,
   "sources": [
     {
@@ -91,23 +91,23 @@
   ],
   "items": [
     {
-      "id": "hf-2612.21728",
+      "id": "hf-2612.22573",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-      "summary": "AuxGeoWAM uses an auxiliary geometry diffusion transformer to supervise a robotic policy backbone with ground-truth XYZ point maps, improving manipulation success without requiring geometric inputs at inference.",
-      "url": "https://huggingface.co/papers/2612.21728",
-      "arxivId": "2612.21728",
-      "arxivUrl": "https://arxiv.org/abs/2612.21728",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.21728",
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
+      "url": "https://huggingface.co/papers/2612.22573",
+      "arxivId": "2612.22573",
+      "arxivUrl": "https://arxiv.org/abs/2612.22573",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.22573",
       "githubUrl": null,
-      "upvotes": 43,
+      "upvotes": 219,
       "readTime": null,
       "tags": [
-        "World action models (WAMs)",
-        "robotic manipulation",
-        "joint visual prediction and action generation"
+        "visual encoders",
+        "latent prediction",
+        "360° panoramic geometry"
       ],
       "publishedAt": "2026-12-13T19:00:00Z"
     },
@@ -123,34 +123,12 @@
       "arxivUrl": "https://arxiv.org/abs/2612.22396",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.22396",
       "githubUrl": "https://github.com/HiDream-ai/API-World",
-      "upvotes": 41,
+      "upvotes": 90,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-13T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.18082",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
-      "summary": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks.",
-      "url": "https://huggingface.co/papers/2612.18082",
-      "arxivId": "2612.18082",
-      "arxivUrl": "https://arxiv.org/abs/2612.18082",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.18082",
-      "githubUrl": "https://github.com/camel-ai/camel",
-      "upvotes": 37,
-      "readTime": null,
-      "tags": [
-        "multi-agent systems",
-        "scaling laws of agents",
-        "CAMEL",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-10T19:00:00Z"
     },
     {
       "id": "hf-2612.22951",
@@ -164,93 +142,12 @@
       "arxivUrl": "https://arxiv.org/abs/2612.22951",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.22951",
       "githubUrl": "https://github.com/TencentARC/JiT-World",
-      "upvotes": 32,
+      "upvotes": 61,
       "readTime": null,
       "tags": [
         "agentic world model",
         "coding agents",
         "streaming video model",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-13T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.22573",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
-      "summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
-      "url": "https://huggingface.co/papers/2612.22573",
-      "arxivId": "2612.22573",
-      "arxivUrl": "https://arxiv.org/abs/2612.22573",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.22573",
-      "githubUrl": null,
-      "upvotes": 31,
-      "readTime": null,
-      "tags": [
-        "visual encoders",
-        "latent prediction",
-        "360° panoramic geometry"
-      ],
-      "publishedAt": "2026-12-13T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.22942",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-      "summary": "A pretrained video-diffusion 3D point tracker is repurposed as a manipulation policy that forecasts dense 3D scene motion and predicts robot actions, enabling zero-shot real-world transfer and adaptation from few demonstrations.",
-      "url": "https://huggingface.co/papers/2612.22942",
-      "arxivId": "2612.22942",
-      "arxivUrl": "https://arxiv.org/abs/2612.22942",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.22942",
-      "githubUrl": "https://github.com/cvlab-kaist/TAM",
-      "upvotes": 31,
-      "readTime": null,
-      "tags": [
-        "Track Action Model",
-        "video-diffusion",
-        "3D point tracker",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-13T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.20551",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
-      "summary": "Sustained LLM self-evolution depends on continually generating training data suited to the model's current state rather than relying on static corpora or manually escalating surface complexity. We introduce SENS (Self-Evolution via Needs-Driven Synthesis), which uses a model's p…",
-      "url": "https://huggingface.co/papers/2612.20551",
-      "arxivId": "2612.20551",
-      "arxivUrl": "https://arxiv.org/abs/2612.20551",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.20551",
-      "githubUrl": null,
-      "upvotes": 28,
-      "readTime": null,
-      "tags": [
-        "热门论文"
-      ],
-      "publishedAt": "2026-12-12T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.21257",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
-      "summary": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data sel…",
-      "url": "https://huggingface.co/papers/2612.21257",
-      "arxivId": "2612.21257",
-      "arxivUrl": "https://arxiv.org/abs/2612.21257",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.21257",
-      "githubUrl": "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness",
-      "upvotes": 22,
-      "readTime": null,
-      "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-13T19:00:00Z"
@@ -267,7 +164,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.11004",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.11004",
       "githubUrl": "https://github.com/SeerRay-Lab/AV-DuplexBench",
-      "upvotes": 20,
+      "upvotes": 39,
       "readTime": null,
       "tags": [
         "full-duplex audio-visual interaction",
@@ -278,40 +175,40 @@
       "publishedAt": "2026-12-14T19:00:00Z"
     },
     {
-      "id": "hf-2612.18693",
+      "id": "hf-2612.22942",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
-      "summary": "LiveSpace is a training-free framework that incrementally builds online spatial memory from continuous video and uses query-aware plan-retrieve-answer with a frozen MLLM to answer spatial questions accurately and with low latency.",
-      "url": "https://huggingface.co/papers/2612.18693",
-      "arxivId": "2612.18693",
-      "arxivUrl": "https://arxiv.org/abs/2612.18693",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.18693",
-      "githubUrl": "https://github.com/YoungbeomYoo/LiveSpace",
-      "upvotes": 19,
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "summary": "A pretrained video-diffusion 3D point tracker is repurposed as a manipulation policy that forecasts dense 3D scene motion and predicts robot actions, enabling zero-shot real-world transfer and adaptation from few demonstrations.",
+      "url": "https://huggingface.co/papers/2612.22942",
+      "arxivId": "2612.22942",
+      "arxivUrl": "https://arxiv.org/abs/2612.22942",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.22942",
+      "githubUrl": "https://github.com/cvlab-kaist/TAM",
+      "upvotes": 36,
       "readTime": null,
       "tags": [
-        "training-free framework",
-        "online spatial memory construction",
-        "query-aware reasoning",
+        "Track Action Model",
+        "video-diffusion",
+        "3D point tracker",
         "开源代码"
       ],
-      "publishedAt": "2026-12-10T19:00:00Z"
+      "publishedAt": "2026-12-13T19:00:00Z"
     },
     {
-      "id": "hf-2612.21970",
+      "id": "hf-2612.21257",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-      "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtR…",
-      "url": "https://huggingface.co/papers/2612.21970",
-      "arxivId": "2612.21970",
-      "arxivUrl": "https://arxiv.org/abs/2612.21970",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.21970",
-      "githubUrl": "https://github.com/facebookresearch/ArtRL",
-      "upvotes": 18,
+      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+      "summary": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data sel…",
+      "url": "https://huggingface.co/papers/2612.21257",
+      "arxivId": "2612.21257",
+      "arxivUrl": "https://arxiv.org/abs/2612.21257",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.21257",
+      "githubUrl": "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness",
+      "upvotes": 35,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -330,10 +227,112 @@
       "arxivUrl": "https://arxiv.org/abs/2612.24800",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.24800",
       "githubUrl": "https://github.com/InternLM/Sage-Evolve",
-      "upvotes": 15,
+      "upvotes": 33,
       "readTime": null,
       "tags": [
         "开源代码"
+      ],
+      "publishedAt": "2026-12-14T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.13532",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+      "summary": "A large-scale vision-tactile-language-action dataset and a hierarchical visuo-tactile world action model with tactile feedback at execution and prediction levels improve real-world manipulation success, robustness, and generalization.",
+      "url": "https://huggingface.co/papers/2612.13532",
+      "arxivId": "2612.13532",
+      "arxivUrl": "https://arxiv.org/abs/2612.13532",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.13532",
+      "githubUrl": "https://github.com/bl9cksheep/touch-in-the-loop-code",
+      "upvotes": 27,
+      "readTime": null,
+      "tags": [
+        "vision-tactile-language-action dataset",
+        "multimodal trajectories",
+        "contact behaviors",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-07T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.23625",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Finding scientific opportunities for artificial intelligence",
+      "summary": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. A…",
+      "url": "https://huggingface.co/papers/2612.23625",
+      "arxivId": "2612.23625",
+      "arxivUrl": "https://arxiv.org/abs/2612.23625",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.23625",
+      "githubUrl": "https://github.com/Jeryi-Sun/ai-science-navigator",
+      "upvotes": 20,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-14T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.15996",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+      "summary": "EE-VLA assigns lightweight visual experts to additional camera views, producing compact tokens for action generation and reducing computation while matching or improving robotic manipulation performance.",
+      "url": "https://huggingface.co/papers/2612.15996",
+      "arxivId": "2612.15996",
+      "arxivUrl": "https://arxiv.org/abs/2612.15996",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.15996",
+      "githubUrl": null,
+      "upvotes": 15,
+      "readTime": null,
+      "tags": [
+        "Vision-Language-Action (VLA) models",
+        "multi-view processing",
+        "visual encoding"
+      ],
+      "publishedAt": "2026-12-09T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.24999",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+      "summary": "Dexterous manipulation systems can be organized into task decision-making, motion generation, and contact execution layers, with contact execution and contact data emerging as the key bottleneck for future progress.",
+      "url": "https://huggingface.co/papers/2612.24999",
+      "arxivId": "2612.24999",
+      "arxivUrl": "https://arxiv.org/abs/2612.24999",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.24999",
+      "githubUrl": null,
+      "upvotes": 13,
+      "readTime": null,
+      "tags": [
+        "multi-fingered dexterous hands",
+        "embodied manipulation",
+        "simulation-based reinforcement learning"
+      ],
+      "publishedAt": "2026-12-14T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.24835",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+      "summary": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines c…",
+      "url": "https://huggingface.co/papers/2612.24835",
+      "arxivId": "2612.24835",
+      "arxivUrl": "https://arxiv.org/abs/2612.24835",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.24835",
+      "githubUrl": null,
+      "upvotes": 11,
+      "readTime": null,
+      "tags": [
+        "热门论文"
       ],
       "publishedAt": "2026-12-14T19:00:00Z"
     },
