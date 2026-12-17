@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-16T21:20:37Z",
+  "updatedAt": "2026-12-17T06:27:07Z",
   "total": 20,
   "sources": [
     {
@@ -91,170 +91,85 @@
   ],
   "items": [
     {
-      "id": "hf-2612.22573",
+      "id": "hf-2612.11568",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "360°-JEPA: Latent Prediction Is All You Need",
-      "summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
-      "url": "https://huggingface.co/papers/2612.22573",
-      "arxivId": "2612.22573",
-      "arxivUrl": "https://arxiv.org/abs/2612.22573",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.22573",
+      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
+      "url": "https://huggingface.co/papers/2612.11568",
+      "arxivId": "2612.11568",
+      "arxivUrl": "https://arxiv.org/abs/2612.11568",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.11568",
+      "githubUrl": "https://github.com/Linxi000/attention-misalignment",
+      "upvotes": 48,
+      "readTime": null,
+      "tags": [
+        "User Attention Prediction",
+        "large language models",
+        "LLMs",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-06T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.21769",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+      "summary": "Pull-Push Vector Quantization replaces auxiliary codebook and commitment losses by passing reconstruction gradients to all codes through a Gaussian kernel, improving VQ tokenizer training and autoregressive image generation.",
+      "url": "https://huggingface.co/papers/2612.21769",
+      "arxivId": "2612.21769",
+      "arxivUrl": "https://arxiv.org/abs/2612.21769",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.21769",
       "githubUrl": null,
-      "upvotes": 219,
+      "upvotes": 25,
       "readTime": null,
       "tags": [
-        "visual encoders",
-        "latent prediction",
-        "360° panoramic geometry"
-      ],
-      "publishedAt": "2026-12-13T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.22396",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-      "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1…",
-      "url": "https://huggingface.co/papers/2612.22396",
-      "arxivId": "2612.22396",
-      "arxivUrl": "https://arxiv.org/abs/2612.22396",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.22396",
-      "githubUrl": "https://github.com/HiDream-ai/API-World",
-      "upvotes": 90,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-13T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.22951",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-      "summary": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
-      "url": "https://huggingface.co/papers/2612.22951",
-      "arxivId": "2612.22951",
-      "arxivUrl": "https://arxiv.org/abs/2612.22951",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.22951",
-      "githubUrl": "https://github.com/TencentARC/JiT-World",
-      "upvotes": 61,
-      "readTime": null,
-      "tags": [
-        "agentic world model",
-        "coding agents",
-        "streaming video model",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-13T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.11004",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-      "summary": "AV-DuplexBench provides a unified full-duplex audio-visual benchmark evaluating whether assistants should change or preserve behavior across speaking/silent states and audio/visual cues, while revealing gaps in current real-time systems.",
-      "url": "https://huggingface.co/papers/2612.11004",
-      "arxivId": "2612.11004",
-      "arxivUrl": "https://arxiv.org/abs/2612.11004",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.11004",
-      "githubUrl": "https://github.com/SeerRay-Lab/AV-DuplexBench",
-      "upvotes": 39,
-      "readTime": null,
-      "tags": [
-        "full-duplex audio-visual interaction",
-        "audio-visual interaction systems",
-        "real-time audio-visual interaction systems",
-        "开源代码"
+        "Autoregressive image generators",
+        "vector-quantized tokenizer",
+        "discrete tokens"
       ],
       "publishedAt": "2026-12-14T19:00:00Z"
     },
     {
-      "id": "hf-2612.22942",
+      "id": "hf-2612.21936",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-      "summary": "A pretrained video-diffusion 3D point tracker is repurposed as a manipulation policy that forecasts dense 3D scene motion and predicts robot actions, enabling zero-shot real-world transfer and adaptation from few demonstrations.",
-      "url": "https://huggingface.co/papers/2612.22942",
-      "arxivId": "2612.22942",
-      "arxivUrl": "https://arxiv.org/abs/2612.22942",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.22942",
-      "githubUrl": "https://github.com/cvlab-kaist/TAM",
-      "upvotes": 36,
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints whil…",
+      "url": "https://huggingface.co/papers/2612.21936",
+      "arxivId": "2612.21936",
+      "arxivUrl": "https://arxiv.org/abs/2612.21936",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.21936",
+      "githubUrl": null,
+      "upvotes": 25,
       "readTime": null,
       "tags": [
-        "Track Action Model",
-        "video-diffusion",
-        "3D point tracker",
-        "开源代码"
+        "热门论文"
       ],
       "publishedAt": "2026-12-13T19:00:00Z"
     },
     {
-      "id": "hf-2612.21257",
+      "id": "hf-2612.25958",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
-      "summary": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data sel…",
-      "url": "https://huggingface.co/papers/2612.21257",
-      "arxivId": "2612.21257",
-      "arxivUrl": "https://arxiv.org/abs/2612.21257",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.21257",
-      "githubUrl": "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness",
-      "upvotes": 35,
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing…",
+      "url": "https://huggingface.co/papers/2612.25958",
+      "arxivId": "2612.25958",
+      "arxivUrl": "https://arxiv.org/abs/2612.25958",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25958",
+      "githubUrl": null,
+      "upvotes": 24,
       "readTime": null,
       "tags": [
-        "开源代码"
+        "热门论文"
       ],
-      "publishedAt": "2026-12-13T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.24800",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-      "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present 1.0, an open-source framework bui…",
-      "url": "https://huggingface.co/papers/2612.24800",
-      "arxivId": "2612.24800",
-      "arxivUrl": "https://arxiv.org/abs/2612.24800",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.24800",
-      "githubUrl": "https://github.com/InternLM/Sage-Evolve",
-      "upvotes": 33,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-14T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.13532",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
-      "summary": "A large-scale vision-tactile-language-action dataset and a hierarchical visuo-tactile world action model with tactile feedback at execution and prediction levels improve real-world manipulation success, robustness, and generalization.",
-      "url": "https://huggingface.co/papers/2612.13532",
-      "arxivId": "2612.13532",
-      "arxivUrl": "https://arxiv.org/abs/2612.13532",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.13532",
-      "githubUrl": "https://github.com/bl9cksheep/touch-in-the-loop-code",
-      "upvotes": 27,
-      "readTime": null,
-      "tags": [
-        "vision-tactile-language-action dataset",
-        "multimodal trajectories",
-        "contact behaviors",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-07T19:00:00Z"
+      "publishedAt": "2026-12-15T19:00:00Z"
     },
     {
       "id": "hf-2612.23625",
@@ -268,7 +183,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.23625",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.23625",
       "githubUrl": "https://github.com/Jeryi-Sun/ai-science-navigator",
-      "upvotes": 20,
+      "upvotes": 22,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -276,25 +191,47 @@
       "publishedAt": "2026-12-14T19:00:00Z"
     },
     {
-      "id": "hf-2612.15996",
+      "id": "hf-2612.26190",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
-      "summary": "EE-VLA assigns lightweight visual experts to additional camera views, producing compact tokens for action generation and reducing computation while matching or improving robotic manipulation performance.",
-      "url": "https://huggingface.co/papers/2612.15996",
-      "arxivId": "2612.15996",
-      "arxivUrl": "https://arxiv.org/abs/2612.15996",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.15996",
-      "githubUrl": null,
-      "upvotes": 15,
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "summary": "VideoFoundry is a self-evolving agentic data engine that automates video collection and annotation using verifier feedback to improve target VideoLLM performance across diverse domains, outperforming human annotation at lower cost and faster speed.",
+      "url": "https://huggingface.co/papers/2612.26190",
+      "arxivId": "2612.26190",
+      "arxivUrl": "https://arxiv.org/abs/2612.26190",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.26190",
+      "githubUrl": "https://github.com/mlvlab/VideoFoundry",
+      "upvotes": 18,
       "readTime": null,
       "tags": [
-        "Vision-Language-Action (VLA) models",
-        "multi-view processing",
-        "visual encoding"
+        "Video Large Language Models (VideoLLMs)",
+        "agentic pipelines",
+        "LLM-based agents",
+        "开源代码"
       ],
-      "publishedAt": "2026-12-09T19:00:00Z"
+      "publishedAt": "2026-12-15T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.23913",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "summary": "Cosmos-Latent-Policy uses a lightweight latent gateway and action expert within a frozen video world model to enable efficient robotic control without video generation, achieving strong simulated and real-world performance.",
+      "url": "https://huggingface.co/papers/2612.23913",
+      "arxivId": "2612.23913",
+      "arxivUrl": "https://arxiv.org/abs/2612.23913",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.23913",
+      "githubUrl": null,
+      "upvotes": 17,
+      "readTime": null,
+      "tags": [
+        "World-action models (WAMs)",
+        "video world model",
+        "latent states"
+      ],
+      "publishedAt": "2026-12-14T19:00:00Z"
     },
     {
       "id": "hf-2612.24999",
@@ -308,7 +245,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.24999",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.24999",
       "githubUrl": null,
-      "upvotes": 13,
+      "upvotes": 16,
       "readTime": null,
       "tags": [
         "multi-fingered dexterous hands",
@@ -318,55 +255,100 @@
       "publishedAt": "2026-12-14T19:00:00Z"
     },
     {
-      "id": "hf-2612.24835",
+      "id": "hf-2612.26079",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
-      "summary": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines c…",
-      "url": "https://huggingface.co/papers/2612.24835",
-      "arxivId": "2612.24835",
-      "arxivUrl": "https://arxiv.org/abs/2612.24835",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.24835",
+      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "summary": "A new benchmark of interactive toy tasks shows that frontier AI agents handle static visual perception well but struggle with active exploration and rule induction, identifying the perception-action loop as the central bottleneck.",
+      "url": "https://huggingface.co/papers/2612.26079",
+      "arxivId": "2612.26079",
+      "arxivUrl": "https://arxiv.org/abs/2612.26079",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.26079",
+      "githubUrl": "https://github.com/bijiaxihh/Toy-Challenge",
+      "upvotes": 12,
+      "readTime": null,
+      "tags": [
+        "frontier AI agents",
+        "static visual reasoning",
+        "passive perception",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-15T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.22634",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+      "summary": "AS1Bench is an agent-lifecycle benchmark of 15,696 text items across 8 domains and 80 tasks for evaluating System-One decision models, revealing substantial headroom and bottlenecks in long-trajectory verification, failure localization, and reflection triggering.",
+      "url": "https://huggingface.co/papers/2612.22634",
+      "arxivId": "2612.22634",
+      "arxivUrl": "https://arxiv.org/abs/2612.22634",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.22634",
       "githubUrl": null,
       "upvotes": 11,
       "readTime": null,
       "tags": [
-        "热门论文"
+        "agentic systems",
+        "System-One decision models",
+        "agent-native benchmark"
+      ],
+      "publishedAt": "2026-12-13T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.24502",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+      "summary": "TileStream, a codec-based omni vision-language model, interleaves visual tiles, aligned audio, and text in causal one-second windows and uses codec bitcost to set spatial granularity, enabling efficient offline video QA and streaming audio-visual interaction with fewer visual to…",
+      "url": "https://huggingface.co/papers/2612.24502",
+      "arxivId": "2612.24502",
+      "arxivUrl": "https://arxiv.org/abs/2612.24502",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.24502",
+      "githubUrl": "https://github.com/kcz358/TileStream",
+      "upvotes": 10,
+      "readTime": null,
+      "tags": [
+        "codec-based omni VLM",
+        "offline video QA",
+        "streaming audio-visual interaction",
+        "开源代码"
       ],
       "publishedAt": "2026-12-14T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.25148",
+      "id": "hf-2612.26709",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist acro…",
-      "url": "https://arxiv.org/abs/2612.25148",
-      "arxivId": "2612.25148",
-      "arxivUrl": "https://arxiv.org/abs/2612.25148",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25148",
-      "githubUrl": null,
-      "upvotes": null,
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it in…",
+      "url": "https://huggingface.co/papers/2612.26709",
+      "arxivId": "2612.26709",
+      "arxivUrl": "https://arxiv.org/abs/2612.26709",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.26709",
+      "githubUrl": "https://github.com/NoizAI/AuraWorld",
+      "upvotes": 9,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "开源代码"
       ],
-      "publishedAt": "2026-12-15T18:59:39Z"
+      "publishedAt": "2026-12-15T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.25144",
+      "id": "arxiv-2612.27231",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
-      "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force re…",
-      "url": "https://arxiv.org/abs/2612.25144",
-      "arxivId": "2612.25144",
-      "arxivUrl": "https://arxiv.org/abs/2612.25144",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25144",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argu…",
+      "url": "https://arxiv.org/abs/2612.27231",
+      "arxivId": "2612.27231",
+      "arxivUrl": "https://arxiv.org/abs/2612.27231",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27231",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -374,19 +356,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-15T18:59:02Z"
+      "publishedAt": "2026-12-16T18:59:56Z"
     },
     {
-      "id": "arxiv-2612.25135",
+      "id": "arxiv-2612.27227",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "The Case for Machine Cognition",
-      "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and p…",
-      "url": "https://arxiv.org/abs/2612.25135",
-      "arxivId": "2612.25135",
-      "arxivUrl": "https://arxiv.org/abs/2612.25135",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25135",
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a…",
+      "url": "https://arxiv.org/abs/2612.27227",
+      "arxivId": "2612.27227",
+      "arxivUrl": "https://arxiv.org/abs/2612.27227",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27227",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -394,19 +376,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-15T18:57:25Z"
+      "publishedAt": "2026-12-16T18:59:34Z"
     },
     {
-      "id": "arxiv-2612.25128",
+      "id": "arxiv-2612.27226",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
-      "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translat…",
-      "url": "https://arxiv.org/abs/2612.25128",
-      "arxivId": "2612.25128",
-      "arxivUrl": "https://arxiv.org/abs/2612.25128",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25128",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insuf…",
+      "url": "https://arxiv.org/abs/2612.27226",
+      "arxivId": "2612.27226",
+      "arxivUrl": "https://arxiv.org/abs/2612.27226",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27226",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -414,19 +396,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-15T18:56:04Z"
+      "publishedAt": "2026-12-16T18:59:31Z"
     },
     {
-      "id": "arxiv-2612.25122",
+      "id": "arxiv-2612.27214",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
-      "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow t…",
-      "url": "https://arxiv.org/abs/2612.25122",
-      "arxivId": "2612.25122",
-      "arxivUrl": "https://arxiv.org/abs/2612.25122",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25122",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, conse…",
+      "url": "https://arxiv.org/abs/2612.27214",
+      "arxivId": "2612.27214",
+      "arxivUrl": "https://arxiv.org/abs/2612.27214",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27214",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -434,19 +416,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-15T18:54:04Z"
+      "publishedAt": "2026-12-16T18:58:06Z"
     },
     {
-      "id": "arxiv-2612.25108",
+      "id": "arxiv-2612.27211",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
-      "summary": "Continual model merging aims to merge multiple task-specific models in a streaming manner, yielding a merged model that achieves strong overall performance across all tasks. However, existing methods often suffer from the task oblivion issue, where the accuracy on early arrivals…",
-      "url": "https://arxiv.org/abs/2612.25108",
-      "arxivId": "2612.25108",
-      "arxivUrl": "https://arxiv.org/abs/2612.25108",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25108",
+      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUn…",
+      "url": "https://arxiv.org/abs/2612.27211",
+      "arxivId": "2612.27211",
+      "arxivUrl": "https://arxiv.org/abs/2612.27211",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27211",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -454,19 +436,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-15T18:50:03Z"
+      "publishedAt": "2026-12-16T18:56:23Z"
     },
     {
-      "id": "arxiv-2612.25099",
+      "id": "arxiv-2612.27189",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
-      "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development beca…",
-      "url": "https://arxiv.org/abs/2612.25099",
-      "arxivId": "2612.25099",
-      "arxivUrl": "https://arxiv.org/abs/2612.25099",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25099",
+      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage r…",
+      "url": "https://arxiv.org/abs/2612.27189",
+      "arxivId": "2612.27189",
+      "arxivUrl": "https://arxiv.org/abs/2612.27189",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27189",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -474,19 +456,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-15T18:44:49Z"
+      "publishedAt": "2026-12-16T18:51:33Z"
     },
     {
-      "id": "arxiv-2612.25088",
+      "id": "arxiv-2612.27143",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Computing, or Even Approximating, Planning Width Is Hard, Really",
-      "summary": "Given an instance of a STRIPS planning problem, one can capture its difficulty for width-based search in a single number, its planning width. Recently, Song et al. (ICAPS 2026) showed that deciding whether an instance has width at most $ω$ is PSPACE-complete in general, and coNP…",
-      "url": "https://arxiv.org/abs/2612.25088",
-      "arxivId": "2612.25088",
-      "arxivUrl": "https://arxiv.org/abs/2612.25088",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25088",
+      "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
+      "summary": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determine…",
+      "url": "https://arxiv.org/abs/2612.27143",
+      "arxivId": "2612.27143",
+      "arxivUrl": "https://arxiv.org/abs/2612.27143",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27143",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -494,7 +476,27 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-15T18:42:45Z"
+      "publishedAt": "2026-12-16T18:31:25Z"
+    },
+    {
+      "id": "arxiv-2612.27115",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "summary": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning mo…",
+      "url": "https://arxiv.org/abs/2612.27115",
+      "arxivId": "2612.27115",
+      "arxivUrl": "https://arxiv.org/abs/2612.27115",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27115",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-16T18:20:35Z"
     }
   ]
 }
