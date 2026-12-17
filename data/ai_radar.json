@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-17T06:27:07Z",
+  "updatedAt": "2026-12-17T18:00:28Z",
   "total": 20,
   "sources": [
     {
@@ -91,6 +91,25 @@
   ],
   "items": [
     {
+      "id": "hf-2612.21936",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints whil…",
+      "url": "https://huggingface.co/papers/2612.21936",
+      "arxivId": "2612.21936",
+      "arxivUrl": "https://arxiv.org/abs/2612.21936",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.21936",
+      "githubUrl": null,
+      "upvotes": 191,
+      "readTime": null,
+      "tags": [
+        "热门论文"
+      ],
+      "publishedAt": "2026-12-13T19:00:00Z"
+    },
+    {
       "id": "hf-2612.11568",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -102,7 +121,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.11568",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.11568",
       "githubUrl": "https://github.com/Linxi000/attention-misalignment",
-      "upvotes": 48,
+      "upvotes": 97,
       "readTime": null,
       "tags": [
         "User Attention Prediction",
@@ -111,6 +130,47 @@
         "开源代码"
       ],
       "publishedAt": "2026-12-06T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.25958",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing…",
+      "url": "https://huggingface.co/papers/2612.25958",
+      "arxivId": "2612.25958",
+      "arxivUrl": "https://arxiv.org/abs/2612.25958",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25958",
+      "githubUrl": "https://github.com/DAGroup-PKU/PixVerse-Omni",
+      "upvotes": 53,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-15T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.26075",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "summary": "StreamDuo harmonizes past and present by distilling history and realtime teachers into a unified student for streaming video understanding under fixed memory.",
+      "url": "https://huggingface.co/papers/2612.26075",
+      "arxivId": "2612.26075",
+      "arxivUrl": "https://arxiv.org/abs/2612.26075",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.26075",
+      "githubUrl": "https://github.com/PolyU-VCLab/StreamDuo",
+      "upvotes": 41,
+      "readTime": null,
+      "tags": [
+        "streaming video understanding",
+        "multimodal large language models",
+        "memory budget",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-15T19:00:00Z"
     },
     {
       "id": "hf-2612.21769",
@@ -124,7 +184,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.21769",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.21769",
       "githubUrl": null,
-      "upvotes": 25,
+      "upvotes": 38,
       "readTime": null,
       "tags": [
         "Autoregressive image generators",
@@ -134,61 +194,63 @@
       "publishedAt": "2026-12-14T19:00:00Z"
     },
     {
-      "id": "hf-2612.21936",
+      "id": "hf-2612.26709",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-      "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints whil…",
-      "url": "https://huggingface.co/papers/2612.21936",
-      "arxivId": "2612.21936",
-      "arxivUrl": "https://arxiv.org/abs/2612.21936",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.21936",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it in…",
+      "url": "https://huggingface.co/papers/2612.26709",
+      "arxivId": "2612.26709",
+      "arxivUrl": "https://arxiv.org/abs/2612.26709",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.26709",
+      "githubUrl": "https://github.com/NoizAI/AuraWorld",
+      "upvotes": 32,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-15T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.23913",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "summary": "Cosmos-Latent-Policy uses a lightweight latent gateway and action expert within a frozen video world model to enable efficient robotic control without video generation, achieving strong simulated and real-world performance.",
+      "url": "https://huggingface.co/papers/2612.23913",
+      "arxivId": "2612.23913",
+      "arxivUrl": "https://arxiv.org/abs/2612.23913",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.23913",
       "githubUrl": null,
-      "upvotes": 25,
+      "upvotes": 31,
+      "readTime": null,
+      "tags": [
+        "World-action models (WAMs)",
+        "video world model",
+        "latent states"
+      ],
+      "publishedAt": "2026-12-14T19:00:00Z"
+    },
+    {
+      "id": "hf-2611.09218",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+      "summary": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. However, many real-world tasks are open-ended, while long runs expose new difficultie…",
+      "url": "https://huggingface.co/papers/2611.09218",
+      "arxivId": "2611.09218",
+      "arxivUrl": "https://arxiv.org/abs/2611.09218",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.09218",
+      "githubUrl": null,
+      "upvotes": 27,
       "readTime": null,
       "tags": [
         "热门论文"
       ],
       "publishedAt": "2026-12-13T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.25958",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-      "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing…",
-      "url": "https://huggingface.co/papers/2612.25958",
-      "arxivId": "2612.25958",
-      "arxivUrl": "https://arxiv.org/abs/2612.25958",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25958",
-      "githubUrl": null,
-      "upvotes": 24,
-      "readTime": null,
-      "tags": [
-        "热门论文"
-      ],
-      "publishedAt": "2026-12-15T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.23625",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Finding scientific opportunities for artificial intelligence",
-      "summary": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. A…",
-      "url": "https://huggingface.co/papers/2612.23625",
-      "arxivId": "2612.23625",
-      "arxivUrl": "https://arxiv.org/abs/2612.23625",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.23625",
-      "githubUrl": "https://github.com/Jeryi-Sun/ai-science-navigator",
-      "upvotes": 22,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-14T19:00:00Z"
     },
     {
       "id": "hf-2612.26190",
@@ -213,46 +275,26 @@
       "publishedAt": "2026-12-15T19:00:00Z"
     },
     {
-      "id": "hf-2612.23913",
+      "id": "hf-2612.23105",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
-      "summary": "Cosmos-Latent-Policy uses a lightweight latent gateway and action expert within a frozen video world model to enable efficient robotic control without video generation, achieving strong simulated and real-world performance.",
-      "url": "https://huggingface.co/papers/2612.23913",
-      "arxivId": "2612.23913",
-      "arxivUrl": "https://arxiv.org/abs/2612.23913",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.23913",
-      "githubUrl": null,
+      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+      "summary": "For vision-language-action models, passing concise, action-relevant information that the policy cannot see or infer and matching training context to deployment context improves robotic task success.",
+      "url": "https://huggingface.co/papers/2612.23105",
+      "arxivId": "2612.23105",
+      "arxivUrl": "https://arxiv.org/abs/2612.23105",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.23105",
+      "githubUrl": "https://github.com/choiszt/context-for-vla",
       "upvotes": 17,
       "readTime": null,
       "tags": [
-        "World-action models (WAMs)",
-        "video world model",
-        "latent states"
+        "vision-language model (VLM)",
+        "vision-language-action (VLA) model",
+        "agentic robotic systems",
+        "开源代码"
       ],
-      "publishedAt": "2026-12-14T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.24999",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-      "summary": "Dexterous manipulation systems can be organized into task decision-making, motion generation, and contact execution layers, with contact execution and contact data emerging as the key bottleneck for future progress.",
-      "url": "https://huggingface.co/papers/2612.24999",
-      "arxivId": "2612.24999",
-      "arxivUrl": "https://arxiv.org/abs/2612.24999",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.24999",
-      "githubUrl": null,
-      "upvotes": 16,
-      "readTime": null,
-      "tags": [
-        "multi-fingered dexterous hands",
-        "embodied manipulation",
-        "simulation-based reinforcement learning"
-      ],
-      "publishedAt": "2026-12-14T19:00:00Z"
+      "publishedAt": "2026-12-13T19:00:00Z"
     },
     {
       "id": "hf-2612.26079",
@@ -266,7 +308,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.26079",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.26079",
       "githubUrl": "https://github.com/bijiaxihh/Toy-Challenge",
-      "upvotes": 12,
+      "upvotes": 16,
       "readTime": null,
       "tags": [
         "frontier AI agents",
@@ -277,66 +319,23 @@
       "publishedAt": "2026-12-15T19:00:00Z"
     },
     {
-      "id": "hf-2612.22634",
+      "id": "hf-2612.14252",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
-      "summary": "AS1Bench is an agent-lifecycle benchmark of 15,696 text items across 8 domains and 80 tasks for evaluating System-One decision models, revealing substantial headroom and bottlenecks in long-trajectory verification, failure localization, and reflection triggering.",
-      "url": "https://huggingface.co/papers/2612.22634",
-      "arxivId": "2612.22634",
-      "arxivUrl": "https://arxiv.org/abs/2612.22634",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.22634",
+      "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+      "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute…",
+      "url": "https://huggingface.co/papers/2612.14252",
+      "arxivId": "2612.14252",
+      "arxivUrl": "https://arxiv.org/abs/2612.14252",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.14252",
       "githubUrl": null,
-      "upvotes": 11,
+      "upvotes": 14,
       "readTime": null,
       "tags": [
-        "agentic systems",
-        "System-One decision models",
-        "agent-native benchmark"
+        "热门论文"
       ],
-      "publishedAt": "2026-12-13T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.24502",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
-      "summary": "TileStream, a codec-based omni vision-language model, interleaves visual tiles, aligned audio, and text in causal one-second windows and uses codec bitcost to set spatial granularity, enabling efficient offline video QA and streaming audio-visual interaction with fewer visual to…",
-      "url": "https://huggingface.co/papers/2612.24502",
-      "arxivId": "2612.24502",
-      "arxivUrl": "https://arxiv.org/abs/2612.24502",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.24502",
-      "githubUrl": "https://github.com/kcz358/TileStream",
-      "upvotes": 10,
-      "readTime": null,
-      "tags": [
-        "codec-based omni VLM",
-        "offline video QA",
-        "streaming audio-visual interaction",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-14T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.26709",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-      "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it in…",
-      "url": "https://huggingface.co/papers/2612.26709",
-      "arxivId": "2612.26709",
-      "arxivUrl": "https://arxiv.org/abs/2612.26709",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.26709",
-      "githubUrl": "https://github.com/NoizAI/AuraWorld",
-      "upvotes": 9,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-15T19:00:00Z"
+      "publishedAt": "2026-12-10T19:00:00Z"
     },
     {
       "id": "arxiv-2612.27231",
