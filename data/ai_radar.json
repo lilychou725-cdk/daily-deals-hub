@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-18T05:48:49Z",
+  "updatedAt": "2026-12-18T17:49:56Z",
   "total": 20,
   "sources": [
     {
@@ -91,106 +91,64 @@
   ],
   "items": [
     {
-      "id": "hf-2612.25958",
+      "id": "hf-2612.23279",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-      "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing…",
-      "url": "https://huggingface.co/papers/2612.25958",
-      "arxivId": "2612.25958",
-      "arxivUrl": "https://arxiv.org/abs/2612.25958",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25958",
-      "githubUrl": "https://github.com/DAGroup-PKU/PixVerse-Omni",
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, dee…",
+      "url": "https://huggingface.co/papers/2612.23279",
+      "arxivId": "2612.23279",
+      "arxivUrl": "https://arxiv.org/abs/2612.23279",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.23279",
+      "githubUrl": "https://github.com/lab260ai/AASIST4",
+      "upvotes": 315,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-13T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.29160",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "summary": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "arxivId": "2612.29160",
+      "arxivUrl": "https://arxiv.org/abs/2612.29160",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29160",
+      "githubUrl": "https://github.com/DAGroup-PKU/ESPA",
+      "upvotes": 58,
+      "readTime": null,
+      "tags": [
+        "on-device inference",
+        "local inference",
+        "frontier models",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-17T12:08:15Z"
+    },
+    {
+      "id": "hf-2612.29238",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+      "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D gen…",
+      "url": "https://huggingface.co/papers/2612.29238",
+      "arxivId": "2612.29238",
+      "arxivUrl": "https://arxiv.org/abs/2612.29238",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29238",
+      "githubUrl": "https://github.com/OpenEnvision/WorldAtlas",
       "upvotes": 56,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
-      "publishedAt": "2026-12-15T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.26075",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
-      "summary": "StreamDuo harmonizes past and present by distilling history and realtime teachers into a unified student for streaming video understanding under fixed memory.",
-      "url": "https://huggingface.co/papers/2612.26075",
-      "arxivId": "2612.26075",
-      "arxivUrl": "https://arxiv.org/abs/2612.26075",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.26075",
-      "githubUrl": "https://github.com/PolyU-VCLab/StreamDuo",
-      "upvotes": 42,
-      "readTime": null,
-      "tags": [
-        "streaming video understanding",
-        "multimodal large language models",
-        "memory budget",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-15T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.21769",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
-      "summary": "Pull-Push Vector Quantization replaces auxiliary codebook and commitment losses by passing reconstruction gradients to all codes through a Gaussian kernel, improving VQ tokenizer training and autoregressive image generation.",
-      "url": "https://huggingface.co/papers/2612.21769",
-      "arxivId": "2612.21769",
-      "arxivUrl": "https://arxiv.org/abs/2612.21769",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.21769",
-      "githubUrl": null,
-      "upvotes": 40,
-      "readTime": null,
-      "tags": [
-        "Autoregressive image generators",
-        "vector-quantized tokenizer",
-        "discrete tokens"
-      ],
-      "publishedAt": "2026-12-14T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.23913",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
-      "summary": "Cosmos-Latent-Policy uses a lightweight latent gateway and action expert within a frozen video world model to enable efficient robotic control without video generation, achieving strong simulated and real-world performance.",
-      "url": "https://huggingface.co/papers/2612.23913",
-      "arxivId": "2612.23913",
-      "arxivUrl": "https://arxiv.org/abs/2612.23913",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.23913",
-      "githubUrl": null,
-      "upvotes": 36,
-      "readTime": null,
-      "tags": [
-        "World-action models (WAMs)",
-        "video world model",
-        "latent states"
-      ],
-      "publishedAt": "2026-12-14T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.26709",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-      "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it in…",
-      "url": "https://huggingface.co/papers/2612.26709",
-      "arxivId": "2612.26709",
-      "arxivUrl": "https://arxiv.org/abs/2612.26709",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.26709",
-      "githubUrl": "https://github.com/NoizAI/AuraWorld",
-      "upvotes": 35,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-15T19:00:00Z"
+      "publishedAt": "2026-12-17T12:43:42Z"
     },
     {
       "id": "hf-2612.27404",
@@ -204,7 +162,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.27404",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27404",
       "githubUrl": "https://github.com/worv-ai/COOK-E",
-      "upvotes": 30,
+      "upvotes": 46,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -212,42 +170,42 @@
       "publishedAt": "2026-12-16T14:04:53Z"
     },
     {
-      "id": "hf-2611.09218",
+      "id": "hf-2612.29132",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
-      "summary": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. However, many real-world tasks are open-ended, while long runs expose new difficultie…",
-      "url": "https://huggingface.co/papers/2611.09218",
-      "arxivId": "2611.09218",
-      "arxivUrl": "https://arxiv.org/abs/2611.09218",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2611.09218",
-      "githubUrl": null,
-      "upvotes": 29,
+      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+      "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system…",
+      "url": "https://huggingface.co/papers/2612.29132",
+      "arxivId": "2612.29132",
+      "arxivUrl": "https://arxiv.org/abs/2612.29132",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29132",
+      "githubUrl": "https://github.com/LARK-AI-Lab/Recurva",
+      "upvotes": 44,
       "readTime": null,
       "tags": [
-        "热门论文"
+        "开源代码"
       ],
-      "publishedAt": "2026-12-13T19:00:00Z"
+      "publishedAt": "2026-12-17T11:56:37Z"
     },
     {
-      "id": "hf-2612.25636",
+      "id": "hf-2612.28817",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-      "summary": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget (approximately 12,500 GPU-hours) while retaining the base model's broader capabil…",
-      "url": "https://huggingface.co/papers/2612.25636",
-      "arxivId": "2612.25636",
-      "arxivUrl": "https://arxiv.org/abs/2612.25636",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25636",
-      "githubUrl": null,
-      "upvotes": 26,
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and…",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "arxivId": "2612.28817",
+      "arxivUrl": "https://arxiv.org/abs/2612.28817",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.28817",
+      "githubUrl": "https://github.com/Tulirous/ARC-AGI-3D",
+      "upvotes": 44,
       "readTime": null,
       "tags": [
-        "热门论文"
+        "开源代码"
       ],
-      "publishedAt": "2026-12-14T19:00:00Z"
+      "publishedAt": "2026-12-17T09:40:56Z"
     },
     {
       "id": "hf-2612.29072",
@@ -261,7 +219,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.29072",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29072",
       "githubUrl": "https://github.com/czg1225/PEAR-Go",
-      "upvotes": 23,
+      "upvotes": 39,
       "readTime": null,
       "tags": [
         "Robot-use agents (RUAs)",
@@ -272,69 +230,102 @@
       "publishedAt": "2026-12-17T11:26:37Z"
     },
     {
-      "id": "hf-2612.23105",
+      "id": "hf-2612.29005",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
-      "summary": "For vision-language-action models, passing concise, action-relevant information that the policy cannot see or infer and matching training context to deployment context improves robotic task success.",
-      "url": "https://huggingface.co/papers/2612.23105",
-      "arxivId": "2612.23105",
-      "arxivUrl": "https://arxiv.org/abs/2612.23105",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.23105",
-      "githubUrl": "https://github.com/choiszt/context-for-vla",
-      "upvotes": 19,
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic inte…",
+      "url": "https://huggingface.co/papers/2612.29005",
+      "arxivId": "2612.29005",
+      "arxivUrl": "https://arxiv.org/abs/2612.29005",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29005",
+      "githubUrl": "https://github.com/CoderChen01/agentic-behavioral-perception",
+      "upvotes": 37,
       "readTime": null,
       "tags": [
-        "vision-language model (VLM)",
-        "vision-language-action (VLA) model",
-        "agentic robotic systems",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-17T10:58:28Z"
+    },
+    {
+      "id": "hf-2612.29408",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable visio…",
+      "url": "https://huggingface.co/papers/2612.29408",
+      "arxivId": "2612.29408",
+      "arxivUrl": "https://arxiv.org/abs/2612.29408",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29408",
+      "githubUrl": "https://github.com/mbzuai-oryx/autocv-bench",
+      "upvotes": 36,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-17T13:54:49Z"
+    },
+    {
+      "id": "hf-2612.28590",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+      "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully f…",
+      "url": "https://huggingface.co/papers/2612.28590",
+      "arxivId": "2612.28590",
+      "arxivUrl": "https://arxiv.org/abs/2612.28590",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.28590",
+      "githubUrl": "https://github.com/UNIA0735/roboforcing-code",
+      "upvotes": 21,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-17T08:00:36Z"
+    },
+    {
+      "id": "hf-2612.22854",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+      "summary": "AudioGram benchmark evaluates whether large language models can read spectrograms and write executable programs to synthesize sound, revealing domain-specific asymmetries and gaps between acoustic modeling and semantic recovery.",
+      "url": "https://huggingface.co/papers/2612.22854",
+      "arxivId": "2612.22854",
+      "arxivUrl": "https://arxiv.org/abs/2612.22854",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.22854",
+      "githubUrl": "https://github.com/MM-Speech/AudioGram",
+      "upvotes": 18,
+      "readTime": null,
+      "tags": [
+        "large language models (LLMs)",
+        "spectrograms",
+        "speech synthesis",
         "开源代码"
       ],
       "publishedAt": "2026-12-13T19:00:00Z"
     },
     {
-      "id": "hf-2612.25282",
+      "id": "hf-2612.26210",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-      "summary": "A rolling-verified workflow enables AI agents to improve continually from noisy interaction feedback by proposing changes and validating them on later tasks, achieving better held-out performance than baselines.",
-      "url": "https://huggingface.co/papers/2612.25282",
-      "arxivId": "2612.25282",
-      "arxivUrl": "https://arxiv.org/abs/2612.25282",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25282",
-      "githubUrl": null,
-      "upvotes": 16,
+      "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+      "summary": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference…",
+      "url": "https://huggingface.co/papers/2612.26210",
+      "arxivId": "2612.26210",
+      "arxivUrl": "https://arxiv.org/abs/2612.26210",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.26210",
+      "githubUrl": "https://github.com/Visionary-Laboratory/SceneCompiler",
+      "upvotes": 17,
       "readTime": null,
       "tags": [
-        "Recursive self-improvement",
-        "RSI",
-        "AI agents"
-      ],
-      "publishedAt": "2026-12-15T13:31:32Z"
-    },
-    {
-      "id": "hf-2612.27220",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "summary": "DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.",
-      "url": "https://huggingface.co/papers/2612.27220",
-      "arxivId": "2612.27220",
-      "arxivUrl": "https://arxiv.org/abs/2612.27220",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27220",
-      "githubUrl": "https://github.com/facebookresearch/DeFormer",
-      "upvotes": 15,
-      "readTime": null,
-      "tags": [
-        "music source separation",
-        "DeFormer",
-        "instrument group tracks",
         "开源代码"
       ],
-      "publishedAt": "2026-12-15T19:00:00Z"
+      "publishedAt": "2026-12-16T04:25:33Z"
     },
     {
       "id": "arxiv-2612.29444",
