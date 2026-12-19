@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-18T17:49:56Z",
+  "updatedAt": "2026-12-19T05:39:12Z",
   "total": 20,
   "sources": [
     {
@@ -102,12 +102,31 @@
       "arxivUrl": "https://arxiv.org/abs/2612.23279",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.23279",
       "githubUrl": "https://github.com/lab260ai/AASIST4",
-      "upvotes": 315,
+      "upvotes": 340,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-13T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.28817",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and…",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "arxivId": "2612.28817",
+      "arxivUrl": "https://arxiv.org/abs/2612.28817",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.28817",
+      "githubUrl": "https://github.com/Tulirous/ARC-AGI-3D",
+      "upvotes": 73,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-17T09:40:56Z"
     },
     {
       "id": "hf-2612.29160",
@@ -121,7 +140,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.29160",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29160",
       "githubUrl": "https://github.com/DAGroup-PKU/ESPA",
-      "upvotes": 58,
+      "upvotes": 63,
       "readTime": null,
       "tags": [
         "on-device inference",
@@ -151,25 +170,6 @@
       "publishedAt": "2026-12-17T12:43:42Z"
     },
     {
-      "id": "hf-2612.27404",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-      "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free…",
-      "url": "https://huggingface.co/papers/2612.27404",
-      "arxivId": "2612.27404",
-      "arxivUrl": "https://arxiv.org/abs/2612.27404",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27404",
-      "githubUrl": "https://github.com/worv-ai/COOK-E",
-      "upvotes": 46,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-16T14:04:53Z"
-    },
-    {
       "id": "hf-2612.29132",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -181,53 +181,12 @@
       "arxivUrl": "https://arxiv.org/abs/2612.29132",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29132",
       "githubUrl": "https://github.com/LARK-AI-Lab/Recurva",
-      "upvotes": 44,
+      "upvotes": 47,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-17T11:56:37Z"
-    },
-    {
-      "id": "hf-2612.28817",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-      "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and…",
-      "url": "https://huggingface.co/papers/2612.28817",
-      "arxivId": "2612.28817",
-      "arxivUrl": "https://arxiv.org/abs/2612.28817",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.28817",
-      "githubUrl": "https://github.com/Tulirous/ARC-AGI-3D",
-      "upvotes": 44,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-17T09:40:56Z"
-    },
-    {
-      "id": "hf-2612.29072",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "PEAR-Go: Learning to Use Robots Efficiently",
-      "summary": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context dropping.",
-      "url": "https://huggingface.co/papers/2612.29072",
-      "arxivId": "2612.29072",
-      "arxivUrl": "https://arxiv.org/abs/2612.29072",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29072",
-      "githubUrl": "https://github.com/czg1225/PEAR-Go",
-      "upvotes": 39,
-      "readTime": null,
-      "tags": [
-        "Robot-use agents (RUAs)",
-        "general-purpose reasoning models",
-        "reinforcement learning",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-17T11:26:37Z"
     },
     {
       "id": "hf-2612.29005",
@@ -241,12 +200,34 @@
       "arxivUrl": "https://arxiv.org/abs/2612.29005",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29005",
       "githubUrl": "https://github.com/CoderChen01/agentic-behavioral-perception",
-      "upvotes": 37,
+      "upvotes": 41,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-17T10:58:28Z"
+    },
+    {
+      "id": "hf-2612.29072",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "summary": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context dropping.",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "arxivId": "2612.29072",
+      "arxivUrl": "https://arxiv.org/abs/2612.29072",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29072",
+      "githubUrl": "https://github.com/czg1225/PEAR-Go",
+      "upvotes": 40,
+      "readTime": null,
+      "tags": [
+        "Robot-use agents (RUAs)",
+        "general-purpose reasoning models",
+        "reinforcement learning",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-17T11:26:37Z"
     },
     {
       "id": "hf-2612.29408",
@@ -260,12 +241,31 @@
       "arxivUrl": "https://arxiv.org/abs/2612.29408",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29408",
       "githubUrl": "https://github.com/mbzuai-oryx/autocv-bench",
-      "upvotes": 36,
+      "upvotes": 39,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-17T13:54:49Z"
+    },
+    {
+      "id": "hf-2612.25628",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has f…",
+      "url": "https://huggingface.co/papers/2612.25628",
+      "arxivId": "2612.25628",
+      "arxivUrl": "https://arxiv.org/abs/2612.25628",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25628",
+      "githubUrl": null,
+      "upvotes": 37,
+      "readTime": null,
+      "tags": [
+        "热门论文"
+      ],
+      "publishedAt": "2026-12-14T19:00:00Z"
     },
     {
       "id": "hf-2612.28590",
@@ -287,28 +287,6 @@
       "publishedAt": "2026-12-17T08:00:36Z"
     },
     {
-      "id": "hf-2612.22854",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
-      "summary": "AudioGram benchmark evaluates whether large language models can read spectrograms and write executable programs to synthesize sound, revealing domain-specific asymmetries and gaps between acoustic modeling and semantic recovery.",
-      "url": "https://huggingface.co/papers/2612.22854",
-      "arxivId": "2612.22854",
-      "arxivUrl": "https://arxiv.org/abs/2612.22854",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.22854",
-      "githubUrl": "https://github.com/MM-Speech/AudioGram",
-      "upvotes": 18,
-      "readTime": null,
-      "tags": [
-        "large language models (LLMs)",
-        "spectrograms",
-        "speech synthesis",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-13T19:00:00Z"
-    },
-    {
       "id": "hf-2612.26210",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -320,12 +298,34 @@
       "arxivUrl": "https://arxiv.org/abs/2612.26210",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.26210",
       "githubUrl": "https://github.com/Visionary-Laboratory/SceneCompiler",
-      "upvotes": 17,
+      "upvotes": 20,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-16T04:25:33Z"
+    },
+    {
+      "id": "hf-2612.29130",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+      "summary": "StereoGraft converts frozen text-to-video models into stereo video generators without training by branching a right view from the left view's sampling trajectory via depth-guided latent warping and a donor chain that maintains cross-view agreement.",
+      "url": "https://huggingface.co/papers/2612.29130",
+      "arxivId": "2612.29130",
+      "arxivUrl": "https://arxiv.org/abs/2612.29130",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29130",
+      "githubUrl": "https://github.com/IsraelBenDavid/StereoGraft",
+      "upvotes": 19,
+      "readTime": null,
+      "tags": [
+        "training-free method",
+        "frozen text-to-video models",
+        "stereo video generation",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-17T11:53:57Z"
     },
     {
       "id": "arxiv-2612.29444",
