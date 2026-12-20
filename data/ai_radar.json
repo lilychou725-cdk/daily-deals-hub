@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-20T05:32:15Z",
+  "updatedAt": "2026-12-20T17:29:01Z",
   "total": 20,
   "sources": [
     {
@@ -91,25 +91,6 @@
   ],
   "items": [
     {
-      "id": "hf-2612.28817",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-      "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and…",
-      "url": "https://huggingface.co/papers/2612.28817",
-      "arxivId": "2612.28817",
-      "arxivUrl": "https://arxiv.org/abs/2612.28817",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.28817",
-      "githubUrl": "https://github.com/Tulirous/ARC-AGI-3D",
-      "upvotes": 83,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-17T09:40:56Z"
-    },
-    {
       "id": "hf-2612.23279",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -121,12 +102,31 @@
       "arxivUrl": "https://arxiv.org/abs/2612.23279",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.23279",
       "githubUrl": "https://github.com/lab260ai/AASIST4",
-      "upvotes": 78,
+      "upvotes": 93,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-13T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.28817",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and…",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "arxivId": "2612.28817",
+      "arxivUrl": "https://arxiv.org/abs/2612.28817",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.28817",
+      "githubUrl": "https://github.com/Tulirous/ARC-AGI-3D",
+      "upvotes": 87,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-17T09:40:56Z"
     },
     {
       "id": "hf-2612.29160",
@@ -140,7 +140,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.29160",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29160",
       "githubUrl": "https://github.com/DAGroup-PKU/ESPA",
-      "upvotes": 67,
+      "upvotes": 68,
       "readTime": null,
       "tags": [
         "on-device inference",
@@ -208,6 +208,28 @@
       "publishedAt": "2026-12-17T11:56:37Z"
     },
     {
+      "id": "hf-2612.29072",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "summary": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context dropping.",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "arxivId": "2612.29072",
+      "arxivUrl": "https://arxiv.org/abs/2612.29072",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29072",
+      "githubUrl": "https://github.com/czg1225/PEAR-Go",
+      "upvotes": 49,
+      "readTime": null,
+      "tags": [
+        "Robot-use agents (RUAs)",
+        "general-purpose reasoning models",
+        "reinforcement learning",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-17T11:26:37Z"
+    },
+    {
       "id": "hf-2612.29408",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -227,28 +249,6 @@
       "publishedAt": "2026-12-17T13:54:49Z"
     },
     {
-      "id": "hf-2612.29072",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "PEAR-Go: Learning to Use Robots Efficiently",
-      "summary": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context dropping.",
-      "url": "https://huggingface.co/papers/2612.29072",
-      "arxivId": "2612.29072",
-      "arxivUrl": "https://arxiv.org/abs/2612.29072",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29072",
-      "githubUrl": "https://github.com/czg1225/PEAR-Go",
-      "upvotes": 47,
-      "readTime": null,
-      "tags": [
-        "Robot-use agents (RUAs)",
-        "general-purpose reasoning models",
-        "reinforcement learning",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-17T11:26:37Z"
-    },
-    {
       "id": "hf-2612.29005",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -260,7 +260,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.29005",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29005",
       "githubUrl": "https://github.com/CoderChen01/agentic-behavioral-perception",
-      "upvotes": 42,
+      "upvotes": 43,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -279,7 +279,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.29130",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29130",
       "githubUrl": "https://github.com/IsraelBenDavid/StereoGraft",
-      "upvotes": 22,
+      "upvotes": 24,
       "readTime": null,
       "tags": [
         "training-free method",
