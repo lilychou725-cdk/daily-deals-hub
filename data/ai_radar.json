@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-19T17:15:13Z",
-  "total": 24,
+  "updatedAt": "2026-12-20T05:32:15Z",
+  "total": 20,
   "sources": [
     {
       "id": "ai_news",
@@ -13,9 +13,9 @@
     {
       "id": "the_batch",
       "name": "The Batch (DeepLearning.AI)",
-      "ok": true,
-      "count": 4,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "hf_papers",
@@ -91,90 +91,6 @@
   ],
   "items": [
     {
-      "id": "thebatch-issue-384",
-      "section": "briefings",
-      "sourceId": "the_batch",
-      "sourceName": "The Batch",
-      "title": "Issue #384｜OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action",
-      "summary": "The open weight model movement is at a precarious moment.",
-      "url": "https://www.deeplearning.ai/the-batch/issue-384/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "AI周报",
-        "Issue #384",
-        "吴恩达团队"
-      ],
-      "publishedAt": "2026-12-18T15:00:00Z"
-    },
-    {
-      "id": "thebatch-issue-383",
-      "section": "briefings",
-      "sourceId": "the_batch",
-      "sourceName": "The Batch",
-      "title": "Issue #383｜Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
-      "summary": "AI chatbots are terrible for learning. Mainstream AI systems are great at giving you an answer and at completing...",
-      "url": "https://www.deeplearning.ai/the-batch/issue-383/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "AI周报",
-        "Issue #383",
-        "吴恩达团队"
-      ],
-      "publishedAt": "2026-12-11T15:00:35Z"
-    },
-    {
-      "id": "thebatch-issue-382",
-      "section": "briefings",
-      "sourceId": "the_batch",
-      "sourceName": "The Batch",
-      "title": "Issue #382｜Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
-      "summary": "We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building...",
-      "url": "https://www.deeplearning.ai/the-batch/issue-382/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "AI周报",
-        "Issue #382",
-        "吴恩达团队"
-      ],
-      "publishedAt": "2026-12-04T15:00:00Z"
-    },
-    {
-      "id": "thebatch-issue-381",
-      "section": "briefings",
-      "sourceId": "the_batch",
-      "sourceName": "The Batch",
-      "title": "Issue #381｜Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
-      "summary": "look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
-      "url": "https://www.deeplearning.ai/the-batch/issue-381/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "AI周报",
-        "Issue #381",
-        "吴恩达团队"
-      ],
-      "publishedAt": "2026-11-27T15:00:00Z"
-    },
-    {
       "id": "hf-2612.28817",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -186,7 +102,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.28817",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.28817",
       "githubUrl": "https://github.com/Tulirous/ARC-AGI-3D",
-      "upvotes": 80,
+      "upvotes": 83,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -205,7 +121,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.23279",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.23279",
       "githubUrl": "https://github.com/lab260ai/AASIST4",
-      "upvotes": 68,
+      "upvotes": 78,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -224,7 +140,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.29160",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29160",
       "githubUrl": "https://github.com/DAGroup-PKU/ESPA",
-      "upvotes": 64,
+      "upvotes": 67,
       "readTime": null,
       "tags": [
         "on-device inference",
@@ -246,7 +162,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.29238",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29238",
       "githubUrl": "https://github.com/OpenEnvision/WorldAtlas",
-      "upvotes": 57,
+      "upvotes": 58,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -265,7 +181,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.25628",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25628",
       "githubUrl": null,
-      "upvotes": 51,
+      "upvotes": 52,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -284,7 +200,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.29132",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29132",
       "githubUrl": "https://github.com/LARK-AI-Lab/Recurva",
-      "upvotes": 48,
+      "upvotes": 51,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -303,7 +219,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.29408",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29408",
       "githubUrl": "https://github.com/mbzuai-oryx/autocv-bench",
-      "upvotes": 46,
+      "upvotes": 47,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -322,7 +238,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.29072",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29072",
       "githubUrl": "https://github.com/czg1225/PEAR-Go",
-      "upvotes": 43,
+      "upvotes": 47,
       "readTime": null,
       "tags": [
         "Robot-use agents (RUAs)",
@@ -352,6 +268,28 @@
       "publishedAt": "2026-12-17T10:58:28Z"
     },
     {
+      "id": "hf-2612.29130",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+      "summary": "StereoGraft converts frozen text-to-video models into stereo video generators without training by branching a right view from the left view's sampling trajectory via depth-guided latent warping and a donor chain that maintains cross-view agreement.",
+      "url": "https://huggingface.co/papers/2612.29130",
+      "arxivId": "2612.29130",
+      "arxivUrl": "https://arxiv.org/abs/2612.29130",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29130",
+      "githubUrl": "https://github.com/IsraelBenDavid/StereoGraft",
+      "upvotes": 22,
+      "readTime": null,
+      "tags": [
+        "training-free method",
+        "frozen text-to-video models",
+        "stereo video generation",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-17T11:53:57Z"
+    },
+    {
       "id": "hf-2612.28590",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -371,28 +309,6 @@
       "publishedAt": "2026-12-17T08:00:36Z"
     },
     {
-      "id": "hf-2612.29130",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
-      "summary": "StereoGraft converts frozen text-to-video models into stereo video generators without training by branching a right view from the left view's sampling trajectory via depth-guided latent warping and a donor chain that maintains cross-view agreement.",
-      "url": "https://huggingface.co/papers/2612.29130",
-      "arxivId": "2612.29130",
-      "arxivUrl": "https://arxiv.org/abs/2612.29130",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29130",
-      "githubUrl": "https://github.com/IsraelBenDavid/StereoGraft",
-      "upvotes": 21,
-      "readTime": null,
-      "tags": [
-        "training-free method",
-        "frozen text-to-video models",
-        "stereo video generation",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-17T11:53:57Z"
-    },
-    {
       "id": "hf-2612.26210",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -404,7 +320,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.26210",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.26210",
       "githubUrl": "https://github.com/Visionary-Laboratory/SceneCompiler",
-      "upvotes": 20,
+      "upvotes": 21,
       "readTime": null,
       "tags": [
         "开源代码"
