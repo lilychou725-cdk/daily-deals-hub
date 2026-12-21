@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-21T06:08:24Z",
-  "total": 24,
+  "updatedAt": "2026-12-21T21:15:18Z",
+  "total": 20,
   "sources": [
     {
       "id": "ai_news",
@@ -13,9 +13,9 @@
     {
       "id": "the_batch",
       "name": "The Batch (DeepLearning.AI)",
-      "ok": true,
-      "count": 4,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "hf_papers",
@@ -91,107 +91,26 @@
   ],
   "items": [
     {
-      "id": "thebatch-issue-384",
-      "section": "briefings",
-      "sourceId": "the_batch",
-      "sourceName": "The Batch",
-      "title": "Issue #384｜OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action",
-      "summary": "The open weight model movement is at a precarious moment.",
-      "url": "https://www.deeplearning.ai/the-batch/issue-384/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "AI周报",
-        "Issue #384",
-        "吴恩达团队"
-      ],
-      "publishedAt": "2026-12-18T15:00:00Z"
-    },
-    {
-      "id": "thebatch-issue-383",
-      "section": "briefings",
-      "sourceId": "the_batch",
-      "sourceName": "The Batch",
-      "title": "Issue #383｜Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
-      "summary": "AI chatbots are terrible for learning. Mainstream AI systems are great at giving you an answer and at completing...",
-      "url": "https://www.deeplearning.ai/the-batch/issue-383/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "AI周报",
-        "Issue #383",
-        "吴恩达团队"
-      ],
-      "publishedAt": "2026-12-11T15:00:35Z"
-    },
-    {
-      "id": "thebatch-issue-382",
-      "section": "briefings",
-      "sourceId": "the_batch",
-      "sourceName": "The Batch",
-      "title": "Issue #382｜Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
-      "summary": "We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building...",
-      "url": "https://www.deeplearning.ai/the-batch/issue-382/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "AI周报",
-        "Issue #382",
-        "吴恩达团队"
-      ],
-      "publishedAt": "2026-12-04T15:00:00Z"
-    },
-    {
-      "id": "thebatch-issue-381",
-      "section": "briefings",
-      "sourceId": "the_batch",
-      "sourceName": "The Batch",
-      "title": "Issue #381｜Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
-      "summary": "look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
-      "url": "https://www.deeplearning.ai/the-batch/issue-381/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "AI周报",
-        "Issue #381",
-        "吴恩达团队"
-      ],
-      "publishedAt": "2026-11-27T15:00:00Z"
-    },
-    {
-      "id": "hf-2612.23279",
+      "id": "hf-2612.12272",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-      "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, dee…",
-      "url": "https://huggingface.co/papers/2612.23279",
-      "arxivId": "2612.23279",
-      "arxivUrl": "https://arxiv.org/abs/2612.23279",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.23279",
-      "githubUrl": "https://github.com/lab260ai/AASIST4",
-      "upvotes": 103,
+      "title": "Demystifying Thinking With Images",
+      "summary": "Systematic ablations reveal that Thinking With Images functions primarily as a learned resolution gap-filling strategy rather than a general reasoning scaffold, with gains tied to resolution mismatch and crop feedback.",
+      "url": "https://huggingface.co/papers/2612.12272",
+      "arxivId": "2612.12272",
+      "arxivUrl": "https://arxiv.org/abs/2612.12272",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.12272",
+      "githubUrl": "https://github.com/Irisicy4/DemystifyingTWI",
+      "upvotes": 132,
       "readTime": null,
       "tags": [
+        "Thinking With Images (TWI)",
+        "multimodal intelligence",
+        "supervised fine-tuning (SFT)",
         "开源代码"
       ],
-      "publishedAt": "2026-12-13T19:00:00Z"
+      "publishedAt": "2026-12-07T19:00:00Z"
     },
     {
       "id": "hf-2612.28817",
@@ -213,6 +132,50 @@
       "publishedAt": "2026-12-17T09:40:56Z"
     },
     {
+      "id": "hf-2612.31363",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "summary": "Delta3R uses frame-wise delta attention and anchored sliding-window attention to perform streaming 3D reconstruction with bounded memory, improving pose and geometry accuracy on SpatialBench Dense.",
+      "url": "https://huggingface.co/papers/2612.31363",
+      "arxivId": "2612.31363",
+      "arxivUrl": "https://arxiv.org/abs/2612.31363",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31363",
+      "githubUrl": "https://github.com/Wang-pengfei/WorldMirror-3",
+      "upvotes": 81,
+      "readTime": null,
+      "tags": [
+        "Delta3R",
+        "Frame-wise Delta Attention",
+        "FDA",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-17T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.10994",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "summary": "A recursive task-evolution method uses an agent's failed attempts and intermediate states to generate new training tasks, improving terminal-agent performance on Terminal-Bench 2.1.",
+      "url": "https://huggingface.co/papers/2612.10994",
+      "arxivId": "2612.10994",
+      "arxivUrl": "https://arxiv.org/abs/2612.10994",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.10994",
+      "githubUrl": "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
+      "upvotes": 68,
+      "readTime": null,
+      "tags": [
+        "Recursive Task Evolution",
+        "terminal agents",
+        "skill grafting",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-07T07:52:03Z"
+    },
+    {
       "id": "hf-2612.25628",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -232,105 +195,26 @@
       "publishedAt": "2026-12-14T19:00:00Z"
     },
     {
-      "id": "hf-2612.29132",
+      "id": "hf-2612.19990",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-      "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system…",
-      "url": "https://huggingface.co/papers/2612.29132",
-      "arxivId": "2612.29132",
-      "arxivUrl": "https://arxiv.org/abs/2612.29132",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29132",
-      "githubUrl": "https://github.com/LARK-AI-Lab/Recurva",
-      "upvotes": 53,
+      "title": "Can Video Generation Models Really Learn to Reason?",
+      "summary": "Post-training alone does not make video generation models learn generalizable visual reasoning; they improve only on familiar task patterns and fail on unseen or combined-rule tasks, suggesting that large-scale pretraining on visual reasoning tasks is needed.",
+      "url": "https://huggingface.co/papers/2612.19990",
+      "arxivId": "2612.19990",
+      "arxivUrl": "https://arxiv.org/abs/2612.19990",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.19990",
+      "githubUrl": "https://github.com/VideoGym/VideoGym",
+      "upvotes": 52,
       "readTime": null,
       "tags": [
+        "pretrained video generation models",
+        "visual reasoning",
+        "post-training",
         "开源代码"
       ],
-      "publishedAt": "2026-12-17T11:56:37Z"
-    },
-    {
-      "id": "hf-2612.29408",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-      "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable visio…",
-      "url": "https://huggingface.co/papers/2612.29408",
-      "arxivId": "2612.29408",
-      "arxivUrl": "https://arxiv.org/abs/2612.29408",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29408",
-      "githubUrl": "https://github.com/mbzuai-oryx/autocv-bench",
-      "upvotes": 49,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-17T13:54:49Z"
-    },
-    {
-      "id": "hf-2612.29005",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
-      "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic inte…",
-      "url": "https://huggingface.co/papers/2612.29005",
-      "arxivId": "2612.29005",
-      "arxivUrl": "https://arxiv.org/abs/2612.29005",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29005",
-      "githubUrl": "https://github.com/CoderChen01/agentic-behavioral-perception",
-      "upvotes": 43,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-17T10:58:28Z"
-    },
-    {
-      "id": "hf-2612.29130",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
-      "summary": "StereoGraft converts frozen text-to-video models into stereo video generators without training by branching a right view from the left view's sampling trajectory via depth-guided latent warping and a donor chain that maintains cross-view agreement.",
-      "url": "https://huggingface.co/papers/2612.29130",
-      "arxivId": "2612.29130",
-      "arxivUrl": "https://arxiv.org/abs/2612.29130",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29130",
-      "githubUrl": "https://github.com/IsraelBenDavid/StereoGraft",
-      "upvotes": 25,
-      "readTime": null,
-      "tags": [
-        "training-free method",
-        "frozen text-to-video models",
-        "stereo video generation",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-17T11:53:57Z"
-    },
-    {
-      "id": "hf-2612.10994",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
-      "summary": "A recursive task-evolution method uses an agent's failed attempts and intermediate states to generate new training tasks, improving terminal-agent performance on Terminal-Bench 2.1.",
-      "url": "https://huggingface.co/papers/2612.10994",
-      "arxivId": "2612.10994",
-      "arxivUrl": "https://arxiv.org/abs/2612.10994",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.10994",
-      "githubUrl": "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
-      "upvotes": 23,
-      "readTime": null,
-      "tags": [
-        "Recursive Task Evolution",
-        "terminal agents",
-        "skill grafting",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-07T07:52:03Z"
+      "publishedAt": "2026-12-11T19:00:00Z"
     },
     {
       "id": "hf-2612.28863",
@@ -344,6 +228,86 @@
       "arxivUrl": "https://arxiv.org/abs/2612.28863",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.28863",
       "githubUrl": "https://github.com/TraceLite-AI/TwinEnv-Bench",
+      "upvotes": 45,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-16T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.29491",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+      "summary": "Web2LongTraj mines natural web corpora into source-grounded long-horizon agent trajectories and expands them with AnchorStretch and ArtifactStitch, enabling mid-training of Olmo-3 models that improves tool calling, multi-step interaction, long-horizon memory, and coding while pr…",
+      "url": "https://huggingface.co/papers/2612.29491",
+      "arxivId": "2612.29491",
+      "arxivUrl": "https://arxiv.org/abs/2612.29491",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29491",
+      "githubUrl": null,
+      "upvotes": 34,
+      "readTime": null,
+      "tags": [
+        "long-horizon agent trajectories",
+        "source-grounded agent trajectories",
+        "corpus-first trajectory construction"
+      ],
+      "publishedAt": "2026-12-16T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.31262",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+      "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing…",
+      "url": "https://huggingface.co/papers/2612.31262",
+      "arxivId": "2612.31262",
+      "arxivUrl": "https://arxiv.org/abs/2612.31262",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31262",
+      "githubUrl": null,
+      "upvotes": 31,
+      "readTime": null,
+      "tags": [
+        "热门论文"
+      ],
+      "publishedAt": "2026-12-17T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.30758",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+      "summary": "WorldMirror 3 is a feed-forward reconstruction model that uses layer-wise attention allocation and geometry-aware sparse attention to scale accurately and efficiently to large scenes with thousands of views, enhanced by self-distillation for generalization.",
+      "url": "https://huggingface.co/papers/2612.30758",
+      "arxivId": "2612.30758",
+      "arxivUrl": "https://arxiv.org/abs/2612.30758",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.30758",
+      "githubUrl": null,
+      "upvotes": 21,
+      "readTime": null,
+      "tags": [
+        "feed-forward reconstruction models",
+        "VGGT",
+        "global attention"
+      ],
+      "publishedAt": "2026-12-17T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.28879",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "summary": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to mult…",
+      "url": "https://huggingface.co/papers/2612.28879",
+      "arxivId": "2612.28879",
+      "arxivUrl": "https://arxiv.org/abs/2612.28879",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.28879",
+      "githubUrl": "https://github.com/WZDTHU/NativeRUA",
       "upvotes": 21,
       "readTime": null,
       "tags": [
@@ -352,61 +316,23 @@
       "publishedAt": "2026-12-16T19:00:00Z"
     },
     {
-      "id": "hf-2612.26210",
+      "id": "hf-2612.30448",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
-      "summary": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference…",
-      "url": "https://huggingface.co/papers/2612.26210",
-      "arxivId": "2612.26210",
-      "arxivUrl": "https://arxiv.org/abs/2612.26210",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.26210",
-      "githubUrl": "https://github.com/Visionary-Laboratory/SceneCompiler",
-      "upvotes": 21,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-16T04:25:33Z"
-    },
-    {
-      "id": "hf-2612.29037",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-      "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministi…",
-      "url": "https://huggingface.co/papers/2612.29037",
-      "arxivId": "2612.29037",
-      "arxivUrl": "https://arxiv.org/abs/2612.29037",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29037",
-      "githubUrl": "https://github.com/iPPLab/DirectAct",
+      "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+      "summary": "Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This design imposes a single-encoder trade-off between spatial structure and semantics,…",
+      "url": "https://huggingface.co/papers/2612.30448",
+      "arxivId": "2612.30448",
+      "arxivUrl": "https://arxiv.org/abs/2612.30448",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.30448",
+      "githubUrl": "https://github.com/yizhangagi/PITA",
       "upvotes": 20,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
-      "publishedAt": "2026-12-17T11:11:43Z"
-    },
-    {
-      "id": "hf-2612.25928",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
-      "summary": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studi…",
-      "url": "https://huggingface.co/papers/2612.25928",
-      "arxivId": "2612.25928",
-      "arxivUrl": "https://arxiv.org/abs/2612.25928",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25928",
-      "githubUrl": "https://github.com/SpeedAI-Lab/Codar-Bio-Bench",
-      "upvotes": 20,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-16T00:24:25Z"
+      "publishedAt": "2026-12-17T19:00:00Z"
     },
     {
       "id": "arxiv-2612.31345",
@@ -529,26 +455,6 @@
       "publishedAt": "2026-12-18T18:16:31Z"
     },
     {
-      "id": "arxiv-2612.31262",
-      "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
-      "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing…",
-      "url": "https://arxiv.org/abs/2612.31262",
-      "arxivId": "2612.31262",
-      "arxivUrl": "https://arxiv.org/abs/2612.31262",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31262",
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "cs.AI",
-        "一手预印本"
-      ],
-      "publishedAt": "2026-12-18T18:15:53Z"
-    },
-    {
       "id": "arxiv-2612.31237",
       "section": "papers",
       "sourceId": "arxiv_ai",
@@ -567,6 +473,26 @@
         "一手预印本"
       ],
       "publishedAt": "2026-12-18T17:59:10Z"
+    },
+    {
+      "id": "arxiv-2612.31206",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+      "summary": "Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf of their owners. However, in many cases, data subjects may include other people in addition to the owner. This gives rise to interdependent privac…",
+      "url": "https://arxiv.org/abs/2612.31206",
+      "arxivId": "2612.31206",
+      "arxivUrl": "https://arxiv.org/abs/2612.31206",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31206",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-18T17:39:25Z"
     }
   ]
 }
