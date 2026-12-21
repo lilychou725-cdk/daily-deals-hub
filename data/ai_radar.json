@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-20T17:29:01Z",
-  "total": 20,
+  "updatedAt": "2026-12-21T06:08:24Z",
+  "total": 24,
   "sources": [
     {
       "id": "ai_news",
@@ -13,9 +13,9 @@
     {
       "id": "the_batch",
       "name": "The Batch (DeepLearning.AI)",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "count": 4,
+      "error": null
     },
     {
       "id": "hf_papers",
@@ -91,6 +91,90 @@
   ],
   "items": [
     {
+      "id": "thebatch-issue-384",
+      "section": "briefings",
+      "sourceId": "the_batch",
+      "sourceName": "The Batch",
+      "title": "Issue #384｜OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action",
+      "summary": "The open weight model movement is at a precarious moment.",
+      "url": "https://www.deeplearning.ai/the-batch/issue-384/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "AI周报",
+        "Issue #384",
+        "吴恩达团队"
+      ],
+      "publishedAt": "2026-12-18T15:00:00Z"
+    },
+    {
+      "id": "thebatch-issue-383",
+      "section": "briefings",
+      "sourceId": "the_batch",
+      "sourceName": "The Batch",
+      "title": "Issue #383｜Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
+      "summary": "AI chatbots are terrible for learning. Mainstream AI systems are great at giving you an answer and at completing...",
+      "url": "https://www.deeplearning.ai/the-batch/issue-383/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "AI周报",
+        "Issue #383",
+        "吴恩达团队"
+      ],
+      "publishedAt": "2026-12-11T15:00:35Z"
+    },
+    {
+      "id": "thebatch-issue-382",
+      "section": "briefings",
+      "sourceId": "the_batch",
+      "sourceName": "The Batch",
+      "title": "Issue #382｜Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
+      "summary": "We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building...",
+      "url": "https://www.deeplearning.ai/the-batch/issue-382/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "AI周报",
+        "Issue #382",
+        "吴恩达团队"
+      ],
+      "publishedAt": "2026-12-04T15:00:00Z"
+    },
+    {
+      "id": "thebatch-issue-381",
+      "section": "briefings",
+      "sourceId": "the_batch",
+      "sourceName": "The Batch",
+      "title": "Issue #381｜Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
+      "summary": "look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
+      "url": "https://www.deeplearning.ai/the-batch/issue-381/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "AI周报",
+        "Issue #381",
+        "吴恩达团队"
+      ],
+      "publishedAt": "2026-11-27T15:00:00Z"
+    },
+    {
       "id": "hf-2612.23279",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -102,7 +186,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.23279",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.23279",
       "githubUrl": "https://github.com/lab260ai/AASIST4",
-      "upvotes": 93,
+      "upvotes": 103,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -121,53 +205,12 @@
       "arxivUrl": "https://arxiv.org/abs/2612.28817",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.28817",
       "githubUrl": "https://github.com/Tulirous/ARC-AGI-3D",
-      "upvotes": 87,
+      "upvotes": 89,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-17T09:40:56Z"
-    },
-    {
-      "id": "hf-2612.29160",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-      "summary": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.",
-      "url": "https://huggingface.co/papers/2612.29160",
-      "arxivId": "2612.29160",
-      "arxivUrl": "https://arxiv.org/abs/2612.29160",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29160",
-      "githubUrl": "https://github.com/DAGroup-PKU/ESPA",
-      "upvotes": 68,
-      "readTime": null,
-      "tags": [
-        "on-device inference",
-        "local inference",
-        "frontier models",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-17T12:08:15Z"
-    },
-    {
-      "id": "hf-2612.29238",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-      "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D gen…",
-      "url": "https://huggingface.co/papers/2612.29238",
-      "arxivId": "2612.29238",
-      "arxivUrl": "https://arxiv.org/abs/2612.29238",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29238",
-      "githubUrl": "https://github.com/OpenEnvision/WorldAtlas",
-      "upvotes": 58,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-17T12:43:42Z"
     },
     {
       "id": "hf-2612.25628",
@@ -181,7 +224,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.25628",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25628",
       "githubUrl": null,
-      "upvotes": 52,
+      "upvotes": 54,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -200,34 +243,12 @@
       "arxivUrl": "https://arxiv.org/abs/2612.29132",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29132",
       "githubUrl": "https://github.com/LARK-AI-Lab/Recurva",
-      "upvotes": 51,
+      "upvotes": 53,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-17T11:56:37Z"
-    },
-    {
-      "id": "hf-2612.29072",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "PEAR-Go: Learning to Use Robots Efficiently",
-      "summary": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context dropping.",
-      "url": "https://huggingface.co/papers/2612.29072",
-      "arxivId": "2612.29072",
-      "arxivUrl": "https://arxiv.org/abs/2612.29072",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29072",
-      "githubUrl": "https://github.com/czg1225/PEAR-Go",
-      "upvotes": 49,
-      "readTime": null,
-      "tags": [
-        "Robot-use agents (RUAs)",
-        "general-purpose reasoning models",
-        "reinforcement learning",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-17T11:26:37Z"
     },
     {
       "id": "hf-2612.29408",
@@ -241,7 +262,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.29408",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29408",
       "githubUrl": "https://github.com/mbzuai-oryx/autocv-bench",
-      "upvotes": 47,
+      "upvotes": 49,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -279,7 +300,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.29130",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29130",
       "githubUrl": "https://github.com/IsraelBenDavid/StereoGraft",
-      "upvotes": 24,
+      "upvotes": 25,
       "readTime": null,
       "tags": [
         "training-free method",
@@ -290,23 +311,45 @@
       "publishedAt": "2026-12-17T11:53:57Z"
     },
     {
-      "id": "hf-2612.28590",
+      "id": "hf-2612.10994",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-      "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully f…",
-      "url": "https://huggingface.co/papers/2612.28590",
-      "arxivId": "2612.28590",
-      "arxivUrl": "https://arxiv.org/abs/2612.28590",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.28590",
-      "githubUrl": "https://github.com/UNIA0735/roboforcing-code",
-      "upvotes": 22,
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "summary": "A recursive task-evolution method uses an agent's failed attempts and intermediate states to generate new training tasks, improving terminal-agent performance on Terminal-Bench 2.1.",
+      "url": "https://huggingface.co/papers/2612.10994",
+      "arxivId": "2612.10994",
+      "arxivUrl": "https://arxiv.org/abs/2612.10994",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.10994",
+      "githubUrl": "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
+      "upvotes": 23,
+      "readTime": null,
+      "tags": [
+        "Recursive Task Evolution",
+        "terminal agents",
+        "skill grafting",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-07T07:52:03Z"
+    },
+    {
+      "id": "hf-2612.28863",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinE…",
+      "url": "https://huggingface.co/papers/2612.28863",
+      "arxivId": "2612.28863",
+      "arxivUrl": "https://arxiv.org/abs/2612.28863",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.28863",
+      "githubUrl": "https://github.com/TraceLite-AI/TwinEnv-Bench",
+      "upvotes": 21,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
-      "publishedAt": "2026-12-17T08:00:36Z"
+      "publishedAt": "2026-12-16T19:00:00Z"
     },
     {
       "id": "hf-2612.26210",
@@ -328,56 +371,54 @@
       "publishedAt": "2026-12-16T04:25:33Z"
     },
     {
-      "id": "arxiv-2612.29444",
+      "id": "hf-2612.29037",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defe…",
-      "url": "https://arxiv.org/abs/2612.29444",
-      "arxivId": "2612.29444",
-      "arxivUrl": "https://arxiv.org/abs/2612.29444",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29444",
-      "githubUrl": null,
-      "upvotes": null,
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministi…",
+      "url": "https://huggingface.co/papers/2612.29037",
+      "arxivId": "2612.29037",
+      "arxivUrl": "https://arxiv.org/abs/2612.29037",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29037",
+      "githubUrl": "https://github.com/iPPLab/DirectAct",
+      "upvotes": 20,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "开源代码"
       ],
-      "publishedAt": "2026-12-17T18:59:57Z"
+      "publishedAt": "2026-12-17T11:11:43Z"
     },
     {
-      "id": "arxiv-2612.29437",
+      "id": "hf-2612.25928",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "Joint Discrete Diffusion",
-      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diff…",
-      "url": "https://arxiv.org/abs/2612.29437",
-      "arxivId": "2612.29437",
-      "arxivUrl": "https://arxiv.org/abs/2612.29437",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29437",
-      "githubUrl": null,
-      "upvotes": null,
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+      "summary": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studi…",
+      "url": "https://huggingface.co/papers/2612.25928",
+      "arxivId": "2612.25928",
+      "arxivUrl": "https://arxiv.org/abs/2612.25928",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.25928",
+      "githubUrl": "https://github.com/SpeedAI-Lab/Codar-Bio-Bench",
+      "upvotes": 20,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "开源代码"
       ],
-      "publishedAt": "2026-12-17T18:59:35Z"
+      "publishedAt": "2026-12-16T00:24:25Z"
     },
     {
-      "id": "arxiv-2612.29424",
+      "id": "arxiv-2612.31345",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxie…",
-      "url": "https://arxiv.org/abs/2612.29424",
-      "arxivId": "2612.29424",
-      "arxivUrl": "https://arxiv.org/abs/2612.29424",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29424",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper…",
+      "url": "https://arxiv.org/abs/2612.31345",
+      "arxivId": "2612.31345",
+      "arxivUrl": "https://arxiv.org/abs/2612.31345",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31345",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -385,19 +426,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-17T18:58:00Z"
+      "publishedAt": "2026-12-18T18:53:37Z"
     },
     {
-      "id": "arxiv-2612.29421",
+      "id": "arxiv-2612.31328",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-      "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of t…",
-      "url": "https://arxiv.org/abs/2612.29421",
-      "arxivId": "2612.29421",
-      "arxivUrl": "https://arxiv.org/abs/2612.29421",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29421",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (…",
+      "url": "https://arxiv.org/abs/2612.31328",
+      "arxivId": "2612.31328",
+      "arxivUrl": "https://arxiv.org/abs/2612.31328",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31328",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -405,19 +446,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-17T18:57:40Z"
+      "publishedAt": "2026-12-18T18:47:47Z"
     },
     {
-      "id": "arxiv-2612.29416",
+      "id": "arxiv-2612.31313",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Executable annotations of SAE features",
-      "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concept…",
-      "url": "https://arxiv.org/abs/2612.29416",
-      "arxivId": "2612.29416",
-      "arxivUrl": "https://arxiv.org/abs/2612.29416",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29416",
+      "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+      "summary": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, a…",
+      "url": "https://arxiv.org/abs/2612.31313",
+      "arxivId": "2612.31313",
+      "arxivUrl": "https://arxiv.org/abs/2612.31313",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31313",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -425,19 +466,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-17T18:56:59Z"
+      "publishedAt": "2026-12-18T18:40:03Z"
     },
     {
-      "id": "arxiv-2612.29411",
+      "id": "arxiv-2612.31309",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
-      "summary": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theo…",
-      "url": "https://arxiv.org/abs/2612.29411",
-      "arxivId": "2612.29411",
-      "arxivUrl": "https://arxiv.org/abs/2612.29411",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29411",
+      "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+      "summary": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major ques…",
+      "url": "https://arxiv.org/abs/2612.31309",
+      "arxivId": "2612.31309",
+      "arxivUrl": "https://arxiv.org/abs/2612.31309",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31309",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -445,19 +486,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-17T18:56:28Z"
+      "publishedAt": "2026-12-18T18:38:11Z"
     },
     {
-      "id": "arxiv-2612.29410",
+      "id": "arxiv-2612.31275",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
-      "summary": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality,…",
-      "url": "https://arxiv.org/abs/2612.29410",
-      "arxivId": "2612.29410",
-      "arxivUrl": "https://arxiv.org/abs/2612.29410",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29410",
+      "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+      "summary": "Autoregressive decoding generates one token at a time, limiting the speed of language model inference. In speculative decoding, a smaller model drafts tokens, and the target model verifies them in parallel. Acceptance and correction rules preserve the target distribution. In mul…",
+      "url": "https://arxiv.org/abs/2612.31275",
+      "arxivId": "2612.31275",
+      "arxivUrl": "https://arxiv.org/abs/2612.31275",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31275",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -465,19 +506,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-17T18:55:38Z"
+      "publishedAt": "2026-12-18T18:20:50Z"
     },
     {
-      "id": "arxiv-2612.29405",
+      "id": "arxiv-2612.31265",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
-      "summary": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not necessary, graphical conditions for the validity of the front-door formula. Recent…",
-      "url": "https://arxiv.org/abs/2612.29405",
-      "arxivId": "2612.29405",
-      "arxivUrl": "https://arxiv.org/abs/2612.29405",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29405",
+      "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+      "summary": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disen…",
+      "url": "https://arxiv.org/abs/2612.31265",
+      "arxivId": "2612.31265",
+      "arxivUrl": "https://arxiv.org/abs/2612.31265",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31265",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -485,7 +526,47 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-17T18:54:10Z"
+      "publishedAt": "2026-12-18T18:16:31Z"
+    },
+    {
+      "id": "arxiv-2612.31262",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+      "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing…",
+      "url": "https://arxiv.org/abs/2612.31262",
+      "arxivId": "2612.31262",
+      "arxivUrl": "https://arxiv.org/abs/2612.31262",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31262",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-18T18:15:53Z"
+    },
+    {
+      "id": "arxiv-2612.31237",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Discovery of Adversarial Endgame Chess Positions",
+      "summary": "Modern chess engines are widely treated as ground-truth oracles, yet in specific adversarial positions they choose moves that change the game-theoretic outcome. Because the state space is vast and errors are sparse, we study query-efficient discovery and analysis of such errors…",
+      "url": "https://arxiv.org/abs/2612.31237",
+      "arxivId": "2612.31237",
+      "arxivUrl": "https://arxiv.org/abs/2612.31237",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31237",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-18T17:59:10Z"
     }
   ]
 }
