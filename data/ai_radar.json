@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-23T06:26:51Z",
-  "total": 12,
+  "updatedAt": "2026-12-23T19:15:01Z",
+  "total": 20,
   "sources": [
     {
       "id": "ai_news",
@@ -27,9 +27,9 @@
     {
       "id": "arxiv_ai",
       "name": "arXiv cs.AI 最新",
-      "ok": false,
-      "count": 0,
-      "error": "The read operation timed out"
+      "ok": true,
+      "count": 8,
+      "error": null
     }
   ],
   "benchmarks": [
@@ -91,26 +91,26 @@
   ],
   "items": [
     {
-      "id": "hf-2612.33656",
+      "id": "hf-2612.36899",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-      "summary": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines.",
-      "url": "https://huggingface.co/papers/2612.33656",
-      "arxivId": "2612.33656",
-      "arxivUrl": "https://arxiv.org/abs/2612.33656",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.33656",
-      "githubUrl": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
-      "upvotes": 80,
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "summary": "WorkX combines on-device and cloud inference for desktop agents, selecting models per turn and using shared context and device optimizations to cut cloud usage and speed decoding while preserving moderate task performance.",
+      "url": "https://huggingface.co/papers/2612.36899",
+      "arxivId": "2612.36899",
+      "arxivUrl": "https://arxiv.org/abs/2612.36899",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.36899",
+      "githubUrl": "https://github.com/AMAP-ML/WorkX",
+      "upvotes": 93,
       "readTime": null,
       "tags": [
-        "text-code embeddings",
-        "code retrieval benchmarks",
-        "LLM judge",
+        "desktop agents",
+        "on-device models",
+        "cloud inference",
         "开源代码"
       ],
-      "publishedAt": "2026-12-19T19:00:00Z"
+      "publishedAt": "2026-12-21T19:00:00Z"
     },
     {
       "id": "hf-2612.35593",
@@ -124,7 +124,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.35593",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35593",
       "githubUrl": "https://github.com/MiG-NJU/MiniSkydive",
-      "upvotes": 54,
+      "upvotes": 82,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -143,7 +143,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.35514",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35514",
       "githubUrl": null,
-      "upvotes": 35,
+      "upvotes": 76,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -151,42 +151,42 @@
       "publishedAt": "2026-12-20T19:00:00Z"
     },
     {
-      "id": "hf-2612.31362",
+      "id": "hf-2612.30173",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-      "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and inter…",
-      "url": "https://huggingface.co/papers/2612.31362",
-      "arxivId": "2612.31362",
-      "arxivUrl": "https://arxiv.org/abs/2612.31362",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31362",
-      "githubUrl": "https://github.com/spatial-agi/awesome-spatial-intelligence",
-      "upvotes": 34,
+      "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+      "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pa…",
+      "url": "https://huggingface.co/papers/2612.30173",
+      "arxivId": "2612.30173",
+      "arxivUrl": "https://arxiv.org/abs/2612.30173",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.30173",
+      "githubUrl": null,
+      "upvotes": 54,
       "readTime": null,
       "tags": [
-        "开源代码"
+        "热门论文"
       ],
       "publishedAt": "2026-12-17T19:00:00Z"
     },
     {
-      "id": "hf-2612.35428",
+      "id": "hf-2612.37744",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Intellect-4",
-      "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4…",
-      "url": "https://huggingface.co/papers/2612.35428",
-      "arxivId": "2612.35428",
-      "arxivUrl": "https://arxiv.org/abs/2612.35428",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35428",
-      "githubUrl": null,
-      "upvotes": 31,
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained project…",
+      "url": "https://huggingface.co/papers/2612.37744",
+      "arxivId": "2612.37744",
+      "arxivUrl": "https://arxiv.org/abs/2612.37744",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37744",
+      "githubUrl": "https://github.com/Transl9/Nested-MoE",
+      "upvotes": 36,
       "readTime": null,
       "tags": [
-        "热门论文"
+        "开源代码"
       ],
-      "publishedAt": "2026-12-20T19:00:00Z"
+      "publishedAt": "2026-12-21T19:00:00Z"
     },
     {
       "id": "hf-2612.36998",
@@ -200,7 +200,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.36998",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.36998",
       "githubUrl": "https://github.com/ShiyuNee/LoopConf",
-      "upvotes": 19,
+      "upvotes": 35,
       "readTime": null,
       "tags": [
         "large language models",
@@ -211,42 +211,24 @@
       "publishedAt": "2026-12-21T19:00:00Z"
     },
     {
-      "id": "hf-2612.35477",
+      "id": "hf-2612.35410",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "SyncStream: Implicit Two-View Video Streaming",
-      "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation…",
-      "url": "https://huggingface.co/papers/2612.35477",
-      "arxivId": "2612.35477",
-      "arxivUrl": "https://arxiv.org/abs/2612.35477",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35477",
-      "githubUrl": "https://github.com/ebartrum/syncstream",
-      "upvotes": 18,
+      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+      "summary": "A new benchmark evaluates LLM-generated analog circuit layouts beyond basic verification, showing that most passing layouts still degrade under physical stress tests, while concise guidelines reduce these losses more effectively than visual feedback or in-loop diagnostics.",
+      "url": "https://huggingface.co/papers/2612.35410",
+      "arxivId": "2612.35410",
+      "arxivUrl": "https://arxiv.org/abs/2612.35410",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35410",
+      "githubUrl": "https://github.com/LiixTT/BeyondDRC",
+      "upvotes": 34,
       "readTime": null,
       "tags": [
+        "LLM-generated analog IC layouts",
+        "LLM agents",
+        "frontier models",
         "开源代码"
-      ],
-      "publishedAt": "2026-12-20T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.35519",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-      "summary": "A unified training recipe for looped large language models improves accuracy with additional loops while accelerating decoding through cross-loop residual updates, stochastic loop training, and parallel speculative decoding.",
-      "url": "https://huggingface.co/papers/2612.35519",
-      "arxivId": "2612.35519",
-      "arxivUrl": "https://arxiv.org/abs/2612.35519",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35519",
-      "githubUrl": null,
-      "upvotes": 13,
-      "readTime": null,
-      "tags": [
-        "Looped Transformers",
-        "large language models",
-        "loop depth"
       ],
       "publishedAt": "2026-12-20T19:00:00Z"
     },
@@ -262,7 +244,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.37602",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37602",
       "githubUrl": "https://github.com/AlienLab-Bench/AlienLab",
-      "upvotes": 11,
+      "upvotes": 28,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -270,18 +252,84 @@
       "publishedAt": "2026-12-21T19:00:00Z"
     },
     {
-      "id": "hf-2612.35527",
+      "id": "hf-2612.36271",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We…",
-      "url": "https://huggingface.co/papers/2612.35527",
-      "arxivId": "2612.35527",
-      "arxivUrl": "https://arxiv.org/abs/2612.35527",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35527",
-      "githubUrl": "https://github.com/iPPLab/StrideKV",
-      "upvotes": 11,
+      "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+      "summary": "Directly supervising predicted upsampling kernels with oracle kernels derived from high-resolution–low-resolution feature affinity produces transferable universal feature upsamplers that prioritize semantic coherence over low-level shortcuts.",
+      "url": "https://huggingface.co/papers/2612.36271",
+      "arxivId": "2612.36271",
+      "arxivUrl": "https://arxiv.org/abs/2612.36271",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.36271",
+      "githubUrl": "https://github.com/2minkyulee/RwR",
+      "upvotes": 25,
+      "readTime": null,
+      "tags": [
+        "universal feature upsamplers",
+        "vision foundation models (VFMs)",
+        "high-resolution features",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-21T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.31345",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "summary": "A robot-use agent trained with a complementary toolset and reflection-guided self-training generalizes from simulation to unseen real-world objects and tasks while achieving high success rates and faster execution.",
+      "url": "https://huggingface.co/papers/2612.31345",
+      "arxivId": "2612.31345",
+      "arxivUrl": "https://arxiv.org/abs/2612.31345",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31345",
+      "githubUrl": "https://github.com/ruili3/auro-rua",
+      "upvotes": 22,
+      "readTime": null,
+      "tags": [
+        "vision-language models",
+        "robot-use agent",
+        "reflective fine-tuning",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-17T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.36757",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
+      "summary": "S2S3D edits 3D scenes consistently across viewpoints by combining sparse anchor image editing with a video generative prior and a Gaussian scene memory, avoiding paired multi-view training data.",
+      "url": "https://huggingface.co/papers/2612.36757",
+      "arxivId": "2612.36757",
+      "arxivUrl": "https://arxiv.org/abs/2612.36757",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.36757",
+      "githubUrl": "https://github.com/yuhengliu02/scene-to-scene",
+      "upvotes": 19,
+      "readTime": null,
+      "tags": [
+        "scene-to-scene translation",
+        "multi-view editing",
+        "sparse anchor views",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-21T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.35523",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+      "summary": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely…",
+      "url": "https://huggingface.co/papers/2612.35523",
+      "arxivId": "2612.35523",
+      "arxivUrl": "https://arxiv.org/abs/2612.35523",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35523",
+      "githubUrl": "https://github.com/KlingAIResearch/WorldFlow",
+      "upvotes": 19,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -289,44 +337,164 @@
       "publishedAt": "2026-12-20T19:00:00Z"
     },
     {
-      "id": "hf-2612.33075",
+      "id": "arxiv-2612.37735",
       "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
-      "summary": "RSI-Kernel uses two-loop evidence-guided policy learning to improve AI accelerator kernels and successor optimizers, achieving gains on quantized matmul, fused operators, and attention kernels.",
-      "url": "https://huggingface.co/papers/2612.33075",
-      "arxivId": "2612.33075",
-      "arxivUrl": "https://arxiv.org/abs/2612.33075",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.33075",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+      "summary": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced repr…",
+      "url": "https://arxiv.org/abs/2612.37735",
+      "arxivId": "2612.37735",
+      "arxivUrl": "https://arxiv.org/abs/2612.37735",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37735",
       "githubUrl": null,
-      "upvotes": 10,
+      "upvotes": null,
       "readTime": null,
       "tags": [
-        "recursive self-improvement",
-        "AI accelerator kernel optimization",
-        "inner loop"
+        "cs.AI",
+        "一手预印本"
       ],
-      "publishedAt": "2026-12-19T19:00:00Z"
+      "publishedAt": "2026-12-22T18:57:35Z"
     },
     {
-      "id": "hf-2612.16076",
+      "id": "arxiv-2612.37731",
       "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
-      "summary": "Video question answering models often answer correctly without revealing where in the video the answer is supported, making predictions hard to verify. Temporal grounding tries to address this, but training it typically relies on temporal annotations that are expensive, noisy, a…",
-      "url": "https://huggingface.co/papers/2612.16076",
-      "arxivId": "2612.16076",
-      "arxivUrl": "https://arxiv.org/abs/2612.16076",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.16076",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises…",
+      "url": "https://arxiv.org/abs/2612.37731",
+      "arxivId": "2612.37731",
+      "arxivUrl": "https://arxiv.org/abs/2612.37731",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37731",
       "githubUrl": null,
-      "upvotes": 10,
+      "upvotes": null,
       "readTime": null,
       "tags": [
-        "热门论文"
+        "cs.AI",
+        "一手预印本"
       ],
-      "publishedAt": "2026-12-09T19:00:00Z"
+      "publishedAt": "2026-12-22T18:56:53Z"
+    },
+    {
+      "id": "arxiv-2612.37726",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+      "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (probl…",
+      "url": "https://arxiv.org/abs/2612.37726",
+      "arxivId": "2612.37726",
+      "arxivUrl": "https://arxiv.org/abs/2612.37726",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37726",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-22T18:55:53Z"
+    },
+    {
+      "id": "arxiv-2612.37697",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxW…",
+      "url": "https://arxiv.org/abs/2612.37697",
+      "arxivId": "2612.37697",
+      "arxivUrl": "https://arxiv.org/abs/2612.37697",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37697",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-22T18:44:22Z"
+    },
+    {
+      "id": "arxiv-2612.37674",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
+      "summary": "Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because they had different information. We study responsibility in concurrent stochast…",
+      "url": "https://arxiv.org/abs/2612.37674",
+      "arxivId": "2612.37674",
+      "arxivUrl": "https://arxiv.org/abs/2612.37674",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37674",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-22T18:36:09Z"
+    },
+    {
+      "id": "arxiv-2612.37660",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
+      "summary": "Federated distillation enables collaborative learning across heterogeneous client models by exchanging soft labels on a shared proxy dataset. Advanced methods employ density-ratio estimators to learn each client's data distribution and filter out-of-distribution (OOD) proxy samp…",
+      "url": "https://arxiv.org/abs/2612.37660",
+      "arxivId": "2612.37660",
+      "arxivUrl": "https://arxiv.org/abs/2612.37660",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37660",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-22T18:26:51Z"
+    },
+    {
+      "id": "arxiv-2612.37647",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+      "summary": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why…",
+      "url": "https://arxiv.org/abs/2612.37647",
+      "arxivId": "2612.37647",
+      "arxivUrl": "https://arxiv.org/abs/2612.37647",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37647",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-22T18:20:12Z"
+    },
+    {
+      "id": "arxiv-2612.37644",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding",
+      "summary": "Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults or malicious behavior. Replication tolerates $S$ stragglers and $E$ such Byzantine workers with $S+2E+1$ copies of each of $K$…",
+      "url": "https://arxiv.org/abs/2612.37644",
+      "arxivId": "2612.37644",
+      "arxivUrl": "https://arxiv.org/abs/2612.37644",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37644",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-22T18:19:18Z"
     }
   ]
 }
