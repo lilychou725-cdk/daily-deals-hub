@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-22T19:34:47Z",
-  "total": 20,
+  "updatedAt": "2026-12-23T06:26:51Z",
+  "total": 12,
   "sources": [
     {
       "id": "ai_news",
@@ -27,9 +27,9 @@
     {
       "id": "arxiv_ai",
       "name": "arXiv cs.AI 最新",
-      "ok": true,
-      "count": 8,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "The read operation timed out"
     }
   ],
   "benchmarks": [
@@ -91,93 +91,6 @@
   ],
   "items": [
     {
-      "id": "hf-2612.34628",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-      "summary": "Self-managing language model agent teams that collectively organize roles and shared context outperform independent, orchestrator-led, and fixed decentralized teams and can build an SMT solver that beats competition winners.",
-      "url": "https://huggingface.co/papers/2612.34628",
-      "arxivId": "2612.34628",
-      "arxivUrl": "https://arxiv.org/abs/2612.34628",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.34628",
-      "githubUrl": null,
-      "upvotes": 172,
-      "readTime": null,
-      "tags": [
-        "language model agents",
-        "multi-agent systems",
-        "self-managing agent teams"
-      ],
-      "publishedAt": "2026-12-20T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.18102",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-      "summary": "A controllable, realistic benchmark of synthesized vulnerabilities across real open-source projects evaluates LLM agents on repository-level vulnerability discovery and exposes bottlenecks in exploration, identification, and exhaustiveness.",
-      "url": "https://huggingface.co/papers/2612.18102",
-      "arxivId": "2612.18102",
-      "arxivUrl": "https://arxiv.org/abs/2612.18102",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.18102",
-      "githubUrl": "https://github.com/cyberplayground-bench/cyberplayground",
-      "upvotes": 150,
-      "readTime": null,
-      "tags": [
-        "LLM agents",
-        "agentic vulnerability discovery",
-        "pre-training contamination",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-10T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.34550",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Ichnia: From General to Medical Deep Research",
-      "summary": "Ichnia is a family of 35B-A3B agents for general and medical deep research that maintain structured research states and are trained with supervised fine-tuning and reinforcement learning to improve evidence synthesis and guideline revision.",
-      "url": "https://huggingface.co/papers/2612.34550",
-      "arxivId": "2612.34550",
-      "arxivUrl": "https://arxiv.org/abs/2612.34550",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.34550",
-      "githubUrl": "https://github.com/AQ-MedAI/Ichnia",
-      "upvotes": 44,
-      "readTime": null,
-      "tags": [
-        "deep research agents",
-        "35B-A3B agents",
-        "context compression",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-20T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.35234",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Keep Moving, Robot",
-      "summary": "AsyncRUA is an asynchronous framework for vision-language robot-use agents that uses speculative forecasting, command correction, and motion blending to improve motion continuity and smoothness while maintaining comparable success rates.",
-      "url": "https://huggingface.co/papers/2612.35234",
-      "arxivId": "2612.35234",
-      "arxivUrl": "https://arxiv.org/abs/2612.35234",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35234",
-      "githubUrl": "https://github.com/SuhZhang/AsyncRUA",
-      "upvotes": 39,
-      "readTime": null,
-      "tags": [
-        "vision-language models (VLMs)",
-        "native robot-use agents (RUAs)",
-        "end-effector (EEF) command",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-20T19:00:00Z"
-    },
-    {
       "id": "hf-2612.33656",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -189,7 +102,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.33656",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.33656",
       "githubUrl": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
-      "upvotes": 38,
+      "upvotes": 80,
       "readTime": null,
       "tags": [
         "text-code embeddings",
@@ -200,40 +113,18 @@
       "publishedAt": "2026-12-19T19:00:00Z"
     },
     {
-      "id": "hf-2612.34071",
+      "id": "hf-2612.35593",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
-      "summary": "A real-to-sim-to-real framework uses a vision-language agent and an autoregressive video diffusion renderer to generate photorealistic simulated experience, improving real-robot policy execution by reducing action segments and active execution time.",
-      "url": "https://huggingface.co/papers/2612.34071",
-      "arxivId": "2612.34071",
-      "arxivUrl": "https://arxiv.org/abs/2612.34071",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.34071",
-      "githubUrl": "https://github.com/cyw-3d/CoSiT",
-      "upvotes": 36,
-      "readTime": null,
-      "tags": [
-        "vision-language agent",
-        "autoregressive video diffusion renderer",
-        "LPIPS",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-20T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.34577",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
-      "summary": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scene…",
-      "url": "https://huggingface.co/papers/2612.34577",
-      "arxivId": "2612.34577",
-      "arxivUrl": "https://arxiv.org/abs/2612.34577",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.34577",
-      "githubUrl": "https://github.com/lllab-org/llscenes",
-      "upvotes": 34,
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o…",
+      "url": "https://huggingface.co/papers/2612.35593",
+      "arxivId": "2612.35593",
+      "arxivUrl": "https://arxiv.org/abs/2612.35593",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35593",
+      "githubUrl": "https://github.com/MiG-NJU/MiniSkydive",
+      "upvotes": 54,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -241,23 +132,23 @@
       "publishedAt": "2026-12-20T19:00:00Z"
     },
     {
-      "id": "hf-2612.29342",
+      "id": "hf-2612.35514",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
-      "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inferenc…",
-      "url": "https://huggingface.co/papers/2612.29342",
-      "arxivId": "2612.29342",
-      "arxivUrl": "https://arxiv.org/abs/2612.29342",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.29342",
-      "githubUrl": "https://github.com/DAGroup-PKU/SwiftWAM",
-      "upvotes": 33,
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic…",
+      "url": "https://huggingface.co/papers/2612.35514",
+      "arxivId": "2612.35514",
+      "arxivUrl": "https://arxiv.org/abs/2612.35514",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35514",
+      "githubUrl": null,
+      "upvotes": 35,
       "readTime": null,
       "tags": [
-        "开源代码"
+        "热门论文"
       ],
-      "publishedAt": "2026-12-16T19:00:00Z"
+      "publishedAt": "2026-12-20T19:00:00Z"
     },
     {
       "id": "hf-2612.31362",
@@ -271,7 +162,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.31362",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31362",
       "githubUrl": "https://github.com/spatial-agi/awesome-spatial-intelligence",
-      "upvotes": 29,
+      "upvotes": 34,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -290,7 +181,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.35428",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35428",
       "githubUrl": null,
-      "upvotes": 22,
+      "upvotes": 31,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -298,37 +189,40 @@
       "publishedAt": "2026-12-20T19:00:00Z"
     },
     {
-      "id": "hf-2612.32326",
+      "id": "hf-2612.36998",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
-      "summary": "Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable, well-designed app…",
-      "url": "https://huggingface.co/papers/2612.32326",
-      "arxivId": "2612.32326",
-      "arxivUrl": "https://arxiv.org/abs/2612.32326",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.32326",
-      "githubUrl": "https://github.com/baidubce/Miaoda-Bench",
+      "title": "Looping Can Improve LLM Self-Assessment",
+      "summary": "Increasing recurrent computation in looped large language models improves confidence calibration and discrimination more cost-effectively than extending explicit reasoning, although overconfidence remains.",
+      "url": "https://huggingface.co/papers/2612.36998",
+      "arxivId": "2612.36998",
+      "arxivUrl": "https://arxiv.org/abs/2612.36998",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.36998",
+      "githubUrl": "https://github.com/ShiyuNee/LoopConf",
       "upvotes": 19,
       "readTime": null,
       "tags": [
+        "large language models",
+        "self-assessment",
+        "overconfidence",
         "开源代码"
       ],
-      "publishedAt": "2026-12-18T19:00:00Z"
+      "publishedAt": "2026-12-21T19:00:00Z"
     },
     {
-      "id": "hf-2612.33947",
+      "id": "hf-2612.35477",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
-      "summary": "Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict black…",
-      "url": "https://huggingface.co/papers/2612.33947",
-      "arxivId": "2612.33947",
-      "arxivUrl": "https://arxiv.org/abs/2612.33947",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.33947",
-      "githubUrl": "https://github.com/Einsia/ProgramBench-Pro",
-      "upvotes": 16,
+      "title": "SyncStream: Implicit Two-View Video Streaming",
+      "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation…",
+      "url": "https://huggingface.co/papers/2612.35477",
+      "arxivId": "2612.35477",
+      "arxivUrl": "https://arxiv.org/abs/2612.35477",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35477",
+      "githubUrl": "https://github.com/ebartrum/syncstream",
+      "upvotes": 18,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -336,164 +230,103 @@
       "publishedAt": "2026-12-20T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.35528",
+      "id": "hf-2612.35519",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observ…",
-      "url": "https://arxiv.org/abs/2612.35528",
-      "arxivId": "2612.35528",
-      "arxivUrl": "https://arxiv.org/abs/2612.35528",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35528",
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "cs.AI",
-        "一手预印本"
-      ],
-      "publishedAt": "2026-12-21T18:59:59Z"
-    },
-    {
-      "id": "arxiv-2612.35527",
-      "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We…",
-      "url": "https://arxiv.org/abs/2612.35527",
-      "arxivId": "2612.35527",
-      "arxivUrl": "https://arxiv.org/abs/2612.35527",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35527",
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "cs.AI",
-        "一手预印本"
-      ],
-      "publishedAt": "2026-12-21T18:59:57Z"
-    },
-    {
-      "id": "arxiv-2612.35519",
-      "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
       "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-      "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Contr…",
-      "url": "https://arxiv.org/abs/2612.35519",
+      "summary": "A unified training recipe for looped large language models improves accuracy with additional loops while accelerating decoding through cross-loop residual updates, stochastic loop training, and parallel speculative decoding.",
+      "url": "https://huggingface.co/papers/2612.35519",
       "arxivId": "2612.35519",
       "arxivUrl": "https://arxiv.org/abs/2612.35519",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35519",
       "githubUrl": null,
-      "upvotes": null,
+      "upvotes": 13,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "Looped Transformers",
+        "large language models",
+        "loop depth"
       ],
-      "publishedAt": "2026-12-21T18:59:27Z"
+      "publishedAt": "2026-12-20T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.35488",
+      "id": "hf-2612.37602",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
-      "summary": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithm…",
-      "url": "https://arxiv.org/abs/2612.35488",
-      "arxivId": "2612.35488",
-      "arxivUrl": "https://arxiv.org/abs/2612.35488",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35488",
-      "githubUrl": null,
-      "upvotes": null,
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "summary": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with…",
+      "url": "https://huggingface.co/papers/2612.37602",
+      "arxivId": "2612.37602",
+      "arxivUrl": "https://arxiv.org/abs/2612.37602",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37602",
+      "githubUrl": "https://github.com/AlienLab-Bench/AlienLab",
+      "upvotes": 11,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "开源代码"
       ],
-      "publishedAt": "2026-12-21T18:53:11Z"
+      "publishedAt": "2026-12-21T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.35479",
+      "id": "hf-2612.35527",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
-      "summary": "The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to become better at rewriting weights? We int…",
-      "url": "https://arxiv.org/abs/2612.35479",
-      "arxivId": "2612.35479",
-      "arxivUrl": "https://arxiv.org/abs/2612.35479",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35479",
-      "githubUrl": null,
-      "upvotes": null,
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We…",
+      "url": "https://huggingface.co/papers/2612.35527",
+      "arxivId": "2612.35527",
+      "arxivUrl": "https://arxiv.org/abs/2612.35527",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35527",
+      "githubUrl": "https://github.com/iPPLab/StrideKV",
+      "upvotes": 11,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "开源代码"
       ],
-      "publishedAt": "2026-12-21T18:50:39Z"
+      "publishedAt": "2026-12-20T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.35462",
+      "id": "hf-2612.33075",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models",
-      "summary": "When the answer may use only $T$ visual tokens, a label-free gradient on a finer view that the answer never sees places those tokens better than uniform resize and better than relative attention. The model answers from two images: a low-resolution view of the whole image ($T/2$…",
-      "url": "https://arxiv.org/abs/2612.35462",
-      "arxivId": "2612.35462",
-      "arxivUrl": "https://arxiv.org/abs/2612.35462",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35462",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+      "summary": "RSI-Kernel uses two-loop evidence-guided policy learning to improve AI accelerator kernels and successor optimizers, achieving gains on quantized matmul, fused operators, and attention kernels.",
+      "url": "https://huggingface.co/papers/2612.33075",
+      "arxivId": "2612.33075",
+      "arxivUrl": "https://arxiv.org/abs/2612.33075",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.33075",
       "githubUrl": null,
-      "upvotes": null,
+      "upvotes": 10,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "recursive self-improvement",
+        "AI accelerator kernel optimization",
+        "inner loop"
       ],
-      "publishedAt": "2026-12-21T18:46:13Z"
+      "publishedAt": "2026-12-19T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.35455",
+      "id": "hf-2612.16076",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "Core Literacies in the AI Age: A Curriculum Framework for Ages 6-13",
-      "summary": "A learning goal states what pupils should know and be able to do, on the assumption that the work is the pupil's own. Generative artificial intelligence (AI) weakens this assumption, because a summary, explanation, calculation, or draft can now be supplied for almost any school…",
-      "url": "https://arxiv.org/abs/2612.35455",
-      "arxivId": "2612.35455",
-      "arxivUrl": "https://arxiv.org/abs/2612.35455",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35455",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+      "summary": "Video question answering models often answer correctly without revealing where in the video the answer is supported, making predictions hard to verify. Temporal grounding tries to address this, but training it typically relies on temporal annotations that are expensive, noisy, a…",
+      "url": "https://huggingface.co/papers/2612.16076",
+      "arxivId": "2612.16076",
+      "arxivUrl": "https://arxiv.org/abs/2612.16076",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.16076",
       "githubUrl": null,
-      "upvotes": null,
+      "upvotes": 10,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "热门论文"
       ],
-      "publishedAt": "2026-12-21T18:45:23Z"
-    },
-    {
-      "id": "arxiv-2612.35454",
-      "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "Martel: A Persistent 3D World Generator",
-      "summary": "In 3D world generation, a conditioning image can be consistent with many possible 3D worlds. Generating a persistent world requires committing to just one of them, so that unseen views are correctly resolved. We introduce Martel, a generative model that turns a single image into…",
-      "url": "https://arxiv.org/abs/2612.35454",
-      "arxivId": "2612.35454",
-      "arxivUrl": "https://arxiv.org/abs/2612.35454",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35454",
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "cs.AI",
-        "一手预印本"
-      ],
-      "publishedAt": "2026-12-21T18:45:22Z"
+      "publishedAt": "2026-12-09T19:00:00Z"
     }
   ]
 }
