@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-24T06:37:26Z",
+  "updatedAt": "2026-12-24T19:09:02Z",
   "total": 20,
   "sources": [
     {
@@ -91,6 +91,25 @@
   ],
   "items": [
     {
+      "id": "hf-2612.39766",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that m…",
+      "url": "https://huggingface.co/papers/2612.39766",
+      "arxivId": "2612.39766",
+      "arxivUrl": "https://arxiv.org/abs/2612.39766",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39766",
+      "githubUrl": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+      "upvotes": 188,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-22T19:00:00Z"
+    },
+    {
       "id": "hf-2612.37536",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -102,7 +121,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.37536",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37536",
       "githubUrl": null,
-      "upvotes": 63,
+      "upvotes": 137,
       "readTime": null,
       "tags": [
         "long-term memory systems",
@@ -112,64 +131,23 @@
       "publishedAt": "2026-12-21T19:00:00Z"
     },
     {
-      "id": "hf-2612.39625",
+      "id": "hf-2612.37079",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-      "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal a…",
-      "url": "https://huggingface.co/papers/2612.39625",
-      "arxivId": "2612.39625",
-      "arxivUrl": "https://arxiv.org/abs/2612.39625",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39625",
-      "githubUrl": "https://github.com/inclusionAI/Agent-Venus",
-      "upvotes": 33,
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within…",
+      "url": "https://huggingface.co/papers/2612.37079",
+      "arxivId": "2612.37079",
+      "arxivUrl": "https://arxiv.org/abs/2612.37079",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37079",
+      "githubUrl": "https://github.com/ky-ji/OneFlow",
+      "upvotes": 92,
       "readTime": null,
       "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-22T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.36271",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
-      "summary": "Directly supervising predicted upsampling kernels with oracle kernels derived from high-resolution–low-resolution feature affinity produces transferable universal feature upsamplers that prioritize semantic coherence over low-level shortcuts.",
-      "url": "https://huggingface.co/papers/2612.36271",
-      "arxivId": "2612.36271",
-      "arxivUrl": "https://arxiv.org/abs/2612.36271",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.36271",
-      "githubUrl": "https://github.com/2minkyulee/RwR",
-      "upvotes": 27,
-      "readTime": null,
-      "tags": [
-        "universal feature upsamplers",
-        "vision foundation models (VFMs)",
-        "high-resolution features",
         "开源代码"
       ],
       "publishedAt": "2026-12-21T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.34691",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
-      "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we…",
-      "url": "https://huggingface.co/papers/2612.34691",
-      "arxivId": "2612.34691",
-      "arxivUrl": "https://arxiv.org/abs/2612.34691",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.34691",
-      "githubUrl": "https://github.com/ShuqiLu/LiveGeneBench",
-      "upvotes": 27,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-20T19:00:00Z"
     },
     {
       "id": "hf-2612.35112",
@@ -183,7 +161,67 @@
       "arxivUrl": "https://arxiv.org/abs/2612.35112",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35112",
       "githubUrl": "https://github.com/uni-medical/med-e1",
-      "upvotes": 25,
+      "upvotes": 62,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-20T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.32044",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+      "summary": "A gradient-projection method for LoRA-based multimodal continual instruction tuning reduces catastrophic forgetting by attenuating update components aligned with dominant recent gradient directions.",
+      "url": "https://huggingface.co/papers/2612.32044",
+      "arxivId": "2612.32044",
+      "arxivUrl": "https://arxiv.org/abs/2612.32044",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.32044",
+      "githubUrl": "https://github.com/AMAP-ML/DiGPro",
+      "upvotes": 61,
+      "readTime": null,
+      "tags": [
+        "Multimodal Large Language Models (MLLMs)",
+        "catastrophic forgetting",
+        "LoRA-based multimodal continual instruction tuning",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-18T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.39625",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal a…",
+      "url": "https://huggingface.co/papers/2612.39625",
+      "arxivId": "2612.39625",
+      "arxivUrl": "https://arxiv.org/abs/2612.39625",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39625",
+      "githubUrl": "https://github.com/inclusionAI/Agent-Venus",
+      "upvotes": 51,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-22T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.34004",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+      "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization int…",
+      "url": "https://huggingface.co/papers/2612.34004",
+      "arxivId": "2612.34004",
+      "arxivUrl": "https://arxiv.org/abs/2612.34004",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.34004",
+      "githubUrl": "https://github.com/meituan-longcat/EmbodiGrade",
+      "upvotes": 35,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -202,7 +240,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.37032",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37032",
       "githubUrl": "https://github.com/ant-research/Touch-AoE",
-      "upvotes": 24,
+      "upvotes": 32,
       "readTime": null,
       "tags": [
         "FeelFormer",
@@ -213,61 +251,45 @@
       "publishedAt": "2026-12-21T19:00:00Z"
     },
     {
-      "id": "hf-2612.37522",
+      "id": "hf-2612.38306",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-      "summary": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pul…",
-      "url": "https://huggingface.co/papers/2612.37522",
-      "arxivId": "2612.37522",
-      "arxivUrl": "https://arxiv.org/abs/2612.37522",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37522",
-      "githubUrl": "https://github.com/captain-robotics/mobile-manipulation-survey",
-      "upvotes": 19,
+      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "summary": "WorldRUA lets a language-model agent operate a robot by growing a persistent, foveated world model that rehearses actions and certifies safe steps, improving success and efficiency in simulated and real tasks.",
+      "url": "https://huggingface.co/papers/2612.38306",
+      "arxivId": "2612.38306",
+      "arxivUrl": "https://arxiv.org/abs/2612.38306",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.38306",
+      "githubUrl": "https://github.com/WURO-AI/WorldRUA",
+      "upvotes": 30,
       "readTime": null,
       "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-21T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.30987",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
-      "summary": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often req…",
-      "url": "https://huggingface.co/papers/2612.30987",
-      "arxivId": "2612.30987",
-      "arxivUrl": "https://arxiv.org/abs/2612.30987",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.30987",
-      "githubUrl": null,
-      "upvotes": 18,
-      "readTime": null,
-      "tags": [
-        "热门论文"
-      ],
-      "publishedAt": "2026-12-17T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.38455",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
-      "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows. Pixel-aligned 3DGS predicts redundant per-pixel primiti…",
-      "url": "https://huggingface.co/papers/2612.38455",
-      "arxivId": "2612.38455",
-      "arxivUrl": "https://arxiv.org/abs/2612.38455",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.38455",
-      "githubUrl": "https://github.com/ziplab/ZPressor",
-      "upvotes": 14,
-      "readTime": null,
-      "tags": [
+        "robot-use agents",
+        "language-model agent",
+        "world model",
         "开源代码"
       ],
       "publishedAt": "2026-12-22T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.34691",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we…",
+      "url": "https://huggingface.co/papers/2612.34691",
+      "arxivId": "2612.34691",
+      "arxivUrl": "https://arxiv.org/abs/2612.34691",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.34691",
+      "githubUrl": "https://github.com/ShuqiLu/LiveGeneBench",
+      "upvotes": 29,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-20T19:00:00Z"
     },
     {
       "id": "hf-2612.36232",
@@ -281,7 +303,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.36232",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.36232",
       "githubUrl": "https://github.com/netease-youdao/Confucius4-T3PO",
-      "upvotes": 13,
+      "upvotes": 24,
       "readTime": null,
       "tags": [
         "simultaneous machine translation",
@@ -292,45 +314,23 @@
       "publishedAt": "2026-12-21T19:00:00Z"
     },
     {
-      "id": "hf-2612.38570",
+      "id": "hf-2612.39200",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
-      "summary": "MemAP represents an LLM agent's control policy as executable programs whose state is updated by interaction feedback, allowing memory to compute action values, enforce admissibility, and guide exploration for improved web-agent success and transfer.",
-      "url": "https://huggingface.co/papers/2612.38570",
-      "arxivId": "2612.38570",
-      "arxivUrl": "https://arxiv.org/abs/2612.38570",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.38570",
-      "githubUrl": "https://github.com/MemoryAsProgram/MemAP-code",
-      "upvotes": 12,
+      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, an…",
+      "url": "https://huggingface.co/papers/2612.39200",
+      "arxivId": "2612.39200",
+      "arxivUrl": "https://arxiv.org/abs/2612.39200",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39200",
+      "githubUrl": "https://github.com/CostaliyA/See2Work",
+      "upvotes": 22,
       "readTime": null,
       "tags": [
-        "LLM agents",
-        "memory",
-        "control policy",
         "开源代码"
       ],
       "publishedAt": "2026-12-22T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.37079",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Parallelizing Flows for One-Pass Action Generation",
-      "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within…",
-      "url": "https://huggingface.co/papers/2612.37079",
-      "arxivId": "2612.37079",
-      "arxivUrl": "https://arxiv.org/abs/2612.37079",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37079",
-      "githubUrl": "https://github.com/ky-ji/OneFlow",
-      "upvotes": 11,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-21T19:00:00Z"
     },
     {
       "id": "arxiv-2612.39769",
