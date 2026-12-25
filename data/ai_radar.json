@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-25T06:51:18Z",
+  "updatedAt": "2026-12-25T18:56:09Z",
   "total": 20,
   "sources": [
     {
@@ -91,102 +91,45 @@
   ],
   "items": [
     {
-      "id": "hf-2612.39766",
+      "id": "hf-2612.41291",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that m…",
-      "url": "https://huggingface.co/papers/2612.39766",
-      "arxivId": "2612.39766",
-      "arxivUrl": "https://arxiv.org/abs/2612.39766",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39766",
-      "githubUrl": "https://github.com/TIGER-AI-Lab/WebsiteBench",
-      "upvotes": 206,
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change th…",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "arxivId": "2612.41291",
+      "arxivUrl": "https://arxiv.org/abs/2612.41291",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41291",
+      "githubUrl": "https://github.com/suyoumo/3DGameAgentBench",
+      "upvotes": 92,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
-      "publishedAt": "2026-12-22T19:00:00Z"
+      "publishedAt": "2026-12-23T19:00:00Z"
     },
     {
-      "id": "hf-2612.37079",
+      "id": "hf-2612.31967",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Parallelizing Flows for One-Pass Action Generation",
-      "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within…",
-      "url": "https://huggingface.co/papers/2612.37079",
-      "arxivId": "2612.37079",
-      "arxivUrl": "https://arxiv.org/abs/2612.37079",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37079",
-      "githubUrl": "https://github.com/ky-ji/OneFlow",
-      "upvotes": 93,
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
+      "url": "https://huggingface.co/papers/2612.31967",
+      "arxivId": "2612.31967",
+      "arxivUrl": "https://arxiv.org/abs/2612.31967",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31967",
+      "githubUrl": "https://github.com/NoetixAI/awesome-org-agi",
+      "upvotes": 77,
       "readTime": null,
       "tags": [
+        "foundation models",
+        "prompted agents",
+        "multi-agent systems",
         "开源代码"
       ],
-      "publishedAt": "2026-12-21T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.32044",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-      "summary": "A gradient-projection method for LoRA-based multimodal continual instruction tuning reduces catastrophic forgetting by attenuating update components aligned with dominant recent gradient directions.",
-      "url": "https://huggingface.co/papers/2612.32044",
-      "arxivId": "2612.32044",
-      "arxivUrl": "https://arxiv.org/abs/2612.32044",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.32044",
-      "githubUrl": "https://github.com/AMAP-ML/DiGPro",
-      "upvotes": 64,
-      "readTime": null,
-      "tags": [
-        "Multimodal Large Language Models (MLLMs)",
-        "catastrophic forgetting",
-        "LoRA-based multimodal continual instruction tuning",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-18T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.39625",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-      "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal a…",
-      "url": "https://huggingface.co/papers/2612.39625",
-      "arxivId": "2612.39625",
-      "arxivUrl": "https://arxiv.org/abs/2612.39625",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39625",
-      "githubUrl": "https://github.com/inclusionAI/Agent-Venus",
-      "upvotes": 54,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-22T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.39353",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-      "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Ga…",
-      "url": "https://huggingface.co/papers/2612.39353",
-      "arxivId": "2612.39353",
-      "arxivUrl": "https://arxiv.org/abs/2612.39353",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39353",
-      "githubUrl": "https://github.com/biuboomc/Multivac-RSI",
-      "upvotes": 44,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-22T19:00:00Z"
+      "publishedAt": "2026-12-23T19:00:00Z"
     },
     {
       "id": "hf-2612.32186",
@@ -200,7 +143,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.32186",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.32186",
       "githubUrl": null,
-      "upvotes": 43,
+      "upvotes": 71,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -208,42 +151,20 @@
       "publishedAt": "2026-12-18T19:00:00Z"
     },
     {
-      "id": "hf-2612.34004",
+      "id": "hf-2612.39353",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-      "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization int…",
-      "url": "https://huggingface.co/papers/2612.34004",
-      "arxivId": "2612.34004",
-      "arxivUrl": "https://arxiv.org/abs/2612.34004",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.34004",
-      "githubUrl": "https://github.com/meituan-longcat/EmbodiGrade",
-      "upvotes": 38,
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Ga…",
+      "url": "https://huggingface.co/papers/2612.39353",
+      "arxivId": "2612.39353",
+      "arxivUrl": "https://arxiv.org/abs/2612.39353",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39353",
+      "githubUrl": "https://github.com/biuboomc/Multivac-RSI",
+      "upvotes": 47,
       "readTime": null,
       "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-20T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.38306",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-      "summary": "WorldRUA lets a language-model agent operate a robot by growing a persistent, foveated world model that rehearses actions and certifies safe steps, improving success and efficiency in simulated and real tasks.",
-      "url": "https://huggingface.co/papers/2612.38306",
-      "arxivId": "2612.38306",
-      "arxivUrl": "https://arxiv.org/abs/2612.38306",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.38306",
-      "githubUrl": "https://github.com/WURO-AI/WorldRUA",
-      "upvotes": 31,
-      "readTime": null,
-      "tags": [
-        "robot-use agents",
-        "language-model agent",
-        "world model",
         "开源代码"
       ],
       "publishedAt": "2026-12-22T19:00:00Z"
@@ -260,7 +181,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.39578",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39578",
       "githubUrl": "https://github.com/YuxueYang1204/WorldVerse",
-      "upvotes": 29,
+      "upvotes": 36,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -268,40 +189,122 @@
       "publishedAt": "2026-12-22T19:00:00Z"
     },
     {
-      "id": "hf-2612.31967",
+      "id": "hf-2612.35524",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-      "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
-      "url": "https://huggingface.co/papers/2612.31967",
-      "arxivId": "2612.31967",
-      "arxivUrl": "https://arxiv.org/abs/2612.31967",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31967",
-      "githubUrl": "https://github.com/NoetixAI/awesome-org-agi",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and c…",
+      "url": "https://huggingface.co/papers/2612.35524",
+      "arxivId": "2612.35524",
+      "arxivUrl": "https://arxiv.org/abs/2612.35524",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35524",
+      "githubUrl": "https://github.com/Omni-Verses/Omni-Agent",
+      "upvotes": 31,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-20T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.41368",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Har…",
+      "url": "https://huggingface.co/papers/2612.41368",
+      "arxivId": "2612.41368",
+      "arxivUrl": "https://arxiv.org/abs/2612.41368",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41368",
+      "githubUrl": null,
+      "upvotes": 30,
+      "readTime": null,
+      "tags": [
+        "热门论文"
+      ],
+      "publishedAt": "2026-12-23T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.38897",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "summary": "LLaVA-OneVision-2.5 unifies offline and streaming video understanding using codec-based tokenization and a fork-and-commit duplex inference architecture, enabling efficient full-frame-rate perception and competitive multimodal benchmark results.",
+      "url": "https://huggingface.co/papers/2612.38897",
+      "arxivId": "2612.38897",
+      "arxivUrl": "https://arxiv.org/abs/2612.38897",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.38897",
+      "githubUrl": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
+      "upvotes": 29,
+      "readTime": null,
+      "tags": [
+        "multimodal models",
+        "offline video understanding",
+        "streaming video understanding",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-22T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.41450",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "arxivId": "2612.41450",
+      "arxivUrl": "https://arxiv.org/abs/2612.41450",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41450",
+      "githubUrl": "https://github.com/AgentExams/RSIBench",
       "upvotes": 26,
       "readTime": null,
       "tags": [
-        "foundation models",
-        "prompted agents",
-        "multi-agent systems",
+        "recursive self-improvement",
+        "agent harnesses",
+        "language models",
         "开源代码"
       ],
       "publishedAt": "2026-12-23T19:00:00Z"
     },
     {
-      "id": "hf-2612.39200",
+      "id": "hf-2612.41443",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
-      "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, an…",
-      "url": "https://huggingface.co/papers/2612.39200",
-      "arxivId": "2612.39200",
-      "arxivUrl": "https://arxiv.org/abs/2612.39200",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39200",
-      "githubUrl": "https://github.com/CostaliyA/See2Work",
-      "upvotes": 23,
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "summary": "PixRenderer is a VAE-free streaming generative renderer that uses structure conditioning and direct feature-to-pixel decoding to achieve faster, lower-memory, controllable photorealistic rendering without sacrificing quality.",
+      "url": "https://huggingface.co/papers/2612.41443",
+      "arxivId": "2612.41443",
+      "arxivUrl": "https://arxiv.org/abs/2612.41443",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41443",
+      "githubUrl": "https://github.com/Enderfga/PixRenderer",
+      "upvotes": 24,
+      "readTime": null,
+      "tags": [
+        "generative reference renderers",
+        "3D VAE",
+        "VAE-free streaming generative renderer",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-23T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.38888",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+      "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired duri…",
+      "url": "https://huggingface.co/papers/2612.38888",
+      "arxivId": "2612.38888",
+      "arxivUrl": "https://arxiv.org/abs/2612.38888",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.38888",
+      "githubUrl": "https://github.com/tdemin16/Measuring-Factual-Knowledge-Forgetting",
+      "upvotes": 22,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -309,23 +312,26 @@
       "publishedAt": "2026-12-22T19:00:00Z"
     },
     {
-      "id": "hf-2612.38455",
+      "id": "hf-2612.40964",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
-      "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows. Pixel-aligned 3DGS predicts redundant per-pixel primiti…",
-      "url": "https://huggingface.co/papers/2612.38455",
-      "arxivId": "2612.38455",
-      "arxivUrl": "https://arxiv.org/abs/2612.38455",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.38455",
-      "githubUrl": "https://github.com/ziplab/ZPressor",
-      "upvotes": 21,
+      "title": "MoRA-World: A World Robots Can Practice In",
+      "summary": "A hybrid neural simulator combining video generation with 3D guidance enables scalable robot policy learning and evaluation by rendering action-conditioned views and generating photorealistic training data from limited demonstrations.",
+      "url": "https://huggingface.co/papers/2612.40964",
+      "arxivId": "2612.40964",
+      "arxivUrl": "https://arxiv.org/abs/2612.40964",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.40964",
+      "githubUrl": "https://github.com/morphi-ai/MoRA-World",
+      "upvotes": 15,
       "readTime": null,
       "tags": [
+        "hybrid neural simulator",
+        "video generation",
+        "explicit 3D guidance",
         "开源代码"
       ],
-      "publishedAt": "2026-12-22T19:00:00Z"
+      "publishedAt": "2026-12-23T19:00:00Z"
     },
     {
       "id": "arxiv-2612.41455",
