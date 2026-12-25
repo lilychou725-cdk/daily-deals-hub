@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-24T19:09:02Z",
+  "updatedAt": "2026-12-25T06:51:18Z",
   "total": 20,
   "sources": [
     {
@@ -102,33 +102,12 @@
       "arxivUrl": "https://arxiv.org/abs/2612.39766",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39766",
       "githubUrl": "https://github.com/TIGER-AI-Lab/WebsiteBench",
-      "upvotes": 188,
+      "upvotes": 206,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-22T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.37536",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-      "summary": "MemoraX W1 memory-writing models use two-stage supervised and reinforcement learning with quality and length rewards to produce structured memories, while an Efficient Writer reduces serialized memory tokens and offline distillation enables mode switching.",
-      "url": "https://huggingface.co/papers/2612.37536",
-      "arxivId": "2612.37536",
-      "arxivUrl": "https://arxiv.org/abs/2612.37536",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37536",
-      "githubUrl": null,
-      "upvotes": 137,
-      "readTime": null,
-      "tags": [
-        "long-term memory systems",
-        "memory writers",
-        "LLM"
-      ],
-      "publishedAt": "2026-12-21T19:00:00Z"
     },
     {
       "id": "hf-2612.37079",
@@ -142,31 +121,12 @@
       "arxivUrl": "https://arxiv.org/abs/2612.37079",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37079",
       "githubUrl": "https://github.com/ky-ji/OneFlow",
-      "upvotes": 92,
+      "upvotes": 93,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-21T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.35112",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-      "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructur…",
-      "url": "https://huggingface.co/papers/2612.35112",
-      "arxivId": "2612.35112",
-      "arxivUrl": "https://arxiv.org/abs/2612.35112",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35112",
-      "githubUrl": "https://github.com/uni-medical/med-e1",
-      "upvotes": 62,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-20T19:00:00Z"
     },
     {
       "id": "hf-2612.32044",
@@ -180,7 +140,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.32044",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.32044",
       "githubUrl": "https://github.com/AMAP-ML/DiGPro",
-      "upvotes": 61,
+      "upvotes": 64,
       "readTime": null,
       "tags": [
         "Multimodal Large Language Models (MLLMs)",
@@ -202,12 +162,50 @@
       "arxivUrl": "https://arxiv.org/abs/2612.39625",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39625",
       "githubUrl": "https://github.com/inclusionAI/Agent-Venus",
-      "upvotes": 51,
+      "upvotes": 54,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-22T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.39353",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Ga…",
+      "url": "https://huggingface.co/papers/2612.39353",
+      "arxivId": "2612.39353",
+      "arxivUrl": "https://arxiv.org/abs/2612.39353",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39353",
+      "githubUrl": "https://github.com/biuboomc/Multivac-RSI",
+      "upvotes": 44,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-22T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.32186",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-a…",
+      "url": "https://huggingface.co/papers/2612.32186",
+      "arxivId": "2612.32186",
+      "arxivUrl": "https://arxiv.org/abs/2612.32186",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.32186",
+      "githubUrl": null,
+      "upvotes": 43,
+      "readTime": null,
+      "tags": [
+        "热门论文"
+      ],
+      "publishedAt": "2026-12-18T19:00:00Z"
     },
     {
       "id": "hf-2612.34004",
@@ -221,34 +219,12 @@
       "arxivUrl": "https://arxiv.org/abs/2612.34004",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.34004",
       "githubUrl": "https://github.com/meituan-longcat/EmbodiGrade",
-      "upvotes": 35,
+      "upvotes": 38,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-20T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.37032",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-      "summary": "FeelFormer jointly predicts hand pose, surface interaction, contact, and tactile response from egocentric RGB video, improving accuracy and generalizing to novel objects.",
-      "url": "https://huggingface.co/papers/2612.37032",
-      "arxivId": "2612.37032",
-      "arxivUrl": "https://arxiv.org/abs/2612.37032",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37032",
-      "githubUrl": "https://github.com/ant-research/Touch-AoE",
-      "upvotes": 32,
-      "readTime": null,
-      "tags": [
-        "FeelFormer",
-        "Ego Hand Interface",
-        "surface interaction field",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-21T19:00:00Z"
     },
     {
       "id": "hf-2612.38306",
@@ -262,7 +238,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.38306",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.38306",
       "githubUrl": "https://github.com/WURO-AI/WorldRUA",
-      "upvotes": 30,
+      "upvotes": 31,
       "readTime": null,
       "tags": [
         "robot-use agents",
@@ -273,45 +249,45 @@
       "publishedAt": "2026-12-22T19:00:00Z"
     },
     {
-      "id": "hf-2612.34691",
+      "id": "hf-2612.39578",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
-      "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we…",
-      "url": "https://huggingface.co/papers/2612.34691",
-      "arxivId": "2612.34691",
-      "arxivUrl": "https://arxiv.org/abs/2612.34691",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.34691",
-      "githubUrl": "https://github.com/ShuqiLu/LiveGeneBench",
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based v…",
+      "url": "https://huggingface.co/papers/2612.39578",
+      "arxivId": "2612.39578",
+      "arxivUrl": "https://arxiv.org/abs/2612.39578",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39578",
+      "githubUrl": "https://github.com/YuxueYang1204/WorldVerse",
       "upvotes": 29,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
-      "publishedAt": "2026-12-20T19:00:00Z"
+      "publishedAt": "2026-12-22T19:00:00Z"
     },
     {
-      "id": "hf-2612.36232",
+      "id": "hf-2612.31967",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
-      "summary": "A two-stage pipeline trains a text-to-text simultaneous translation model by constructing segment-aligned streaming supervision and using Pareto-aware trajectory optimization to balance translation quality and latency.",
-      "url": "https://huggingface.co/papers/2612.36232",
-      "arxivId": "2612.36232",
-      "arxivUrl": "https://arxiv.org/abs/2612.36232",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.36232",
-      "githubUrl": "https://github.com/netease-youdao/Confucius4-T3PO",
-      "upvotes": 24,
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
+      "url": "https://huggingface.co/papers/2612.31967",
+      "arxivId": "2612.31967",
+      "arxivUrl": "https://arxiv.org/abs/2612.31967",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31967",
+      "githubUrl": "https://github.com/NoetixAI/awesome-org-agi",
+      "upvotes": 26,
       "readTime": null,
       "tags": [
-        "simultaneous machine translation",
-        "large language model",
-        "streaming supervision",
+        "foundation models",
+        "prompted agents",
+        "multi-agent systems",
         "开源代码"
       ],
-      "publishedAt": "2026-12-21T19:00:00Z"
+      "publishedAt": "2026-12-23T19:00:00Z"
     },
     {
       "id": "hf-2612.39200",
@@ -325,7 +301,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.39200",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39200",
       "githubUrl": "https://github.com/CostaliyA/See2Work",
-      "upvotes": 22,
+      "upvotes": 23,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -333,36 +309,35 @@
       "publishedAt": "2026-12-22T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.39769",
+      "id": "hf-2612.38455",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-      "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request…",
-      "url": "https://arxiv.org/abs/2612.39769",
-      "arxivId": "2612.39769",
-      "arxivUrl": "https://arxiv.org/abs/2612.39769",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39769",
-      "githubUrl": null,
-      "upvotes": null,
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+      "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows. Pixel-aligned 3DGS predicts redundant per-pixel primiti…",
+      "url": "https://huggingface.co/papers/2612.38455",
+      "arxivId": "2612.38455",
+      "arxivUrl": "https://arxiv.org/abs/2612.38455",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.38455",
+      "githubUrl": "https://github.com/ziplab/ZPressor",
+      "upvotes": 21,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "开源代码"
       ],
-      "publishedAt": "2026-12-23T18:59:57Z"
+      "publishedAt": "2026-12-22T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.39768",
+      "id": "arxiv-2612.41455",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-…",
-      "url": "https://arxiv.org/abs/2612.39768",
-      "arxivId": "2612.39768",
-      "arxivUrl": "https://arxiv.org/abs/2612.39768",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39768",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated…",
+      "url": "https://arxiv.org/abs/2612.41455",
+      "arxivId": "2612.41455",
+      "arxivUrl": "https://arxiv.org/abs/2612.41455",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41455",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -370,19 +345,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-23T18:59:52Z"
+      "publishedAt": "2026-12-24T18:59:54Z"
     },
     {
-      "id": "arxiv-2612.39754",
+      "id": "arxiv-2612.41454",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-      "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do…",
-      "url": "https://arxiv.org/abs/2612.39754",
-      "arxivId": "2612.39754",
-      "arxivUrl": "https://arxiv.org/abs/2612.39754",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39754",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B,…",
+      "url": "https://arxiv.org/abs/2612.41454",
+      "arxivId": "2612.41454",
+      "arxivUrl": "https://arxiv.org/abs/2612.41454",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41454",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -390,19 +365,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-23T18:58:02Z"
+      "publishedAt": "2026-12-24T18:59:52Z"
     },
     {
-      "id": "arxiv-2612.39749",
+      "id": "arxiv-2612.41447",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
-      "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compre…",
-      "url": "https://arxiv.org/abs/2612.39749",
-      "arxivId": "2612.39749",
-      "arxivUrl": "https://arxiv.org/abs/2612.39749",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39749",
+      "title": "Strongly Language-Centric Causal World Models",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity a…",
+      "url": "https://arxiv.org/abs/2612.41447",
+      "arxivId": "2612.41447",
+      "arxivUrl": "https://arxiv.org/abs/2612.41447",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41447",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -410,19 +385,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-23T18:56:11Z"
+      "publishedAt": "2026-12-24T18:59:21Z"
     },
     {
-      "id": "arxiv-2612.39744",
+      "id": "arxiv-2612.41437",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
-      "summary": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial ob…",
-      "url": "https://arxiv.org/abs/2612.39744",
-      "arxivId": "2612.39744",
-      "arxivUrl": "https://arxiv.org/abs/2612.39744",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39744",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulator…",
+      "url": "https://arxiv.org/abs/2612.41437",
+      "arxivId": "2612.41437",
+      "arxivUrl": "https://arxiv.org/abs/2612.41437",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41437",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -430,19 +405,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-23T18:53:43Z"
+      "publishedAt": "2026-12-24T18:58:11Z"
     },
     {
-      "id": "arxiv-2612.39741",
+      "id": "arxiv-2612.41435",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-      "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforc…",
-      "url": "https://arxiv.org/abs/2612.39741",
-      "arxivId": "2612.39741",
-      "arxivUrl": "https://arxiv.org/abs/2612.39741",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39741",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers onl…",
+      "url": "https://arxiv.org/abs/2612.41435",
+      "arxivId": "2612.41435",
+      "arxivUrl": "https://arxiv.org/abs/2612.41435",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41435",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -450,19 +425,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-23T18:53:21Z"
+      "publishedAt": "2026-12-24T18:57:07Z"
     },
     {
-      "id": "arxiv-2612.39739",
+      "id": "arxiv-2612.41432",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "The Harness: One Agent Harness for Anything that Acts",
-      "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast b…",
-      "url": "https://arxiv.org/abs/2612.39739",
-      "arxivId": "2612.39739",
-      "arxivUrl": "https://arxiv.org/abs/2612.39739",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39739",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs.…",
+      "url": "https://arxiv.org/abs/2612.41432",
+      "arxivId": "2612.41432",
+      "arxivUrl": "https://arxiv.org/abs/2612.41432",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41432",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -470,19 +445,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-23T18:52:51Z"
+      "publishedAt": "2026-12-24T18:56:31Z"
     },
     {
-      "id": "arxiv-2612.39708",
+      "id": "arxiv-2612.41428",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
-      "summary": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We present a black-box method that requires neit…",
-      "url": "https://arxiv.org/abs/2612.39708",
-      "arxivId": "2612.39708",
-      "arxivUrl": "https://arxiv.org/abs/2612.39708",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39708",
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimizat…",
+      "url": "https://arxiv.org/abs/2612.41428",
+      "arxivId": "2612.41428",
+      "arxivUrl": "https://arxiv.org/abs/2612.41428",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41428",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -490,7 +465,27 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-23T18:37:52Z"
+      "publishedAt": "2026-12-24T18:55:17Z"
+    },
+    {
+      "id": "arxiv-2612.41423",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual c…",
+      "url": "https://arxiv.org/abs/2612.41423",
+      "arxivId": "2612.41423",
+      "arxivUrl": "https://arxiv.org/abs/2612.41423",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41423",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-24T18:54:27Z"
     }
   ]
 }
