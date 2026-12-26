@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-25T18:56:09Z",
+  "updatedAt": "2026-12-26T06:31:06Z",
   "total": 20,
   "sources": [
     {
@@ -102,9 +102,31 @@
       "arxivUrl": "https://arxiv.org/abs/2612.41291",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41291",
       "githubUrl": "https://github.com/suyoumo/3DGameAgentBench",
-      "upvotes": 92,
+      "upvotes": 134,
       "readTime": null,
       "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-23T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.41450",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "arxivId": "2612.41450",
+      "arxivUrl": "https://arxiv.org/abs/2612.41450",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41450",
+      "githubUrl": "https://github.com/AgentExams/RSIBench",
+      "upvotes": 103,
+      "readTime": null,
+      "tags": [
+        "recursive self-improvement",
+        "agent harnesses",
+        "language models",
         "开源代码"
       ],
       "publishedAt": "2026-12-23T19:00:00Z"
@@ -121,7 +143,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.31967",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31967",
       "githubUrl": "https://github.com/NoetixAI/awesome-org-agi",
-      "upvotes": 77,
+      "upvotes": 79,
       "readTime": null,
       "tags": [
         "foundation models",
@@ -143,12 +165,31 @@
       "arxivUrl": "https://arxiv.org/abs/2612.32186",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.32186",
       "githubUrl": null,
-      "upvotes": 71,
+      "upvotes": 72,
       "readTime": null,
       "tags": [
         "热门论文"
       ],
       "publishedAt": "2026-12-18T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.35524",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and c…",
+      "url": "https://huggingface.co/papers/2612.35524",
+      "arxivId": "2612.35524",
+      "arxivUrl": "https://arxiv.org/abs/2612.35524",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35524",
+      "githubUrl": "https://github.com/Omni-Verses/Omni-Agent",
+      "upvotes": 48,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-20T19:00:00Z"
     },
     {
       "id": "hf-2612.39353",
@@ -189,23 +230,26 @@
       "publishedAt": "2026-12-22T19:00:00Z"
     },
     {
-      "id": "hf-2612.35524",
+      "id": "hf-2612.38897",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Omni-Agent: Harnessing Agents for Any Modality",
-      "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and c…",
-      "url": "https://huggingface.co/papers/2612.35524",
-      "arxivId": "2612.35524",
-      "arxivUrl": "https://arxiv.org/abs/2612.35524",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35524",
-      "githubUrl": "https://github.com/Omni-Verses/Omni-Agent",
-      "upvotes": 31,
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "summary": "LLaVA-OneVision-2.5 unifies offline and streaming video understanding using codec-based tokenization and a fork-and-commit duplex inference architecture, enabling efficient full-frame-rate perception and competitive multimodal benchmark results.",
+      "url": "https://huggingface.co/papers/2612.38897",
+      "arxivId": "2612.38897",
+      "arxivUrl": "https://arxiv.org/abs/2612.38897",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.38897",
+      "githubUrl": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
+      "upvotes": 32,
       "readTime": null,
       "tags": [
+        "multimodal models",
+        "offline video understanding",
+        "streaming video understanding",
         "开源代码"
       ],
-      "publishedAt": "2026-12-20T19:00:00Z"
+      "publishedAt": "2026-12-22T19:00:00Z"
     },
     {
       "id": "hf-2612.41368",
@@ -219,54 +263,10 @@
       "arxivUrl": "https://arxiv.org/abs/2612.41368",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41368",
       "githubUrl": null,
-      "upvotes": 30,
+      "upvotes": 31,
       "readTime": null,
       "tags": [
         "热门论文"
-      ],
-      "publishedAt": "2026-12-23T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.38897",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-      "summary": "LLaVA-OneVision-2.5 unifies offline and streaming video understanding using codec-based tokenization and a fork-and-commit duplex inference architecture, enabling efficient full-frame-rate perception and competitive multimodal benchmark results.",
-      "url": "https://huggingface.co/papers/2612.38897",
-      "arxivId": "2612.38897",
-      "arxivUrl": "https://arxiv.org/abs/2612.38897",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.38897",
-      "githubUrl": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
-      "upvotes": 29,
-      "readTime": null,
-      "tags": [
-        "multimodal models",
-        "offline video understanding",
-        "streaming video understanding",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-22T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.41450",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
-      "url": "https://huggingface.co/papers/2612.41450",
-      "arxivId": "2612.41450",
-      "arxivUrl": "https://arxiv.org/abs/2612.41450",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41450",
-      "githubUrl": "https://github.com/AgentExams/RSIBench",
-      "upvotes": 26,
-      "readTime": null,
-      "tags": [
-        "recursive self-improvement",
-        "agent harnesses",
-        "language models",
-        "开源代码"
       ],
       "publishedAt": "2026-12-23T19:00:00Z"
     },
@@ -323,7 +323,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.40964",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.40964",
       "githubUrl": "https://github.com/morphi-ai/MoRA-World",
-      "upvotes": 15,
+      "upvotes": 17,
       "readTime": null,
       "tags": [
         "hybrid neural simulator",
