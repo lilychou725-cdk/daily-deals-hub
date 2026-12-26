@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-26T06:31:06Z",
+  "updatedAt": "2026-12-26T17:48:58Z",
   "total": 20,
   "sources": [
     {
@@ -91,25 +91,6 @@
   ],
   "items": [
     {
-      "id": "hf-2612.41291",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-      "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change th…",
-      "url": "https://huggingface.co/papers/2612.41291",
-      "arxivId": "2612.41291",
-      "arxivUrl": "https://arxiv.org/abs/2612.41291",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41291",
-      "githubUrl": "https://github.com/suyoumo/3DGameAgentBench",
-      "upvotes": 134,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-23T19:00:00Z"
-    },
-    {
       "id": "hf-2612.41450",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -121,7 +102,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.41450",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41450",
       "githubUrl": "https://github.com/AgentExams/RSIBench",
-      "upvotes": 103,
+      "upvotes": 177,
       "readTime": null,
       "tags": [
         "recursive self-improvement",
@@ -132,23 +113,20 @@
       "publishedAt": "2026-12-23T19:00:00Z"
     },
     {
-      "id": "hf-2612.31967",
+      "id": "hf-2612.41291",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-      "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
-      "url": "https://huggingface.co/papers/2612.31967",
-      "arxivId": "2612.31967",
-      "arxivUrl": "https://arxiv.org/abs/2612.31967",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31967",
-      "githubUrl": "https://github.com/NoetixAI/awesome-org-agi",
-      "upvotes": 79,
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change th…",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "arxivId": "2612.41291",
+      "arxivUrl": "https://arxiv.org/abs/2612.41291",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41291",
+      "githubUrl": "https://github.com/suyoumo/3DGameAgentBench",
+      "upvotes": 140,
       "readTime": null,
       "tags": [
-        "foundation models",
-        "prompted agents",
-        "multi-agent systems",
         "开源代码"
       ],
       "publishedAt": "2026-12-23T19:00:00Z"
@@ -165,7 +143,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.32186",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.32186",
       "githubUrl": null,
-      "upvotes": 72,
+      "upvotes": 75,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -184,12 +162,34 @@
       "arxivUrl": "https://arxiv.org/abs/2612.35524",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35524",
       "githubUrl": "https://github.com/Omni-Verses/Omni-Agent",
-      "upvotes": 48,
+      "upvotes": 62,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-20T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.31967",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
+      "url": "https://huggingface.co/papers/2612.31967",
+      "arxivId": "2612.31967",
+      "arxivUrl": "https://arxiv.org/abs/2612.31967",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31967",
+      "githubUrl": "https://github.com/NoetixAI/awesome-org-agi",
+      "upvotes": 59,
+      "readTime": null,
+      "tags": [
+        "foundation models",
+        "prompted agents",
+        "multi-agent systems",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-23T19:00:00Z"
     },
     {
       "id": "hf-2612.39353",
@@ -230,6 +230,25 @@
       "publishedAt": "2026-12-22T19:00:00Z"
     },
     {
+      "id": "hf-2612.41368",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Har…",
+      "url": "https://huggingface.co/papers/2612.41368",
+      "arxivId": "2612.41368",
+      "arxivUrl": "https://arxiv.org/abs/2612.41368",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41368",
+      "githubUrl": null,
+      "upvotes": 33,
+      "readTime": null,
+      "tags": [
+        "热门论文"
+      ],
+      "publishedAt": "2026-12-23T19:00:00Z"
+    },
+    {
       "id": "hf-2612.38897",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -252,25 +271,6 @@
       "publishedAt": "2026-12-22T19:00:00Z"
     },
     {
-      "id": "hf-2612.41368",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Har…",
-      "url": "https://huggingface.co/papers/2612.41368",
-      "arxivId": "2612.41368",
-      "arxivUrl": "https://arxiv.org/abs/2612.41368",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41368",
-      "githubUrl": null,
-      "upvotes": 31,
-      "readTime": null,
-      "tags": [
-        "热门论文"
-      ],
-      "publishedAt": "2026-12-23T19:00:00Z"
-    },
-    {
       "id": "hf-2612.41443",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -282,7 +282,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.41443",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41443",
       "githubUrl": "https://github.com/Enderfga/PixRenderer",
-      "upvotes": 24,
+      "upvotes": 30,
       "readTime": null,
       "tags": [
         "generative reference renderers",
@@ -304,7 +304,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.38888",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.38888",
       "githubUrl": "https://github.com/tdemin16/Measuring-Factual-Knowledge-Forgetting",
-      "upvotes": 22,
+      "upvotes": 23,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -323,7 +323,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.40964",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.40964",
       "githubUrl": "https://github.com/morphi-ai/MoRA-World",
-      "upvotes": 17,
+      "upvotes": 19,
       "readTime": null,
       "tags": [
         "hybrid neural simulator",
