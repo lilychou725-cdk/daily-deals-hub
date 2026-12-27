@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-27T06:22:23Z",
-  "total": 20,
+  "updatedAt": "2026-12-27T18:12:33Z",
+  "total": 24,
   "sources": [
     {
       "id": "ai_news",
@@ -13,9 +13,9 @@
     {
       "id": "the_batch",
       "name": "The Batch (DeepLearning.AI)",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "count": 4,
+      "error": null
     },
     {
       "id": "hf_papers",
@@ -91,26 +91,88 @@
   ],
   "items": [
     {
-      "id": "hf-2612.41450",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
-      "url": "https://huggingface.co/papers/2612.41450",
-      "arxivId": "2612.41450",
-      "arxivUrl": "https://arxiv.org/abs/2612.41450",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41450",
-      "githubUrl": "https://github.com/AgentExams/RSIBench",
-      "upvotes": 181,
+      "id": "thebatch-issue-384",
+      "section": "briefings",
+      "sourceId": "the_batch",
+      "sourceName": "The Batch",
+      "title": "Issue #384｜OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action",
+      "summary": "The open weight model movement is at a precarious moment.",
+      "url": "https://www.deeplearning.ai/the-batch/issue-384/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
       "readTime": null,
       "tags": [
-        "recursive self-improvement",
-        "agent harnesses",
-        "language models",
-        "开源代码"
+        "AI周报",
+        "Issue #384",
+        "吴恩达团队"
       ],
-      "publishedAt": "2026-12-23T19:00:00Z"
+      "publishedAt": "2026-12-18T15:00:00Z"
+    },
+    {
+      "id": "thebatch-issue-383",
+      "section": "briefings",
+      "sourceId": "the_batch",
+      "sourceName": "The Batch",
+      "title": "Issue #383｜Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
+      "summary": "AI chatbots are terrible for learning. Mainstream AI systems are great at giving you an answer and at completing...",
+      "url": "https://www.deeplearning.ai/the-batch/issue-383/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "AI周报",
+        "Issue #383",
+        "吴恩达团队"
+      ],
+      "publishedAt": "2026-12-11T15:00:35Z"
+    },
+    {
+      "id": "thebatch-issue-382",
+      "section": "briefings",
+      "sourceId": "the_batch",
+      "sourceName": "The Batch",
+      "title": "Issue #382｜Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
+      "summary": "We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building...",
+      "url": "https://www.deeplearning.ai/the-batch/issue-382/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "AI周报",
+        "Issue #382",
+        "吴恩达团队"
+      ],
+      "publishedAt": "2026-12-04T15:00:00Z"
+    },
+    {
+      "id": "thebatch-issue-381",
+      "section": "briefings",
+      "sourceId": "the_batch",
+      "sourceName": "The Batch",
+      "title": "Issue #381｜Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
+      "summary": "look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
+      "url": "https://www.deeplearning.ai/the-batch/issue-381/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "AI周报",
+        "Issue #381",
+        "吴恩达团队"
+      ],
+      "publishedAt": "2026-11-27T15:00:00Z"
     },
     {
       "id": "hf-2612.41291",
@@ -124,9 +186,31 @@
       "arxivUrl": "https://arxiv.org/abs/2612.41291",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41291",
       "githubUrl": "https://github.com/suyoumo/3DGameAgentBench",
-      "upvotes": 158,
+      "upvotes": 228,
       "readTime": null,
       "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-23T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.41450",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "arxivId": "2612.41450",
+      "arxivUrl": "https://arxiv.org/abs/2612.41450",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41450",
+      "githubUrl": "https://github.com/AgentExams/RSIBench",
+      "upvotes": 186,
+      "readTime": null,
+      "tags": [
+        "recursive self-improvement",
+        "agent harnesses",
+        "language models",
         "开源代码"
       ],
       "publishedAt": "2026-12-23T19:00:00Z"
@@ -143,7 +227,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.32186",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.32186",
       "githubUrl": null,
-      "upvotes": 77,
+      "upvotes": 78,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -162,7 +246,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.35524",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35524",
       "githubUrl": "https://github.com/Omni-Verses/Omni-Agent",
-      "upvotes": 66,
+      "upvotes": 68,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -181,7 +265,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.31967",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31967",
       "githubUrl": "https://github.com/NoetixAI/awesome-org-agi",
-      "upvotes": 59,
+      "upvotes": 61,
       "readTime": null,
       "tags": [
         "foundation models",
@@ -230,6 +314,28 @@
       "publishedAt": "2026-12-22T19:00:00Z"
     },
     {
+      "id": "hf-2612.41443",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "summary": "PixRenderer is a VAE-free streaming generative renderer that uses structure conditioning and direct feature-to-pixel decoding to achieve faster, lower-memory, controllable photorealistic rendering without sacrificing quality.",
+      "url": "https://huggingface.co/papers/2612.41443",
+      "arxivId": "2612.41443",
+      "arxivUrl": "https://arxiv.org/abs/2612.41443",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41443",
+      "githubUrl": "https://github.com/Enderfga/PixRenderer",
+      "upvotes": 35,
+      "readTime": null,
+      "tags": [
+        "generative reference renderers",
+        "3D VAE",
+        "VAE-free streaming generative renderer",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-23T19:00:00Z"
+    },
+    {
       "id": "hf-2612.41368",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -245,28 +351,6 @@
       "readTime": null,
       "tags": [
         "热门论文"
-      ],
-      "publishedAt": "2026-12-23T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.41443",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "summary": "PixRenderer is a VAE-free streaming generative renderer that uses structure conditioning and direct feature-to-pixel decoding to achieve faster, lower-memory, controllable photorealistic rendering without sacrificing quality.",
-      "url": "https://huggingface.co/papers/2612.41443",
-      "arxivId": "2612.41443",
-      "arxivUrl": "https://arxiv.org/abs/2612.41443",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41443",
-      "githubUrl": "https://github.com/Enderfga/PixRenderer",
-      "upvotes": 32,
-      "readTime": null,
-      "tags": [
-        "generative reference renderers",
-        "3D VAE",
-        "VAE-free streaming generative renderer",
-        "开源代码"
       ],
       "publishedAt": "2026-12-23T19:00:00Z"
     },
