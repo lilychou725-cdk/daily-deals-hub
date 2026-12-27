@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-26T17:48:58Z",
+  "updatedAt": "2026-12-27T06:22:23Z",
   "total": 20,
   "sources": [
     {
@@ -102,7 +102,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.41450",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41450",
       "githubUrl": "https://github.com/AgentExams/RSIBench",
-      "upvotes": 177,
+      "upvotes": 181,
       "readTime": null,
       "tags": [
         "recursive self-improvement",
@@ -124,7 +124,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.41291",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41291",
       "githubUrl": "https://github.com/suyoumo/3DGameAgentBench",
-      "upvotes": 140,
+      "upvotes": 158,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -143,7 +143,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.32186",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.32186",
       "githubUrl": null,
-      "upvotes": 75,
+      "upvotes": 77,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -162,7 +162,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.35524",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35524",
       "githubUrl": "https://github.com/Omni-Verses/Omni-Agent",
-      "upvotes": 62,
+      "upvotes": 66,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -203,7 +203,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.39353",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39353",
       "githubUrl": "https://github.com/biuboomc/Multivac-RSI",
-      "upvotes": 47,
+      "upvotes": 48,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -222,7 +222,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.39578",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39578",
       "githubUrl": "https://github.com/YuxueYang1204/WorldVerse",
-      "upvotes": 36,
+      "upvotes": 37,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -241,10 +241,32 @@
       "arxivUrl": "https://arxiv.org/abs/2612.41368",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41368",
       "githubUrl": null,
-      "upvotes": 33,
+      "upvotes": 34,
       "readTime": null,
       "tags": [
         "热门论文"
+      ],
+      "publishedAt": "2026-12-23T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.41443",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+      "summary": "PixRenderer is a VAE-free streaming generative renderer that uses structure conditioning and direct feature-to-pixel decoding to achieve faster, lower-memory, controllable photorealistic rendering without sacrificing quality.",
+      "url": "https://huggingface.co/papers/2612.41443",
+      "arxivId": "2612.41443",
+      "arxivUrl": "https://arxiv.org/abs/2612.41443",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41443",
+      "githubUrl": "https://github.com/Enderfga/PixRenderer",
+      "upvotes": 32,
+      "readTime": null,
+      "tags": [
+        "generative reference renderers",
+        "3D VAE",
+        "VAE-free streaming generative renderer",
+        "开源代码"
       ],
       "publishedAt": "2026-12-23T19:00:00Z"
     },
@@ -271,28 +293,6 @@
       "publishedAt": "2026-12-22T19:00:00Z"
     },
     {
-      "id": "hf-2612.41443",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-      "summary": "PixRenderer is a VAE-free streaming generative renderer that uses structure conditioning and direct feature-to-pixel decoding to achieve faster, lower-memory, controllable photorealistic rendering without sacrificing quality.",
-      "url": "https://huggingface.co/papers/2612.41443",
-      "arxivId": "2612.41443",
-      "arxivUrl": "https://arxiv.org/abs/2612.41443",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41443",
-      "githubUrl": "https://github.com/Enderfga/PixRenderer",
-      "upvotes": 30,
-      "readTime": null,
-      "tags": [
-        "generative reference renderers",
-        "3D VAE",
-        "VAE-free streaming generative renderer",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-23T19:00:00Z"
-    },
-    {
       "id": "hf-2612.38888",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -304,7 +304,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.38888",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.38888",
       "githubUrl": "https://github.com/tdemin16/Measuring-Factual-Knowledge-Forgetting",
-      "upvotes": 23,
+      "upvotes": 24,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -323,7 +323,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.40964",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.40964",
       "githubUrl": "https://github.com/morphi-ai/MoRA-World",
-      "upvotes": 19,
+      "upvotes": 20,
       "readTime": null,
       "tags": [
         "hybrid neural simulator",
