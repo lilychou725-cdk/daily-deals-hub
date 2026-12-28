@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-28T07:16:35Z",
-  "total": 24,
+  "updatedAt": "2026-12-28T22:53:40Z",
+  "total": 20,
   "sources": [
     {
       "id": "ai_news",
@@ -13,9 +13,9 @@
     {
       "id": "the_batch",
       "name": "The Batch (DeepLearning.AI)",
-      "ok": true,
-      "count": 4,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "hf_papers",
@@ -91,90 +91,6 @@
   ],
   "items": [
     {
-      "id": "thebatch-issue-384",
-      "section": "briefings",
-      "sourceId": "the_batch",
-      "sourceName": "The Batch",
-      "title": "Issue #384｜OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action",
-      "summary": "The open weight model movement is at a precarious moment.",
-      "url": "https://www.deeplearning.ai/the-batch/issue-384/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "AI周报",
-        "Issue #384",
-        "吴恩达团队"
-      ],
-      "publishedAt": "2026-12-18T15:00:00Z"
-    },
-    {
-      "id": "thebatch-issue-383",
-      "section": "briefings",
-      "sourceId": "the_batch",
-      "sourceName": "The Batch",
-      "title": "Issue #383｜Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
-      "summary": "AI chatbots are terrible for learning. Mainstream AI systems are great at giving you an answer and at completing...",
-      "url": "https://www.deeplearning.ai/the-batch/issue-383/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "AI周报",
-        "Issue #383",
-        "吴恩达团队"
-      ],
-      "publishedAt": "2026-12-11T15:00:35Z"
-    },
-    {
-      "id": "thebatch-issue-382",
-      "section": "briefings",
-      "sourceId": "the_batch",
-      "sourceName": "The Batch",
-      "title": "Issue #382｜Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
-      "summary": "We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building...",
-      "url": "https://www.deeplearning.ai/the-batch/issue-382/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "AI周报",
-        "Issue #382",
-        "吴恩达团队"
-      ],
-      "publishedAt": "2026-12-04T15:00:00Z"
-    },
-    {
-      "id": "thebatch-issue-381",
-      "section": "briefings",
-      "sourceId": "the_batch",
-      "sourceName": "The Batch",
-      "title": "Issue #381｜Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
-      "summary": "look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
-      "url": "https://www.deeplearning.ai/the-batch/issue-381/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "AI周报",
-        "Issue #381",
-        "吴恩达团队"
-      ],
-      "publishedAt": "2026-11-27T15:00:00Z"
-    },
-    {
       "id": "hf-2612.41291",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -186,7 +102,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.41291",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41291",
       "githubUrl": "https://github.com/suyoumo/3DGameAgentBench",
-      "upvotes": 239,
+      "upvotes": 240,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -205,7 +121,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.41450",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41450",
       "githubUrl": "https://github.com/AgentExams/RSIBench",
-      "upvotes": 189,
+      "upvotes": 192,
       "readTime": null,
       "tags": [
         "recursive self-improvement",
@@ -214,66 +130,6 @@
         "开源代码"
       ],
       "publishedAt": "2026-12-23T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.32186",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-      "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-a…",
-      "url": "https://huggingface.co/papers/2612.32186",
-      "arxivId": "2612.32186",
-      "arxivUrl": "https://arxiv.org/abs/2612.32186",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.32186",
-      "githubUrl": null,
-      "upvotes": 79,
-      "readTime": null,
-      "tags": [
-        "热门论文"
-      ],
-      "publishedAt": "2026-12-18T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.31967",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-      "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and remaining challenges on complex tasks.",
-      "url": "https://huggingface.co/papers/2612.31967",
-      "arxivId": "2612.31967",
-      "arxivUrl": "https://arxiv.org/abs/2612.31967",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31967",
-      "githubUrl": "https://github.com/NoetixAI/awesome-org-agi",
-      "upvotes": 62,
-      "readTime": null,
-      "tags": [
-        "foundation models",
-        "prompted agents",
-        "multi-agent systems",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-23T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.39353",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-      "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Ga…",
-      "url": "https://huggingface.co/papers/2612.39353",
-      "arxivId": "2612.39353",
-      "arxivUrl": "https://arxiv.org/abs/2612.39353",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39353",
-      "githubUrl": "https://github.com/biuboomc/Multivac-RSI",
-      "upvotes": 49,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-22T19:00:00Z"
     },
     {
       "id": "hf-2612.41456",
@@ -287,7 +143,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.41456",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41456",
       "githubUrl": "https://github.com/H-EmbodVis/Uspace",
-      "upvotes": 47,
+      "upvotes": 84,
       "readTime": null,
       "tags": [
         "multimodal large language models (MLLMs)",
@@ -309,7 +165,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.34357",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.34357",
       "githubUrl": "https://github.com/AMAP-ML/ASM",
-      "upvotes": 37,
+      "upvotes": 52,
       "readTime": null,
       "tags": [
         "Muon",
@@ -361,28 +217,6 @@
       "publishedAt": "2026-12-23T19:00:00Z"
     },
     {
-      "id": "hf-2612.40964",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "MoRA-World: A World Robots Can Practice In",
-      "summary": "A hybrid neural simulator combining video generation with 3D guidance enables scalable robot policy learning and evaluation by rendering action-conditioned views and generating photorealistic training data from limited demonstrations.",
-      "url": "https://huggingface.co/papers/2612.40964",
-      "arxivId": "2612.40964",
-      "arxivUrl": "https://arxiv.org/abs/2612.40964",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.40964",
-      "githubUrl": "https://github.com/morphi-ai/MoRA-World",
-      "upvotes": 20,
-      "readTime": null,
-      "tags": [
-        "hybrid neural simulator",
-        "video generation",
-        "explicit 3D guidance",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-23T19:00:00Z"
-    },
-    {
       "id": "hf-2612.37610",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -394,7 +228,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.37610",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37610",
       "githubUrl": null,
-      "upvotes": 17,
+      "upvotes": 30,
       "readTime": null,
       "tags": [
         "vision-language-action (VLA)",
@@ -423,6 +257,85 @@
       "publishedAt": "2026-12-23T19:00:00Z"
     },
     {
+      "id": "hf-2612.41441",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+      "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the tar…",
+      "url": "https://huggingface.co/papers/2612.41441",
+      "arxivId": "2612.41441",
+      "arxivUrl": "https://arxiv.org/abs/2612.41441",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41441",
+      "githubUrl": "https://github.com/VVeiCao/RetakeBench",
+      "upvotes": 15,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-23T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.41454",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B,…",
+      "url": "https://huggingface.co/papers/2612.41454",
+      "arxivId": "2612.41454",
+      "arxivUrl": "https://arxiv.org/abs/2612.41454",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41454",
+      "githubUrl": "https://github.com/iPPLab/WAM-vs-VLA",
+      "upvotes": 15,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-23T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.39241",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "summary": "A declarative temporal policy language with precomputed checks and corrective feedback steers LLM agents toward policy-compliant task completion, improving accuracy on benchmarks.",
+      "url": "https://huggingface.co/papers/2612.39241",
+      "arxivId": "2612.39241",
+      "arxivUrl": "https://arxiv.org/abs/2612.39241",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39241",
+      "githubUrl": "https://github.com/uiuc-focal-lab/steergen",
+      "upvotes": 15,
+      "readTime": null,
+      "tags": [
+        "large language model agents",
+        "tool calls",
+        "guardrails",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-22T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.41334",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU ex…",
+      "url": "https://huggingface.co/papers/2612.41334",
+      "arxivId": "2612.41334",
+      "arxivUrl": "https://arxiv.org/abs/2612.41334",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41334",
+      "githubUrl": "https://github.com/FreedomIntelligence/NumericBridge",
+      "upvotes": 14,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-23T19:00:00Z"
+    },
+    {
       "id": "arxiv-2612.41455",
       "section": "papers",
       "sourceId": "arxiv_ai",
@@ -441,26 +354,6 @@
         "一手预印本"
       ],
       "publishedAt": "2026-12-24T18:59:54Z"
-    },
-    {
-      "id": "arxiv-2612.41454",
-      "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B,…",
-      "url": "https://arxiv.org/abs/2612.41454",
-      "arxivId": "2612.41454",
-      "arxivUrl": "https://arxiv.org/abs/2612.41454",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41454",
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "cs.AI",
-        "一手预印本"
-      ],
-      "publishedAt": "2026-12-24T18:59:52Z"
     },
     {
       "id": "arxiv-2612.41447",
@@ -581,6 +474,26 @@
         "一手预印本"
       ],
       "publishedAt": "2026-12-24T18:54:27Z"
+    },
+    {
+      "id": "arxiv-2612.41408",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\\mathrm{Aut}^n(G)$ is…",
+      "url": "https://arxiv.org/abs/2612.41408",
+      "arxivId": "2612.41408",
+      "arxivUrl": "https://arxiv.org/abs/2612.41408",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41408",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-24T18:43:56Z"
     }
   ]
 }
