@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-27T18:12:33Z",
+  "updatedAt": "2026-12-28T07:16:35Z",
   "total": 24,
   "sources": [
     {
@@ -186,7 +186,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.41291",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41291",
       "githubUrl": "https://github.com/suyoumo/3DGameAgentBench",
-      "upvotes": 228,
+      "upvotes": 239,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -205,7 +205,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.41450",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41450",
       "githubUrl": "https://github.com/AgentExams/RSIBench",
-      "upvotes": 186,
+      "upvotes": 189,
       "readTime": null,
       "tags": [
         "recursive self-improvement",
@@ -227,31 +227,12 @@
       "arxivUrl": "https://arxiv.org/abs/2612.32186",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.32186",
       "githubUrl": null,
-      "upvotes": 78,
+      "upvotes": 79,
       "readTime": null,
       "tags": [
         "热门论文"
       ],
       "publishedAt": "2026-12-18T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.35524",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Omni-Agent: Harnessing Agents for Any Modality",
-      "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and c…",
-      "url": "https://huggingface.co/papers/2612.35524",
-      "arxivId": "2612.35524",
-      "arxivUrl": "https://arxiv.org/abs/2612.35524",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.35524",
-      "githubUrl": "https://github.com/Omni-Verses/Omni-Agent",
-      "upvotes": 68,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-20T19:00:00Z"
     },
     {
       "id": "hf-2612.31967",
@@ -265,7 +246,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.31967",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.31967",
       "githubUrl": "https://github.com/NoetixAI/awesome-org-agi",
-      "upvotes": 61,
+      "upvotes": 62,
       "readTime": null,
       "tags": [
         "foundation models",
@@ -287,7 +268,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.39353",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39353",
       "githubUrl": "https://github.com/biuboomc/Multivac-RSI",
-      "upvotes": 48,
+      "upvotes": 49,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -295,23 +276,48 @@
       "publishedAt": "2026-12-22T19:00:00Z"
     },
     {
-      "id": "hf-2612.39578",
+      "id": "hf-2612.41456",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
-      "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based v…",
-      "url": "https://huggingface.co/papers/2612.39578",
-      "arxivId": "2612.39578",
-      "arxivUrl": "https://arxiv.org/abs/2612.39578",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39578",
-      "githubUrl": "https://github.com/YuxueYang1204/WorldVerse",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder cal…",
+      "url": "https://huggingface.co/papers/2612.41456",
+      "arxivId": "2612.41456",
+      "arxivUrl": "https://arxiv.org/abs/2612.41456",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41456",
+      "githubUrl": "https://github.com/H-EmbodVis/Uspace",
+      "upvotes": 47,
+      "readTime": null,
+      "tags": [
+        "multimodal large language models (MLLMs)",
+        "3D reconstruction",
+        "streaming spatial reasoning",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-23T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.34357",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "summary": "Angle-Scheduled Muon replaces Muon's implicit step decay with an explicit angular-step schedule that scales updates relative to current weight norms, improving language modeling and image classification with minimal overhead.",
+      "url": "https://huggingface.co/papers/2612.34357",
+      "arxivId": "2612.34357",
+      "arxivUrl": "https://arxiv.org/abs/2612.34357",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.34357",
+      "githubUrl": "https://github.com/AMAP-ML/ASM",
       "upvotes": 37,
       "readTime": null,
       "tags": [
+        "Muon",
+        "orthogonalized momentum",
+        "matrix update",
         "开源代码"
       ],
-      "publishedAt": "2026-12-22T19:00:00Z"
+      "publishedAt": "2026-12-20T19:00:00Z"
     },
     {
       "id": "hf-2612.41443",
@@ -325,7 +331,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.41443",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41443",
       "githubUrl": "https://github.com/Enderfga/PixRenderer",
-      "upvotes": 35,
+      "upvotes": 36,
       "readTime": null,
       "tags": [
         "generative reference renderers",
@@ -355,47 +361,6 @@
       "publishedAt": "2026-12-23T19:00:00Z"
     },
     {
-      "id": "hf-2612.38897",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-      "summary": "LLaVA-OneVision-2.5 unifies offline and streaming video understanding using codec-based tokenization and a fork-and-commit duplex inference architecture, enabling efficient full-frame-rate perception and competitive multimodal benchmark results.",
-      "url": "https://huggingface.co/papers/2612.38897",
-      "arxivId": "2612.38897",
-      "arxivUrl": "https://arxiv.org/abs/2612.38897",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.38897",
-      "githubUrl": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5",
-      "upvotes": 32,
-      "readTime": null,
-      "tags": [
-        "multimodal models",
-        "offline video understanding",
-        "streaming video understanding",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-22T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.38888",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-      "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired duri…",
-      "url": "https://huggingface.co/papers/2612.38888",
-      "arxivId": "2612.38888",
-      "arxivUrl": "https://arxiv.org/abs/2612.38888",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.38888",
-      "githubUrl": "https://github.com/tdemin16/Measuring-Factual-Knowledge-Forgetting",
-      "upvotes": 24,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-22T19:00:00Z"
-    },
-    {
       "id": "hf-2612.40964",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -413,6 +378,46 @@
         "hybrid neural simulator",
         "video generation",
         "explicit 3D guidance",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-23T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.37610",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "summary": "Talk2Switch and SHINE let robots respond to spoken task revisions without resetting the environment, using shared scene memory and self-improvement to raise instruction and interaction success.",
+      "url": "https://huggingface.co/papers/2612.37610",
+      "arxivId": "2612.37610",
+      "arxivUrl": "https://arxiv.org/abs/2612.37610",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37610",
+      "githubUrl": null,
+      "upvotes": 17,
+      "readTime": null,
+      "tags": [
+        "vision-language-action (VLA)",
+        "task-switching",
+        "audio-conditioned robotic systems"
+      ],
+      "publishedAt": "2026-12-22T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.40502",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+      "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values…",
+      "url": "https://huggingface.co/papers/2612.40502",
+      "arxivId": "2612.40502",
+      "arxivUrl": "https://arxiv.org/abs/2612.40502",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.40502",
+      "githubUrl": "https://github.com/hashgrid-labs/kvbits",
+      "upvotes": 15,
+      "readTime": null,
+      "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-23T19:00:00Z"
