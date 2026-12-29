@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-29T07:35:59Z",
+  "updatedAt": "2026-12-29T20:21:58Z",
   "total": 20,
   "sources": [
     {
@@ -91,47 +91,6 @@
   ],
   "items": [
     {
-      "id": "hf-2612.41291",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-      "summary": "Coding agents now build playable 3D games over many turns of dialogue, where users add new requirements and revise or withdraw earlier ones. When a feature disappears, the agent may have followed a request to remove it or broken it while adding something else. Testing only the l…",
-      "url": "https://huggingface.co/papers/2612.41291",
-      "arxivId": "2612.41291",
-      "arxivUrl": "https://arxiv.org/abs/2612.41291",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41291",
-      "githubUrl": "https://github.com/suyoumo/3DGameAgentBench",
-      "upvotes": 242,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-26T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.41450",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
-      "url": "https://huggingface.co/papers/2612.41450",
-      "arxivId": "2612.41450",
-      "arxivUrl": "https://arxiv.org/abs/2612.41450",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41450",
-      "githubUrl": "https://github.com/AgentExams/RSIBench",
-      "upvotes": 194,
-      "readTime": null,
-      "tags": [
-        "recursive self-improvement",
-        "agent harnesses",
-        "language models",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-23T19:00:00Z"
-    },
-    {
       "id": "hf-2612.41456",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -143,7 +102,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.41456",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41456",
       "githubUrl": "https://github.com/H-EmbodVis/Uspace",
-      "upvotes": 91,
+      "upvotes": 96,
       "readTime": null,
       "tags": [
         "multimodal large language models (MLLMs)",
@@ -152,6 +111,25 @@
         "开源代码"
       ],
       "publishedAt": "2026-12-23T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.44721",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it alig…",
+      "url": "https://huggingface.co/papers/2612.44721",
+      "arxivId": "2612.44721",
+      "arxivUrl": "https://arxiv.org/abs/2612.44721",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.44721",
+      "githubUrl": "https://github.com/inclusionAI/LLaDA3.0-Live",
+      "upvotes": 61,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-27T19:00:00Z"
     },
     {
       "id": "hf-2612.34357",
@@ -165,7 +143,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.34357",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.34357",
       "githubUrl": "https://github.com/AMAP-ML/ASM",
-      "upvotes": 56,
+      "upvotes": 60,
       "readTime": null,
       "tags": [
         "Muon",
@@ -187,7 +165,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.37610",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37610",
       "githubUrl": null,
-      "upvotes": 30,
+      "upvotes": 33,
       "readTime": null,
       "tags": [
         "vision-language-action (VLA)",
@@ -197,126 +175,26 @@
       "publishedAt": "2026-12-22T19:00:00Z"
     },
     {
-      "id": "hf-2612.39241",
+      "id": "hf-2612.45387",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
-      "summary": "A declarative temporal policy language with precomputed checks and corrective feedback steers LLM agents toward policy-compliant task completion, improving accuracy on benchmarks.",
-      "url": "https://huggingface.co/papers/2612.39241",
-      "arxivId": "2612.39241",
-      "arxivUrl": "https://arxiv.org/abs/2612.39241",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39241",
-      "githubUrl": "https://github.com/uiuc-focal-lab/steergen",
-      "upvotes": 16,
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "summary": "A multi-robot manipulation framework separates coordination from control using a shared predictive Brain that aligns with future multi-view 3D features and guides independently adapted single-robot Action Experts, achieving high success while preserving modularity.",
+      "url": "https://huggingface.co/papers/2612.45387",
+      "arxivId": "2612.45387",
+      "arxivUrl": "https://arxiv.org/abs/2612.45387",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45387",
+      "githubUrl": "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally",
+      "upvotes": 30,
       "readTime": null,
       "tags": [
-        "large language model agents",
-        "tool calls",
-        "guardrails",
+        "multi-robot manipulation",
+        "decentralized policies",
+        "centralized policies",
         "开源代码"
       ],
-      "publishedAt": "2026-12-22T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.41334",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
-      "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU ex…",
-      "url": "https://huggingface.co/papers/2612.41334",
-      "arxivId": "2612.41334",
-      "arxivUrl": "https://arxiv.org/abs/2612.41334",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41334",
-      "githubUrl": "https://github.com/FreedomIntelligence/NumericBridge",
-      "upvotes": 15,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-23T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.40502",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-      "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values…",
-      "url": "https://huggingface.co/papers/2612.40502",
-      "arxivId": "2612.40502",
-      "arxivUrl": "https://arxiv.org/abs/2612.40502",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.40502",
-      "githubUrl": "https://github.com/hashgrid-labs/kvbits",
-      "upvotes": 15,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-23T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.39025",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
-      "summary": "A benchmark of 60 inference tasks across five real-world settings demonstrates that a general-purpose coding agent can recover hidden information from side channels, with GPT-6.3 Astra achieving a 77.2% average pass rate and solving 51 of 60 tasks at least once.",
-      "url": "https://huggingface.co/papers/2612.39025",
-      "arxivId": "2612.39025",
-      "arxivUrl": "https://arxiv.org/abs/2612.39025",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39025",
-      "githubUrl": null,
-      "upvotes": 14,
-      "readTime": null,
-      "tags": [
-        "general-purpose coding agent",
-        "GPT-6.3 Astra",
-        "agent configurations"
-      ],
-      "publishedAt": "2026-12-22T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.37545",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
-      "summary": "Basil 1B is a compute-efficient block diffusion language model that matches larger diffusion models and outperforms same-size autoregressive models on reasoning tasks while generating tokens rapidly.",
-      "url": "https://huggingface.co/papers/2612.37545",
-      "arxivId": "2612.37545",
-      "arxivUrl": "https://arxiv.org/abs/2612.37545",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37545",
-      "githubUrl": "https://github.com/Rhine-AI-Lab/basil",
-      "upvotes": 14,
-      "readTime": null,
-      "tags": [
-        "block diffusion language model",
-        "uniform-state diffusion",
-        "diffusion transformer",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-21T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.27098",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
-      "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignmen…",
-      "url": "https://huggingface.co/papers/2612.27098",
-      "arxivId": "2612.27098",
-      "arxivUrl": "https://arxiv.org/abs/2612.27098",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27098",
-      "githubUrl": "https://github.com/Skywalker-yqz/SkydiveDuo",
-      "upvotes": 14,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-20T19:00:00Z"
+      "publishedAt": "2026-12-27T19:00:00Z"
     },
     {
       "id": "hf-2612.42213",
@@ -330,7 +208,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.42213",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.42213",
       "githubUrl": null,
-      "upvotes": 13,
+      "upvotes": 24,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -338,136 +216,140 @@
       "publishedAt": "2026-12-24T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.44684",
+      "id": "hf-2612.41976",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
-      "summary": "Current infrastructures for autonomous AI systems organize collaboration around agents. Accordingly, significant research efforts are being devoted to enabling agent interconnection, coordination, and cooperation within emerging frameworks referred to as the Internet of AI Agent…",
-      "url": "https://arxiv.org/abs/2612.44684",
-      "arxivId": "2612.44684",
-      "arxivUrl": "https://arxiv.org/abs/2612.44684",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.44684",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "summary": "SpeedCUA pairs a fast 4B executor with a 27B supervisor and trains them via collaborative self-play reinforcement learning to complete computer-use tasks more quickly while preserving high success.",
+      "url": "https://huggingface.co/papers/2612.41976",
+      "arxivId": "2612.41976",
+      "arxivUrl": "https://arxiv.org/abs/2612.41976",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41976",
       "githubUrl": null,
-      "upvotes": null,
+      "upvotes": 18,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "computer-use agents (CUAs)",
+        "inference latency",
+        "asymmetric executor-supervisor agent"
       ],
-      "publishedAt": "2026-12-28T11:33:28Z"
+      "publishedAt": "2026-12-24T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.44678",
+      "id": "hf-2612.41334",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction",
-      "summary": "Sixth-generation (6G) non-terrestrial networks promise ubiquitous coverage but operate under link-budget-limited spectral efficiency. Channel prediction emerges as a key technique to reduce pilot overhead at the 6G air interface, allowing the transmission of pilot-free slots by…",
-      "url": "https://arxiv.org/abs/2612.44678",
-      "arxivId": "2612.44678",
-      "arxivUrl": "https://arxiv.org/abs/2612.44678",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.44678",
-      "githubUrl": null,
-      "upvotes": null,
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU ex…",
+      "url": "https://huggingface.co/papers/2612.41334",
+      "arxivId": "2612.41334",
+      "arxivUrl": "https://arxiv.org/abs/2612.41334",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41334",
+      "githubUrl": "https://github.com/FreedomIntelligence/NumericBridge",
+      "upvotes": 18,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "开源代码"
       ],
-      "publishedAt": "2026-12-28T11:27:49Z"
+      "publishedAt": "2026-12-23T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.44671",
+      "id": "hf-2612.37545",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "ModuleFit: Preserving Module Composition in Model Merge",
-      "summary": "Model merging combines fine-tuned experts into a single model without joint retraining. However, existing merging methods still fall well short of the experts they combine and remain less competitive than training-based integration such as multi-teacher on-policy distillation (M…",
-      "url": "https://arxiv.org/abs/2612.44671",
-      "arxivId": "2612.44671",
-      "arxivUrl": "https://arxiv.org/abs/2612.44671",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.44671",
-      "githubUrl": null,
-      "upvotes": null,
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+      "summary": "Basil 1B is a compute-efficient block diffusion language model that matches larger diffusion models and outperforms same-size autoregressive models on reasoning tasks while generating tokens rapidly.",
+      "url": "https://huggingface.co/papers/2612.37545",
+      "arxivId": "2612.37545",
+      "arxivUrl": "https://arxiv.org/abs/2612.37545",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37545",
+      "githubUrl": "https://github.com/Rhine-AI-Lab/basil",
+      "upvotes": 18,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "block diffusion language model",
+        "uniform-state diffusion",
+        "diffusion transformer",
+        "开源代码"
       ],
-      "publishedAt": "2026-12-28T11:25:56Z"
+      "publishedAt": "2026-12-21T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.44651",
+      "id": "hf-2612.42665",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "Go-MLLM-Bench: Perception, Decisions, and State Updates in $19\\times 19$ Go",
-      "summary": "Multimodal models are increasingly expected to act on what they see, but reading a scene, choosing an action from it and updating it after the action are different skills that one success rate mixes together. We introduce Go-MLLM-Bench, which pairs images, exact board matrices a…",
-      "url": "https://arxiv.org/abs/2612.44651",
-      "arxivId": "2612.44651",
-      "arxivUrl": "https://arxiv.org/abs/2612.44651",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.44651",
-      "githubUrl": null,
-      "upvotes": null,
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+      "summary": "FileMem stores observations at multiple fidelities and selectively inspects source regions to answer claims, improving file retrieval and answer accuracy while reducing unsupported claims and query-time perception.",
+      "url": "https://huggingface.co/papers/2612.42665",
+      "arxivId": "2612.42665",
+      "arxivUrl": "https://arxiv.org/abs/2612.42665",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.42665",
+      "githubUrl": "https://github.com/synvo-ai/FileMem",
+      "upvotes": 17,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "level-of-detail gap",
+        "FileMem",
+        "memory system",
+        "开源代码"
       ],
-      "publishedAt": "2026-12-28T11:07:18Z"
+      "publishedAt": "2026-12-25T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.44629",
+      "id": "hf-2612.27098",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning",
-      "summary": "Large language model unlearning seeks to remove unwanted knowledge without costly retraining. Prevailing unlearning methods typically rely on suppression-based approaches that lower the probability of specific responses. However, our diagnostic analysis across five baselines rev…",
-      "url": "https://arxiv.org/abs/2612.44629",
-      "arxivId": "2612.44629",
-      "arxivUrl": "https://arxiv.org/abs/2612.44629",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.44629",
-      "githubUrl": null,
-      "upvotes": null,
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+      "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignmen…",
+      "url": "https://huggingface.co/papers/2612.27098",
+      "arxivId": "2612.27098",
+      "arxivUrl": "https://arxiv.org/abs/2612.27098",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27098",
+      "githubUrl": "https://github.com/Skywalker-yqz/SkydiveDuo",
+      "upvotes": 16,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "开源代码"
       ],
-      "publishedAt": "2026-12-28T10:46:39Z"
+      "publishedAt": "2026-12-20T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.44628",
+      "id": "hf-2612.45136",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
-      "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited ge…",
-      "url": "https://arxiv.org/abs/2612.44628",
-      "arxivId": "2612.44628",
-      "arxivUrl": "https://arxiv.org/abs/2612.44628",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.44628",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+      "summary": "Code2Pref uses executable visual code constraints to construct multimodal preference data, improving reward model evaluation and reinforcement learning for text-to-image diffusion models.",
+      "url": "https://huggingface.co/papers/2612.45136",
+      "arxivId": "2612.45136",
+      "arxivUrl": "https://arxiv.org/abs/2612.45136",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45136",
       "githubUrl": null,
-      "upvotes": null,
+      "upvotes": 14,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "reward models",
+        "visual generative models",
+        "preference data"
       ],
-      "publishedAt": "2026-12-28T10:45:10Z"
+      "publishedAt": "2026-12-27T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.44623",
+      "id": "arxiv-2612.45391",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
-      "summary": "Path-directed testing for large language model (LLM) agents is an essential yet unmet need. Enterprises govern agent workflows with natural-language directives (e.g., skills, system prompts, and standard operating procedures), yet verifying specific conditional paths remains har…",
-      "url": "https://arxiv.org/abs/2612.44623",
-      "arxivId": "2612.44623",
-      "arxivUrl": "https://arxiv.org/abs/2612.44623",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.44623",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the inte…",
+      "url": "https://arxiv.org/abs/2612.45391",
+      "arxivId": "2612.45391",
+      "arxivUrl": "https://arxiv.org/abs/2612.45391",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45391",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -475,19 +357,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-28T10:41:20Z"
+      "publishedAt": "2026-12-28T18:59:43Z"
     },
     {
-      "id": "arxiv-2612.44619",
+      "id": "arxiv-2612.45385",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Inverse Forcing for World Action Modeling",
-      "summary": "World Action Models (WAMs) unify visual prediction and robotic control by jointly modeling future observations and actions. However, accurate forward prediction can rely on statistical patterns in demonstrations that are sufficient to reproduce familiar trajectories without capt…",
-      "url": "https://arxiv.org/abs/2612.44619",
-      "arxivId": "2612.44619",
-      "arxivUrl": "https://arxiv.org/abs/2612.44619",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.44619",
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank…",
+      "url": "https://arxiv.org/abs/2612.45385",
+      "arxivId": "2612.45385",
+      "arxivUrl": "https://arxiv.org/abs/2612.45385",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45385",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -495,7 +377,127 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-28T10:38:57Z"
+      "publishedAt": "2026-12-28T18:59:05Z"
+    },
+    {
+      "id": "arxiv-2612.45373",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+      "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from…",
+      "url": "https://arxiv.org/abs/2612.45373",
+      "arxivId": "2612.45373",
+      "arxivUrl": "https://arxiv.org/abs/2612.45373",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45373",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-28T18:56:11Z"
+    },
+    {
+      "id": "arxiv-2612.45357",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+      "summary": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA…",
+      "url": "https://arxiv.org/abs/2612.45357",
+      "arxivId": "2612.45357",
+      "arxivUrl": "https://arxiv.org/abs/2612.45357",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45357",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-28T18:49:10Z"
+    },
+    {
+      "id": "arxiv-2612.45349",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+      "summary": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes thi…",
+      "url": "https://arxiv.org/abs/2612.45349",
+      "arxivId": "2612.45349",
+      "arxivUrl": "https://arxiv.org/abs/2612.45349",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45349",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-28T18:46:47Z"
+    },
+    {
+      "id": "arxiv-2612.45343",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+      "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, runnin…",
+      "url": "https://arxiv.org/abs/2612.45343",
+      "arxivId": "2612.45343",
+      "arxivUrl": "https://arxiv.org/abs/2612.45343",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45343",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-28T18:43:47Z"
+    },
+    {
+      "id": "arxiv-2612.45335",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+      "summary": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertai…",
+      "url": "https://arxiv.org/abs/2612.45335",
+      "arxivId": "2612.45335",
+      "arxivUrl": "https://arxiv.org/abs/2612.45335",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45335",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-28T18:35:53Z"
+    },
+    {
+      "id": "arxiv-2612.45306",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+      "summary": "LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely on evidence selected by the agent itself.…",
+      "url": "https://arxiv.org/abs/2612.45306",
+      "arxivId": "2612.45306",
+      "arxivUrl": "https://arxiv.org/abs/2612.45306",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45306",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-28T18:23:32Z"
     }
   ]
 }
