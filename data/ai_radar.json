@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-29T20:21:58Z",
+  "updatedAt": "2026-12-30T07:04:33Z",
   "total": 20,
   "sources": [
     {
@@ -91,28 +91,6 @@
   ],
   "items": [
     {
-      "id": "hf-2612.41456",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-      "summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder cal…",
-      "url": "https://huggingface.co/papers/2612.41456",
-      "arxivId": "2612.41456",
-      "arxivUrl": "https://arxiv.org/abs/2612.41456",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41456",
-      "githubUrl": "https://github.com/H-EmbodVis/Uspace",
-      "upvotes": 96,
-      "readTime": null,
-      "tags": [
-        "multimodal large language models (MLLMs)",
-        "3D reconstruction",
-        "streaming spatial reasoning",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-23T19:00:00Z"
-    },
-    {
       "id": "hf-2612.44721",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -124,7 +102,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.44721",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.44721",
       "githubUrl": "https://github.com/inclusionAI/LLaDA3.0-Live",
-      "upvotes": 61,
+      "upvotes": 74,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -132,47 +110,64 @@
       "publishedAt": "2026-12-27T19:00:00Z"
     },
     {
-      "id": "hf-2612.34357",
+      "id": "hf-2612.45408",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
-      "summary": "Angle-Scheduled Muon replaces Muon's implicit step decay with an explicit angular-step schedule that scales updates relative to current weight norms, improving language modeling and image classification with minimal overhead.",
-      "url": "https://huggingface.co/papers/2612.34357",
-      "arxivId": "2612.34357",
-      "arxivUrl": "https://arxiv.org/abs/2612.34357",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.34357",
-      "githubUrl": "https://github.com/AMAP-ML/ASM",
-      "upvotes": 60,
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a cent…",
+      "url": "https://huggingface.co/papers/2612.45408",
+      "arxivId": "2612.45408",
+      "arxivUrl": "https://arxiv.org/abs/2612.45408",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45408",
+      "githubUrl": "https://github.com/OpenGWM/GWM-Elysium",
+      "upvotes": 58,
       "readTime": null,
       "tags": [
-        "Muon",
-        "orthogonalized momentum",
-        "matrix update",
         "开源代码"
       ],
-      "publishedAt": "2026-12-20T19:00:00Z"
+      "publishedAt": "2026-12-27T19:00:00Z"
     },
     {
-      "id": "hf-2612.37610",
+      "id": "hf-2612.44245",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-      "summary": "Talk2Switch and SHINE let robots respond to spoken task revisions without resetting the environment, using shared scene memory and self-improvement to raise instruction and interaction success.",
-      "url": "https://huggingface.co/papers/2612.37610",
-      "arxivId": "2612.37610",
-      "arxivUrl": "https://arxiv.org/abs/2612.37610",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37610",
-      "githubUrl": null,
-      "upvotes": 33,
+      "title": "When Agents Can Rewrite Model Weights",
+      "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controll…",
+      "url": "https://huggingface.co/papers/2612.44245",
+      "arxivId": "2612.44245",
+      "arxivUrl": "https://arxiv.org/abs/2612.44245",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.44245",
+      "githubUrl": "https://github.com/Xxxxxsun/weight-space-programming",
+      "upvotes": 49,
       "readTime": null,
       "tags": [
-        "vision-language-action (VLA)",
-        "task-switching",
-        "audio-conditioned robotic systems"
+        "开源代码"
       ],
-      "publishedAt": "2026-12-22T19:00:00Z"
+      "publishedAt": "2026-12-27T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.45409",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+      "summary": "A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.",
+      "url": "https://huggingface.co/papers/2612.45409",
+      "arxivId": "2612.45409",
+      "arxivUrl": "https://arxiv.org/abs/2612.45409",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45409",
+      "githubUrl": "https://github.com/YiMu-VidGen/YiMu",
+      "upvotes": 46,
+      "readTime": null,
+      "tags": [
+        "interactive video generation",
+        "multimodal conditioning",
+        "real-time generation",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-27T19:00:00Z"
     },
     {
       "id": "hf-2612.45387",
@@ -186,7 +181,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.45387",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45387",
       "githubUrl": "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally",
-      "upvotes": 30,
+      "upvotes": 33,
       "readTime": null,
       "tags": [
         "multi-robot manipulation",
@@ -197,23 +192,44 @@
       "publishedAt": "2026-12-27T19:00:00Z"
     },
     {
-      "id": "hf-2612.42213",
+      "id": "hf-2612.45443",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
-      "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first build…",
-      "url": "https://huggingface.co/papers/2612.42213",
-      "arxivId": "2612.42213",
-      "arxivUrl": "https://arxiv.org/abs/2612.42213",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.42213",
+      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+      "summary": "HandCrafter reconstructs 3D hand motion from monocular hand-object interaction videos by generating complementary viewpoints with a geometry foundation model and video diffusion, then decoding MANO parameters from multi-view diffusion representations under mixed multi-view and m…",
+      "url": "https://huggingface.co/papers/2612.45443",
+      "arxivId": "2612.45443",
+      "arxivUrl": "https://arxiv.org/abs/2612.45443",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45443",
       "githubUrl": null,
+      "upvotes": 29,
+      "readTime": null,
+      "tags": [
+        "generative multi-view framework",
+        "geometry foundation model",
+        "video diffusion model"
+      ],
+      "publishedAt": "2026-12-27T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.43788",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evalua…",
+      "url": "https://huggingface.co/papers/2612.43788",
+      "arxivId": "2612.43788",
+      "arxivUrl": "https://arxiv.org/abs/2612.43788",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.43788",
+      "githubUrl": "https://github.com/zmli6/ruler-si",
       "upvotes": 24,
       "readTime": null,
       "tags": [
-        "热门论文"
+        "开源代码"
       ],
-      "publishedAt": "2026-12-24T19:00:00Z"
+      "publishedAt": "2026-12-26T19:00:00Z"
     },
     {
       "id": "hf-2612.41976",
@@ -227,7 +243,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.41976",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41976",
       "githubUrl": null,
-      "upvotes": 18,
+      "upvotes": 23,
       "readTime": null,
       "tags": [
         "computer-use agents (CUAs)",
@@ -237,86 +253,26 @@
       "publishedAt": "2026-12-24T19:00:00Z"
     },
     {
-      "id": "hf-2612.41334",
+      "id": "hf-2612.45348",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
-      "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU ex…",
-      "url": "https://huggingface.co/papers/2612.41334",
-      "arxivId": "2612.41334",
-      "arxivUrl": "https://arxiv.org/abs/2612.41334",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.41334",
-      "githubUrl": "https://github.com/FreedomIntelligence/NumericBridge",
-      "upvotes": 18,
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "summary": "CodeWorld-Bench evaluates code-to-video generation by pairing intended shot recordings with editable reference programs, measuring task satisfaction and guide fidelity across coding agents and video generators.",
+      "url": "https://huggingface.co/papers/2612.45348",
+      "arxivId": "2612.45348",
+      "arxivUrl": "https://arxiv.org/abs/2612.45348",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45348",
+      "githubUrl": "https://github.com/YiMu-VidGen/CodeWorld-Bench",
+      "upvotes": 21,
       "readTime": null,
       "tags": [
+        "code-to-video generation",
+        "coding agent",
+        "scene program",
         "开源代码"
       ],
-      "publishedAt": "2026-12-23T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.37545",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
-      "summary": "Basil 1B is a compute-efficient block diffusion language model that matches larger diffusion models and outperforms same-size autoregressive models on reasoning tasks while generating tokens rapidly.",
-      "url": "https://huggingface.co/papers/2612.37545",
-      "arxivId": "2612.37545",
-      "arxivUrl": "https://arxiv.org/abs/2612.37545",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.37545",
-      "githubUrl": "https://github.com/Rhine-AI-Lab/basil",
-      "upvotes": 18,
-      "readTime": null,
-      "tags": [
-        "block diffusion language model",
-        "uniform-state diffusion",
-        "diffusion transformer",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-21T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.42665",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
-      "summary": "FileMem stores observations at multiple fidelities and selectively inspects source regions to answer claims, improving file retrieval and answer accuracy while reducing unsupported claims and query-time perception.",
-      "url": "https://huggingface.co/papers/2612.42665",
-      "arxivId": "2612.42665",
-      "arxivUrl": "https://arxiv.org/abs/2612.42665",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.42665",
-      "githubUrl": "https://github.com/synvo-ai/FileMem",
-      "upvotes": 17,
-      "readTime": null,
-      "tags": [
-        "level-of-detail gap",
-        "FileMem",
-        "memory system",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-25T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.27098",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
-      "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignmen…",
-      "url": "https://huggingface.co/papers/2612.27098",
-      "arxivId": "2612.27098",
-      "arxivUrl": "https://arxiv.org/abs/2612.27098",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.27098",
-      "githubUrl": "https://github.com/Skywalker-yqz/SkydiveDuo",
-      "upvotes": 16,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-20T19:00:00Z"
+      "publishedAt": "2026-12-27T19:00:00Z"
     },
     {
       "id": "hf-2612.45136",
@@ -330,7 +286,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.45136",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45136",
       "githubUrl": null,
-      "upvotes": 14,
+      "upvotes": 19,
       "readTime": null,
       "tags": [
         "reward models",
@@ -340,56 +296,60 @@
       "publishedAt": "2026-12-27T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.45391",
+      "id": "hf-2612.42665",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-      "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the inte…",
-      "url": "https://arxiv.org/abs/2612.45391",
-      "arxivId": "2612.45391",
-      "arxivUrl": "https://arxiv.org/abs/2612.45391",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45391",
-      "githubUrl": null,
-      "upvotes": null,
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+      "summary": "FileMem stores observations at multiple fidelities and selectively inspects source regions to answer claims, improving file retrieval and answer accuracy while reducing unsupported claims and query-time perception.",
+      "url": "https://huggingface.co/papers/2612.42665",
+      "arxivId": "2612.42665",
+      "arxivUrl": "https://arxiv.org/abs/2612.42665",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.42665",
+      "githubUrl": "https://github.com/synvo-ai/FileMem",
+      "upvotes": 19,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "level-of-detail gap",
+        "FileMem",
+        "memory system",
+        "开源代码"
       ],
-      "publishedAt": "2026-12-28T18:59:43Z"
+      "publishedAt": "2026-12-25T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.45385",
+      "id": "hf-2612.43752",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
-      "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank…",
-      "url": "https://arxiv.org/abs/2612.45385",
-      "arxivId": "2612.45385",
-      "arxivUrl": "https://arxiv.org/abs/2612.45385",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45385",
-      "githubUrl": null,
-      "upvotes": null,
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+      "summary": "A screening method for generated robot videos filters out action-incompatible examples, improving manipulation success across visual shifts and embodiments.",
+      "url": "https://huggingface.co/papers/2612.43752",
+      "arxivId": "2612.43752",
+      "arxivUrl": "https://arxiv.org/abs/2612.43752",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.43752",
+      "githubUrl": "https://github.com/Suchenl/ManyWorlds",
+      "upvotes": 18,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "video generator",
+        "recorded actions as labels",
+        "action-incompatible videos",
+        "开源代码"
       ],
-      "publishedAt": "2026-12-28T18:59:05Z"
+      "publishedAt": "2026-12-26T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.45373",
+      "id": "arxiv-2612.47187",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
-      "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from…",
-      "url": "https://arxiv.org/abs/2612.45373",
-      "arxivId": "2612.45373",
-      "arxivUrl": "https://arxiv.org/abs/2612.45373",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45373",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mappin…",
+      "url": "https://arxiv.org/abs/2612.47187",
+      "arxivId": "2612.47187",
+      "arxivUrl": "https://arxiv.org/abs/2612.47187",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47187",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -397,19 +357,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-28T18:56:11Z"
+      "publishedAt": "2026-12-29T18:59:37Z"
     },
     {
-      "id": "arxiv-2612.45357",
+      "id": "arxiv-2612.47170",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
-      "summary": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA…",
-      "url": "https://arxiv.org/abs/2612.45357",
-      "arxivId": "2612.45357",
-      "arxivUrl": "https://arxiv.org/abs/2612.45357",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45357",
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce…",
+      "url": "https://arxiv.org/abs/2612.47170",
+      "arxivId": "2612.47170",
+      "arxivUrl": "https://arxiv.org/abs/2612.47170",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47170",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -417,19 +377,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-28T18:49:10Z"
+      "publishedAt": "2026-12-29T18:53:44Z"
     },
     {
-      "id": "arxiv-2612.45349",
+      "id": "arxiv-2612.47164",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
-      "summary": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes thi…",
-      "url": "https://arxiv.org/abs/2612.45349",
-      "arxivId": "2612.45349",
-      "arxivUrl": "https://arxiv.org/abs/2612.45349",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45349",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate.…",
+      "url": "https://arxiv.org/abs/2612.47164",
+      "arxivId": "2612.47164",
+      "arxivUrl": "https://arxiv.org/abs/2612.47164",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47164",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -437,19 +397,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-28T18:46:47Z"
+      "publishedAt": "2026-12-29T18:51:40Z"
     },
     {
-      "id": "arxiv-2612.45343",
+      "id": "arxiv-2612.47157",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
-      "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, runnin…",
-      "url": "https://arxiv.org/abs/2612.45343",
-      "arxivId": "2612.45343",
-      "arxivUrl": "https://arxiv.org/abs/2612.45343",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45343",
+      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+      "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free…",
+      "url": "https://arxiv.org/abs/2612.47157",
+      "arxivId": "2612.47157",
+      "arxivUrl": "https://arxiv.org/abs/2612.47157",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47157",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -457,19 +417,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-28T18:43:47Z"
+      "publishedAt": "2026-12-29T18:48:09Z"
     },
     {
-      "id": "arxiv-2612.45335",
+      "id": "arxiv-2612.47153",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
-      "summary": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions on each perception, discarding its uncertai…",
-      "url": "https://arxiv.org/abs/2612.45335",
-      "arxivId": "2612.45335",
-      "arxivUrl": "https://arxiv.org/abs/2612.45335",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45335",
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worke…",
+      "url": "https://arxiv.org/abs/2612.47153",
+      "arxivId": "2612.47153",
+      "arxivUrl": "https://arxiv.org/abs/2612.47153",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47153",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -477,19 +437,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-28T18:35:53Z"
+      "publishedAt": "2026-12-29T18:47:22Z"
     },
     {
-      "id": "arxiv-2612.45306",
+      "id": "arxiv-2612.47147",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
-      "summary": "LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely on evidence selected by the agent itself.…",
-      "url": "https://arxiv.org/abs/2612.45306",
-      "arxivId": "2612.45306",
-      "arxivUrl": "https://arxiv.org/abs/2612.45306",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45306",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusi…",
+      "url": "https://arxiv.org/abs/2612.47147",
+      "arxivId": "2612.47147",
+      "arxivUrl": "https://arxiv.org/abs/2612.47147",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47147",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -497,7 +457,47 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-28T18:23:32Z"
+      "publishedAt": "2026-12-29T18:44:12Z"
+    },
+    {
+      "id": "arxiv-2612.47136",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Grounding Video Understanding in 4D Motion Evidence",
+      "summary": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question.…",
+      "url": "https://arxiv.org/abs/2612.47136",
+      "arxivId": "2612.47136",
+      "arxivUrl": "https://arxiv.org/abs/2612.47136",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47136",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-29T18:35:23Z"
+    },
+    {
+      "id": "arxiv-2612.47113",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+      "summary": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed arc…",
+      "url": "https://arxiv.org/abs/2612.47113",
+      "arxivId": "2612.47113",
+      "arxivUrl": "https://arxiv.org/abs/2612.47113",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47113",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-29T18:25:06Z"
     }
   ]
 }
