@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-31T07:08:29Z",
-  "total": 20,
+  "updatedAt": "2026-12-31T20:07:37Z",
+  "total": 24,
   "sources": [
     {
       "id": "ai_news",
@@ -13,9 +13,9 @@
     {
       "id": "the_batch",
       "name": "The Batch (DeepLearning.AI)",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 403: Forbidden"
+      "ok": true,
+      "count": 4,
+      "error": null
     },
     {
       "id": "hf_papers",
@@ -91,6 +91,90 @@
   ],
   "items": [
     {
+      "id": "thebatch-issue-384",
+      "section": "briefings",
+      "sourceId": "the_batch",
+      "sourceName": "The Batch",
+      "title": "Issue #384｜OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action",
+      "summary": "The open weight model movement is at a precarious moment.",
+      "url": "https://www.deeplearning.ai/the-batch/issue-384/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "AI周报",
+        "Issue #384",
+        "吴恩达团队"
+      ],
+      "publishedAt": "2026-12-18T15:00:00Z"
+    },
+    {
+      "id": "thebatch-issue-383",
+      "section": "briefings",
+      "sourceId": "the_batch",
+      "sourceName": "The Batch",
+      "title": "Issue #383｜Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
+      "summary": "AI chatbots are terrible for learning. Mainstream AI systems are great at giving you an answer and at completing...",
+      "url": "https://www.deeplearning.ai/the-batch/issue-383/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "AI周报",
+        "Issue #383",
+        "吴恩达团队"
+      ],
+      "publishedAt": "2026-12-11T15:00:35Z"
+    },
+    {
+      "id": "thebatch-issue-382",
+      "section": "briefings",
+      "sourceId": "the_batch",
+      "sourceName": "The Batch",
+      "title": "Issue #382｜Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
+      "summary": "We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building...",
+      "url": "https://www.deeplearning.ai/the-batch/issue-382/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "AI周报",
+        "Issue #382",
+        "吴恩达团队"
+      ],
+      "publishedAt": "2026-12-04T15:00:00Z"
+    },
+    {
+      "id": "thebatch-issue-381",
+      "section": "briefings",
+      "sourceId": "the_batch",
+      "sourceName": "The Batch",
+      "title": "Issue #381｜Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
+      "summary": "look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
+      "url": "https://www.deeplearning.ai/the-batch/issue-381/",
+      "arxivId": null,
+      "arxivUrl": null,
+      "alphaXivUrl": null,
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "AI周报",
+        "Issue #381",
+        "吴恩达团队"
+      ],
+      "publishedAt": "2026-11-27T15:00:00Z"
+    },
+    {
       "id": "hf-2612.47164",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -102,34 +186,13 @@
       "arxivUrl": "https://arxiv.org/abs/2612.47164",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47164",
       "githubUrl": "https://github.com/worv-ai/WoRV-0",
-      "upvotes": 44,
+      "upvotes": 106,
       "readTime": null,
       "tags": [
         "vision-language models",
         "robot control VLMs",
         "open-weight VLMs",
         "开源代码"
-      ],
-      "publishedAt": "2026-12-28T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.43893",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
-      "summary": "HyperCLOVA X OMNI is a cost-efficient multimodal agent that processes text, images, video, and audio, returns text and tool calls, and performs strongly on Korean web-agent and tool-use benchmarks while improving policy adherence through system-level control.",
-      "url": "https://huggingface.co/papers/2612.43893",
-      "arxivId": "2612.43893",
-      "arxivUrl": "https://arxiv.org/abs/2612.43893",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.43893",
-      "githubUrl": null,
-      "upvotes": 38,
-      "readTime": null,
-      "tags": [
-        "multimodal model",
-        "multimodal agent",
-        "tool calls"
       ],
       "publishedAt": "2026-12-28T19:00:00Z"
     },
@@ -145,12 +208,34 @@
       "arxivUrl": "https://arxiv.org/abs/2612.48994",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48994",
       "githubUrl": "https://github.com/NJU-LINK/OmniALE",
-      "upvotes": 36,
+      "upvotes": 92,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-29T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.45391",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "summary": "Reelvolve is a recursively self-evolving code-video agent framework that uses controlled experiments and hierarchical program evolution to improve spatiotemporal control and video quality, with a new benchmark CVRSI-Bench.",
+      "url": "https://huggingface.co/papers/2612.45391",
+      "arxivId": "2612.45391",
+      "arxivUrl": "https://arxiv.org/abs/2612.45391",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45391",
+      "githubUrl": "https://github.com/merrick-lei/reelvolve",
+      "upvotes": 77,
+      "readTime": null,
+      "tags": [
+        "code-video agents",
+        "3D programs",
+        "proxy videos",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-27T19:00:00Z"
     },
     {
       "id": "hf-2612.47620",
@@ -164,12 +249,31 @@
       "arxivUrl": "https://arxiv.org/abs/2612.47620",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47620",
       "githubUrl": null,
-      "upvotes": 32,
+      "upvotes": 67,
       "readTime": null,
       "tags": [
         "medical world model",
         "self-supervised learning",
         "unified representation space"
+      ],
+      "publishedAt": "2026-12-29T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.48821",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared fr…",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "arxivId": "2612.48821",
+      "arxivUrl": "https://arxiv.org/abs/2612.48821",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48821",
+      "githubUrl": "https://github.com/Accio-org/SkyCUA",
+      "upvotes": 48,
+      "readTime": null,
+      "tags": [
+        "开源代码"
       ],
       "publishedAt": "2026-12-29T19:00:00Z"
     },
@@ -185,7 +289,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.47191",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47191",
       "githubUrl": "https://github.com/luo0207/PreciseGen",
-      "upvotes": 31,
+      "upvotes": 46,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -193,26 +297,23 @@
       "publishedAt": "2026-12-28T19:00:00Z"
     },
     {
-      "id": "hf-2612.43775",
+      "id": "hf-2612.48633",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-      "summary": "DesignX is a recommendation-based visual design agent that enables professional design creation and decomposes raster images into editable raster, vector, and text elements using a vision-language model, an RGBA diffusion transformer, and a text-attribute predictor.",
-      "url": "https://huggingface.co/papers/2612.43775",
-      "arxivId": "2612.43775",
-      "arxivUrl": "https://arxiv.org/abs/2612.43775",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.43775",
-      "githubUrl": "https://github.com/Aixio-AI/DesignX",
-      "upvotes": 28,
+      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "summary": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers,…",
+      "url": "https://huggingface.co/papers/2612.48633",
+      "arxivId": "2612.48633",
+      "arxivUrl": "https://arxiv.org/abs/2612.48633",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48633",
+      "githubUrl": null,
+      "upvotes": 42,
       "readTime": null,
       "tags": [
-        "recommendation-based visual design agent",
-        "coarse-to-fine retrieval",
-        "preference memory",
-        "开源代码"
+        "热门论文"
       ],
-      "publishedAt": "2026-12-26T19:00:00Z"
+      "publishedAt": "2026-12-29T19:00:00Z"
     },
     {
       "id": "hf-2612.46430",
@@ -226,7 +327,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.46430",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.46430",
       "githubUrl": "https://github.com/SLAI-AITP-Team/VisualFD-27K",
-      "upvotes": 22,
+      "upvotes": 27,
       "readTime": null,
       "tags": [
         "VisualFD",
@@ -237,86 +338,23 @@
       "publishedAt": "2026-12-28T19:00:00Z"
     },
     {
-      "id": "hf-2612.47147",
+      "id": "hf-2612.48479",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusi…",
-      "url": "https://huggingface.co/papers/2612.47147",
-      "arxivId": "2612.47147",
-      "arxivUrl": "https://arxiv.org/abs/2612.47147",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47147",
-      "githubUrl": "https://github.com/Sphere-AI-Lab/PixelWorld",
-      "upvotes": 22,
+      "title": "R-DiT: Recursive Diffusion Transformers",
+      "summary": "Recursive Diffusion Transformer adds recursion depth as a compute-scaling axis through shared Transformer blocks and time-adaptive recursion, improving quality-compute-parameter trade-offs across image, language, and molecular diffusion.",
+      "url": "https://huggingface.co/papers/2612.48479",
+      "arxivId": "2612.48479",
+      "arxivUrl": "https://arxiv.org/abs/2612.48479",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48479",
+      "githubUrl": "https://github.com/cosmosjhj/R-DiT",
+      "upvotes": 23,
       "readTime": null,
       "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-28T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.45391",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-      "summary": "Reelvolve is a recursively self-evolving code-video agent framework that uses controlled experiments and hierarchical program evolution to improve spatiotemporal control and video quality, with a new benchmark CVRSI-Bench.",
-      "url": "https://huggingface.co/papers/2612.45391",
-      "arxivId": "2612.45391",
-      "arxivUrl": "https://arxiv.org/abs/2612.45391",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45391",
-      "githubUrl": "https://github.com/merrick-lei/reelvolve",
-      "upvotes": 22,
-      "readTime": null,
-      "tags": [
-        "code-video agents",
-        "3D programs",
-        "proxy videos",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-27T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.45943",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
-      "summary": "MemGist is a native memory architecture that combines hybrid latent and verbatim memory with autonomous management to improve long-term memory efficiency and recall in large language models.",
-      "url": "https://huggingface.co/papers/2612.45943",
-      "arxivId": "2612.45943",
-      "arxivUrl": "https://arxiv.org/abs/2612.45943",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45943",
-      "githubUrl": "https://github.com/KainingLiu/MemGist",
-      "upvotes": 15,
-      "readTime": null,
-      "tags": [
-        "large language models",
-        "native memory architectures",
-        "latent compression",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-28T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.47616",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
-      "summary": "A generative line-art inbetweening framework predicts endpoint-constrained sparse point trajectories and uses motion sparse attention to preserve stroke continuity while reducing computation.",
-      "url": "https://huggingface.co/papers/2612.47616",
-      "arxivId": "2612.47616",
-      "arxivUrl": "https://arxiv.org/abs/2612.47616",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47616",
-      "githubUrl": "https://github.com/YinHan-Zhang/SketchIn-between",
-      "upvotes": 13,
-      "readTime": null,
-      "tags": [
-        "generative line-art inbetweening",
-        "video synthesis objective",
-        "sparse point trajectory predictor",
+        "diffusion models",
+        "denoiser",
+        "sampling depth",
         "开源代码"
       ],
       "publishedAt": "2026-12-29T19:00:00Z"
@@ -333,7 +371,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.45939",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45939",
       "githubUrl": "https://github.com/Lankshdj/Loop",
-      "upvotes": 13,
+      "upvotes": 21,
       "readTime": null,
       "tags": [
         "Looped Transformers",
@@ -342,6 +380,47 @@
         "开源代码"
       ],
       "publishedAt": "2026-12-28T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.47616",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+      "summary": "A generative line-art inbetweening framework predicts endpoint-constrained sparse point trajectories and uses motion sparse attention to preserve stroke continuity while reducing computation.",
+      "url": "https://huggingface.co/papers/2612.47616",
+      "arxivId": "2612.47616",
+      "arxivUrl": "https://arxiv.org/abs/2612.47616",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47616",
+      "githubUrl": "https://github.com/YinHan-Zhang/SketchIn-between",
+      "upvotes": 19,
+      "readTime": null,
+      "tags": [
+        "generative line-art inbetweening",
+        "video synthesis objective",
+        "sparse point trajectory predictor",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-29T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.48731",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical inte…",
+      "url": "https://huggingface.co/papers/2612.48731",
+      "arxivId": "2612.48731",
+      "arxivUrl": "https://arxiv.org/abs/2612.48731",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48731",
+      "githubUrl": null,
+      "upvotes": 14,
+      "readTime": null,
+      "tags": [
+        "热门论文"
+      ],
+      "publishedAt": "2026-12-29T19:00:00Z"
     },
     {
       "id": "arxiv-2612.49157",
