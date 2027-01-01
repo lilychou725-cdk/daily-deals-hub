@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2027-01-01T07:30:35Z",
+  "updatedAt": "2027-01-01T20:19:50Z",
   "total": 20,
   "sources": [
     {
@@ -102,7 +102,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.47164",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47164",
       "githubUrl": "https://github.com/worv-ai/WoRV-0",
-      "upvotes": 108,
+      "upvotes": 111,
       "readTime": null,
       "tags": [
         "vision-language models",
@@ -124,31 +124,10 @@
       "arxivUrl": "https://arxiv.org/abs/2612.48994",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48994",
       "githubUrl": "https://github.com/NJU-LINK/OmniALE",
-      "upvotes": 94,
+      "upvotes": 96,
       "readTime": null,
       "tags": [
         "开源代码"
-      ],
-      "publishedAt": "2026-12-29T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.47620",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Learning the dynamics of clinical trajectories during hospitalization",
-      "summary": "LYNIC is a medical world model pretrained on large-scale inpatient clinical event data that learns unified patient representations via self-supervised prediction of next-event timing and embeddings, enabling generalizable clinical prediction, retrieval, and search across tasks.",
-      "url": "https://huggingface.co/papers/2612.47620",
-      "arxivId": "2612.47620",
-      "arxivUrl": "https://arxiv.org/abs/2612.47620",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47620",
-      "githubUrl": null,
-      "upvotes": 68,
-      "readTime": null,
-      "tags": [
-        "medical world model",
-        "self-supervised learning",
-        "unified representation space"
       ],
       "publishedAt": "2026-12-29T19:00:00Z"
     },
@@ -164,7 +143,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.48821",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48821",
       "githubUrl": "https://github.com/Accio-org/SkyCUA",
-      "upvotes": 51,
+      "upvotes": 61,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -183,54 +162,10 @@
       "arxivUrl": "https://arxiv.org/abs/2612.48633",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48633",
       "githubUrl": null,
-      "upvotes": 45,
+      "upvotes": 46,
       "readTime": null,
       "tags": [
         "热门论文"
-      ],
-      "publishedAt": "2026-12-29T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.46430",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
-      "summary": "A scalable framework synthesizes audio-visual full-duplex dialogue from real-world videos, and a benchmark with fine-tuned MiniCPM-o 4.5 shows improved visually grounded intent tracking and self-revision.",
-      "url": "https://huggingface.co/papers/2612.46430",
-      "arxivId": "2612.46430",
-      "arxivUrl": "https://arxiv.org/abs/2612.46430",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.46430",
-      "githubUrl": "https://github.com/SLAI-AITP-Team/VisualFD-27K",
-      "upvotes": 27,
-      "readTime": null,
-      "tags": [
-        "VisualFD",
-        "VisualFD-27k",
-        "VisualFD-Bench",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-28T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.48479",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "R-DiT: Recursive Diffusion Transformers",
-      "summary": "Recursive Diffusion Transformer adds recursion depth as a compute-scaling axis through shared Transformer blocks and time-adaptive recursion, improving quality-compute-parameter trade-offs across image, language, and molecular diffusion.",
-      "url": "https://huggingface.co/papers/2612.48479",
-      "arxivId": "2612.48479",
-      "arxivUrl": "https://arxiv.org/abs/2612.48479",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48479",
-      "githubUrl": "https://github.com/cosmosjhj/R-DiT",
-      "upvotes": 25,
-      "readTime": null,
-      "tags": [
-        "diffusion models",
-        "denoiser",
-        "sampling depth",
-        "开源代码"
       ],
       "publishedAt": "2026-12-29T19:00:00Z"
     },
@@ -246,7 +181,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.51192",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.51192",
       "githubUrl": "https://github.com/jyzhang1208/DreamOne",
-      "upvotes": 22,
+      "upvotes": 30,
       "readTime": null,
       "tags": [
         "world-action models",
@@ -257,26 +192,69 @@
       "publishedAt": "2026-12-30T19:00:00Z"
     },
     {
-      "id": "hf-2612.45939",
+      "id": "hf-2612.48479",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
-      "summary": "Parameter reuse in looped Transformers does not itself improve accuracy or shorten chain-of-thought; the reported gains arise from compute scaling, with looping serving as a memory-efficient mechanism.",
-      "url": "https://huggingface.co/papers/2612.45939",
-      "arxivId": "2612.45939",
-      "arxivUrl": "https://arxiv.org/abs/2612.45939",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45939",
-      "githubUrl": "https://github.com/Lankshdj/Loop",
+      "title": "R-DiT: Recursive Diffusion Transformers",
+      "summary": "Recursive Diffusion Transformer adds recursion depth as a compute-scaling axis through shared Transformer blocks and time-adaptive recursion, improving quality-compute-parameter trade-offs across image, language, and molecular diffusion.",
+      "url": "https://huggingface.co/papers/2612.48479",
+      "arxivId": "2612.48479",
+      "arxivUrl": "https://arxiv.org/abs/2612.48479",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48479",
+      "githubUrl": "https://github.com/cosmosjhj/R-DiT",
+      "upvotes": 27,
+      "readTime": null,
+      "tags": [
+        "diffusion models",
+        "denoiser",
+        "sampling depth",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-29T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.44359",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "summary": "A new execution-based benchmark evaluates whether large language models can reconstruct complete live applications from scratch via black-box interaction, revealing that current frontier models fall short of near-complete reconstruction.",
+      "url": "https://huggingface.co/papers/2612.44359",
+      "arxivId": "2612.44359",
+      "arxivUrl": "https://arxiv.org/abs/2612.44359",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.44359",
+      "githubUrl": "https://github.com/NJUNLP/webProgramBench",
       "upvotes": 21,
       "readTime": null,
       "tags": [
-        "Looped Transformers",
-        "parameter reuse",
-        "weight-tied",
+        "coding agents",
+        "large language models (LLMs)",
+        "frontier LLMs",
         "开源代码"
       ],
       "publishedAt": "2026-12-28T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.51119",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "summary": "RoboITT improves vision-language-action policies by replaying failed trials with proactive and reactive takeovers, training on masked action and defect segments to increase success in simulated and physical tasks.",
+      "url": "https://huggingface.co/papers/2612.51119",
+      "arxivId": "2612.51119",
+      "arxivUrl": "https://arxiv.org/abs/2612.51119",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.51119",
+      "githubUrl": null,
+      "upvotes": 20,
+      "readTime": null,
+      "tags": [
+        "vision-language-action (VLA) policy",
+        "post-training",
+        "proactive takeover"
+      ],
+      "publishedAt": "2026-12-30T19:00:00Z"
     },
     {
       "id": "hf-2612.47616",
@@ -312,7 +290,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.48731",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48731",
       "githubUrl": null,
-      "upvotes": 14,
+      "upvotes": 15,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -320,21 +298,42 @@
       "publishedAt": "2026-12-29T19:00:00Z"
     },
     {
-      "id": "hf-2612.47186",
+      "id": "hf-2612.47935",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
-      "summary": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting,…",
-      "url": "https://huggingface.co/papers/2612.47186",
-      "arxivId": "2612.47186",
-      "arxivUrl": "https://arxiv.org/abs/2612.47186",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47186",
-      "githubUrl": "https://github.com/TencentARC/WorldBind",
-      "upvotes": 14,
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promi…",
+      "url": "https://huggingface.co/papers/2612.47935",
+      "arxivId": "2612.47935",
+      "arxivUrl": "https://arxiv.org/abs/2612.47935",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47935",
+      "githubUrl": null,
+      "upvotes": 13,
       "readTime": null,
       "tags": [
-        "开源代码"
+        "热门论文"
+      ],
+      "publishedAt": "2026-12-29T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.46912",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
+      "summary": "StreamingR2V enables open-ended reference-to-video generation with dynamic reference addition/removal by using a reference reflective value gate and a virtual rollout error chain to improve long-term consistency and interaction compliance.",
+      "url": "https://huggingface.co/papers/2612.46912",
+      "arxivId": "2612.46912",
+      "arxivUrl": "https://arxiv.org/abs/2612.46912",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.46912",
+      "githubUrl": null,
+      "upvotes": 10,
+      "readTime": null,
+      "tags": [
+        "Reference-to-Video (R2V) generation",
+        "Streaming Reference-to-Video (SR2V)",
+        "StreamingR2V"
       ],
       "publishedAt": "2026-12-28T19:00:00Z"
     },
