@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-31T20:07:37Z",
-  "total": 24,
+  "updatedAt": "2027-01-01T07:30:35Z",
+  "total": 20,
   "sources": [
     {
       "id": "ai_news",
@@ -13,9 +13,9 @@
     {
       "id": "the_batch",
       "name": "The Batch (DeepLearning.AI)",
-      "ok": true,
-      "count": 4,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "hf_papers",
@@ -91,90 +91,6 @@
   ],
   "items": [
     {
-      "id": "thebatch-issue-384",
-      "section": "briefings",
-      "sourceId": "the_batch",
-      "sourceName": "The Batch",
-      "title": "Issue #384｜OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action",
-      "summary": "The open weight model movement is at a precarious moment.",
-      "url": "https://www.deeplearning.ai/the-batch/issue-384/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "AI周报",
-        "Issue #384",
-        "吴恩达团队"
-      ],
-      "publishedAt": "2026-12-18T15:00:00Z"
-    },
-    {
-      "id": "thebatch-issue-383",
-      "section": "briefings",
-      "sourceId": "the_batch",
-      "sourceName": "The Batch",
-      "title": "Issue #383｜Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
-      "summary": "AI chatbots are terrible for learning. Mainstream AI systems are great at giving you an answer and at completing...",
-      "url": "https://www.deeplearning.ai/the-batch/issue-383/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "AI周报",
-        "Issue #383",
-        "吴恩达团队"
-      ],
-      "publishedAt": "2026-12-11T15:00:35Z"
-    },
-    {
-      "id": "thebatch-issue-382",
-      "section": "briefings",
-      "sourceId": "the_batch",
-      "sourceName": "The Batch",
-      "title": "Issue #382｜Building Agent Harnesses, Proving the Riemann Hypothesis, GPT-6.2 Astra, Java Security Holes, Video Model Physics",
-      "summary": "We just launched “Agent Harness Engineering” on DeepLearning.AI, a short course that teaches the basics of building...",
-      "url": "https://www.deeplearning.ai/the-batch/issue-382/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "AI周报",
-        "Issue #382",
-        "吴恩达团队"
-      ],
-      "publishedAt": "2026-12-04T15:00:00Z"
-    },
-    {
-      "id": "thebatch-issue-381",
-      "section": "briefings",
-      "sourceId": "the_batch",
-      "sourceName": "The Batch",
-      "title": "Issue #381｜Google Orchestrator, llama.cpp 1.0, The \"Token Tax,\" and Agent Messaging",
-      "summary": "look forward to seeing many of you at AI Dev in New York City on Monday Nov 30th!",
-      "url": "https://www.deeplearning.ai/the-batch/issue-381/",
-      "arxivId": null,
-      "arxivUrl": null,
-      "alphaXivUrl": null,
-      "githubUrl": null,
-      "upvotes": null,
-      "readTime": null,
-      "tags": [
-        "AI周报",
-        "Issue #381",
-        "吴恩达团队"
-      ],
-      "publishedAt": "2026-11-27T15:00:00Z"
-    },
-    {
       "id": "hf-2612.47164",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -186,7 +102,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.47164",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47164",
       "githubUrl": "https://github.com/worv-ai/WoRV-0",
-      "upvotes": 106,
+      "upvotes": 108,
       "readTime": null,
       "tags": [
         "vision-language models",
@@ -208,34 +124,12 @@
       "arxivUrl": "https://arxiv.org/abs/2612.48994",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48994",
       "githubUrl": "https://github.com/NJU-LINK/OmniALE",
-      "upvotes": 92,
+      "upvotes": 94,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-29T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.45391",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-      "summary": "Reelvolve is a recursively self-evolving code-video agent framework that uses controlled experiments and hierarchical program evolution to improve spatiotemporal control and video quality, with a new benchmark CVRSI-Bench.",
-      "url": "https://huggingface.co/papers/2612.45391",
-      "arxivId": "2612.45391",
-      "arxivUrl": "https://arxiv.org/abs/2612.45391",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.45391",
-      "githubUrl": "https://github.com/merrick-lei/reelvolve",
-      "upvotes": 77,
-      "readTime": null,
-      "tags": [
-        "code-video agents",
-        "3D programs",
-        "proxy videos",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-27T19:00:00Z"
     },
     {
       "id": "hf-2612.47620",
@@ -249,7 +143,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.47620",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47620",
       "githubUrl": null,
-      "upvotes": 67,
+      "upvotes": 68,
       "readTime": null,
       "tags": [
         "medical world model",
@@ -270,31 +164,12 @@
       "arxivUrl": "https://arxiv.org/abs/2612.48821",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48821",
       "githubUrl": "https://github.com/Accio-org/SkyCUA",
-      "upvotes": 48,
+      "upvotes": 51,
       "readTime": null,
       "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-29T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.47191",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-      "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits st…",
-      "url": "https://huggingface.co/papers/2612.47191",
-      "arxivId": "2612.47191",
-      "arxivUrl": "https://arxiv.org/abs/2612.47191",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47191",
-      "githubUrl": "https://github.com/luo0207/PreciseGen",
-      "upvotes": 46,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-28T19:00:00Z"
     },
     {
       "id": "hf-2612.48633",
@@ -308,7 +183,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.48633",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48633",
       "githubUrl": null,
-      "upvotes": 42,
+      "upvotes": 45,
       "readTime": null,
       "tags": [
         "热门论文"
@@ -349,7 +224,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.48479",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48479",
       "githubUrl": "https://github.com/cosmosjhj/R-DiT",
-      "upvotes": 23,
+      "upvotes": 25,
       "readTime": null,
       "tags": [
         "diffusion models",
@@ -358,6 +233,28 @@
         "开源代码"
       ],
       "publishedAt": "2026-12-29T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.51192",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "summary": "A test-time self-improvement framework uses video generation and understanding from world-action models to imagine and select successful future videos for finetuning, improving robotic action generalization to unseen tasks without extra action demonstrations.",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "arxivId": "2612.51192",
+      "arxivUrl": "https://arxiv.org/abs/2612.51192",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.51192",
+      "githubUrl": "https://github.com/jyzhang1208/DreamOne",
+      "upvotes": 22,
+      "readTime": null,
+      "tags": [
+        "world-action models",
+        "WAMs",
+        "video generation",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-30T19:00:00Z"
     },
     {
       "id": "hf-2612.45939",
@@ -423,36 +320,35 @@
       "publishedAt": "2026-12-29T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.49157",
+      "id": "hf-2612.47186",
       "section": "papers",
-      "sourceId": "arxiv_ai",
-      "sourceName": "arXiv cs.AI",
-      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spat…",
-      "url": "https://arxiv.org/abs/2612.49157",
-      "arxivId": "2612.49157",
-      "arxivUrl": "https://arxiv.org/abs/2612.49157",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.49157",
-      "githubUrl": null,
-      "upvotes": null,
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+      "summary": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting,…",
+      "url": "https://huggingface.co/papers/2612.47186",
+      "arxivId": "2612.47186",
+      "arxivUrl": "https://arxiv.org/abs/2612.47186",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47186",
+      "githubUrl": "https://github.com/TencentARC/WorldBind",
+      "upvotes": 14,
       "readTime": null,
       "tags": [
-        "cs.AI",
-        "一手预印本"
+        "开源代码"
       ],
-      "publishedAt": "2026-12-30T18:59:49Z"
+      "publishedAt": "2026-12-28T19:00:00Z"
     },
     {
-      "id": "arxiv-2612.49152",
+      "id": "arxiv-2612.51184",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Threat Protection Configuration for AI-Assisted Programming",
-      "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand wit…",
-      "url": "https://arxiv.org/abs/2612.49152",
-      "arxivId": "2612.49152",
-      "arxivUrl": "https://arxiv.org/abs/2612.49152",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.49152",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effec…",
+      "url": "https://arxiv.org/abs/2612.51184",
+      "arxivId": "2612.51184",
+      "arxivUrl": "https://arxiv.org/abs/2612.51184",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.51184",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -460,19 +356,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-30T18:58:26Z"
+      "publishedAt": "2026-12-31T18:57:20Z"
     },
     {
-      "id": "arxiv-2612.49141",
+      "id": "arxiv-2612.51130",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
-      "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian…",
-      "url": "https://arxiv.org/abs/2612.49141",
-      "arxivId": "2612.49141",
-      "arxivUrl": "https://arxiv.org/abs/2612.49141",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.49141",
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapien…",
+      "url": "https://arxiv.org/abs/2612.51130",
+      "arxivId": "2612.51130",
+      "arxivUrl": "https://arxiv.org/abs/2612.51130",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.51130",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -480,19 +376,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-30T18:57:00Z"
+      "publishedAt": "2026-12-31T18:45:25Z"
     },
     {
-      "id": "arxiv-2612.49124",
+      "id": "arxiv-2612.51122",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
-      "summary": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums boun…",
-      "url": "https://arxiv.org/abs/2612.49124",
-      "arxivId": "2612.49124",
-      "arxivUrl": "https://arxiv.org/abs/2612.49124",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.49124",
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names t…",
+      "url": "https://arxiv.org/abs/2612.51122",
+      "arxivId": "2612.51122",
+      "arxivUrl": "https://arxiv.org/abs/2612.51122",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.51122",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -500,19 +396,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-30T18:52:35Z"
+      "publishedAt": "2026-12-31T18:42:34Z"
     },
     {
-      "id": "arxiv-2612.49102",
+      "id": "arxiv-2612.51117",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
-      "summary": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain uncle…",
-      "url": "https://arxiv.org/abs/2612.49102",
-      "arxivId": "2612.49102",
-      "arxivUrl": "https://arxiv.org/abs/2612.49102",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.49102",
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs betwee…",
+      "url": "https://arxiv.org/abs/2612.51117",
+      "arxivId": "2612.51117",
+      "arxivUrl": "https://arxiv.org/abs/2612.51117",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.51117",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -520,19 +416,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-30T18:47:00Z"
+      "publishedAt": "2026-12-31T18:41:19Z"
     },
     {
-      "id": "arxiv-2612.49087",
+      "id": "arxiv-2612.51114",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
-      "summary": "In a linear structural causal model, every directed edge carries a direct causal effect, and confounding is modeled by correlated error terms (bidirected edges). An effect is generically identifiable if, for almost all parameter values, it can be recovered from the covariances o…",
-      "url": "https://arxiv.org/abs/2612.49087",
-      "arxivId": "2612.49087",
-      "arxivUrl": "https://arxiv.org/abs/2612.49087",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.49087",
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measureme…",
+      "url": "https://arxiv.org/abs/2612.51114",
+      "arxivId": "2612.51114",
+      "arxivUrl": "https://arxiv.org/abs/2612.51114",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.51114",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -540,19 +436,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-30T18:43:21Z"
+      "publishedAt": "2026-12-31T18:39:54Z"
     },
     {
-      "id": "arxiv-2612.49083",
+      "id": "arxiv-2612.51113",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
-      "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such…",
-      "url": "https://arxiv.org/abs/2612.49083",
-      "arxivId": "2612.49083",
-      "arxivUrl": "https://arxiv.org/abs/2612.49083",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.49083",
+      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-tho…",
+      "url": "https://arxiv.org/abs/2612.51113",
+      "arxivId": "2612.51113",
+      "arxivUrl": "https://arxiv.org/abs/2612.51113",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.51113",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -560,19 +456,19 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-30T18:41:28Z"
+      "publishedAt": "2026-12-31T18:39:34Z"
     },
     {
-      "id": "arxiv-2612.49050",
+      "id": "arxiv-2612.51103",
       "section": "papers",
       "sourceId": "arxiv_ai",
       "sourceName": "arXiv cs.AI",
-      "title": "How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration",
-      "summary": "Language model services can retry difficult requests with a larger model. Because a retry can spoil a correct answer, the service must decide how far to proceed down a ranked list. Operators often compare spending caps and prices before committing, yet a risk guarantee for each…",
-      "url": "https://arxiv.org/abs/2612.49050",
-      "arxivId": "2612.49050",
-      "arxivUrl": "https://arxiv.org/abs/2612.49050",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.49050",
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "summary": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the chan…",
+      "url": "https://arxiv.org/abs/2612.51103",
+      "arxivId": "2612.51103",
+      "arxivUrl": "https://arxiv.org/abs/2612.51103",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.51103",
       "githubUrl": null,
       "upvotes": null,
       "readTime": null,
@@ -580,7 +476,27 @@
         "cs.AI",
         "一手预印本"
       ],
-      "publishedAt": "2026-12-30T18:30:47Z"
+      "publishedAt": "2026-12-31T18:36:50Z"
+    },
+    {
+      "id": "arxiv-2612.51092",
+      "section": "papers",
+      "sourceId": "arxiv_ai",
+      "sourceName": "arXiv cs.AI",
+      "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "summary": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Grap…",
+      "url": "https://arxiv.org/abs/2612.51092",
+      "arxivId": "2612.51092",
+      "arxivUrl": "https://arxiv.org/abs/2612.51092",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.51092",
+      "githubUrl": null,
+      "upvotes": null,
+      "readTime": null,
+      "tags": [
+        "cs.AI",
+        "一手预印本"
+      ],
+      "publishedAt": "2026-12-31T18:31:18Z"
     }
   ]
 }
