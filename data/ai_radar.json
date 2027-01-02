@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2027-01-01T20:19:50Z",
+  "updatedAt": "2027-01-02T06:57:52Z",
   "total": 20,
   "sources": [
     {
@@ -91,47 +91,6 @@
   ],
   "items": [
     {
-      "id": "hf-2612.47164",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "summary": "A compact 9B vision-language model trained in simulation achieves high robot-control success by remembering, reasoning, and acting via Adaptive Keypose while using far less training compute than PEAR.",
-      "url": "https://huggingface.co/papers/2612.47164",
-      "arxivId": "2612.47164",
-      "arxivUrl": "https://arxiv.org/abs/2612.47164",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47164",
-      "githubUrl": "https://github.com/worv-ai/WoRV-0",
-      "upvotes": 111,
-      "readTime": null,
-      "tags": [
-        "vision-language models",
-        "robot control VLMs",
-        "open-weight VLMs",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-28T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.48994",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Omni Agents' Last Exam",
-      "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on au…",
-      "url": "https://huggingface.co/papers/2612.48994",
-      "arxivId": "2612.48994",
-      "arxivUrl": "https://arxiv.org/abs/2612.48994",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48994",
-      "githubUrl": "https://github.com/NJU-LINK/OmniALE",
-      "upvotes": 96,
-      "readTime": null,
-      "tags": [
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-29T19:00:00Z"
-    },
-    {
       "id": "hf-2612.48821",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -143,7 +102,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.48821",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48821",
       "githubUrl": "https://github.com/Accio-org/SkyCUA",
-      "upvotes": 61,
+      "upvotes": 96,
       "readTime": null,
       "tags": [
         "开源代码"
@@ -170,6 +129,25 @@
       "publishedAt": "2026-12-29T19:00:00Z"
     },
     {
+      "id": "hf-2612.39189",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a…",
+      "url": "https://huggingface.co/papers/2612.39189",
+      "arxivId": "2612.39189",
+      "arxivUrl": "https://arxiv.org/abs/2612.39189",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.39189",
+      "githubUrl": "https://github.com/Violet24K/MetaEnv",
+      "upvotes": 46,
+      "readTime": null,
+      "tags": [
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-22T19:00:00Z"
+    },
+    {
       "id": "hf-2612.51192",
       "section": "papers",
       "sourceId": "hf_papers",
@@ -181,12 +159,52 @@
       "arxivUrl": "https://arxiv.org/abs/2612.51192",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.51192",
       "githubUrl": "https://github.com/jyzhang1208/DreamOne",
-      "upvotes": 30,
+      "upvotes": 37,
       "readTime": null,
       "tags": [
         "world-action models",
         "WAMs",
         "video generation",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-30T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.48539",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "summary": "A framework improves open-weight vision-language models' indoor scene reconstruction by using a dedicated 3D object model for posed meshes and a coding agent for the remaining scene elements, yielding better rendering and depth accuracy.",
+      "url": "https://huggingface.co/papers/2612.48539",
+      "arxivId": "2612.48539",
+      "arxivUrl": "https://arxiv.org/abs/2612.48539",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48539",
+      "githubUrl": null,
+      "upvotes": 32,
+      "readTime": null,
+      "tags": [
+        "vision-language models (VLMs)",
+        "open-weight VLMs",
+        "coding agents"
+      ],
+      "publishedAt": "2026-12-29T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.49973",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Object…",
+      "url": "https://huggingface.co/papers/2612.49973",
+      "arxivId": "2612.49973",
+      "arxivUrl": "https://arxiv.org/abs/2612.49973",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.49973",
+      "githubUrl": "https://github.com/SlowGuess/Abforge",
+      "upvotes": 28,
+      "readTime": null,
+      "tags": [
         "开源代码"
       ],
       "publishedAt": "2026-12-30T19:00:00Z"
@@ -225,7 +243,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.44359",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.44359",
       "githubUrl": "https://github.com/NJUNLP/webProgramBench",
-      "upvotes": 21,
+      "upvotes": 23,
       "readTime": null,
       "tags": [
         "coding agents",
@@ -247,7 +265,7 @@
       "arxivUrl": "https://arxiv.org/abs/2612.51119",
       "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.51119",
       "githubUrl": null,
-      "upvotes": 20,
+      "upvotes": 22,
       "readTime": null,
       "tags": [
         "vision-language-action (VLA) policy",
@@ -255,47 +273,6 @@
         "proactive takeover"
       ],
       "publishedAt": "2026-12-30T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.47616",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
-      "summary": "A generative line-art inbetweening framework predicts endpoint-constrained sparse point trajectories and uses motion sparse attention to preserve stroke continuity while reducing computation.",
-      "url": "https://huggingface.co/papers/2612.47616",
-      "arxivId": "2612.47616",
-      "arxivUrl": "https://arxiv.org/abs/2612.47616",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.47616",
-      "githubUrl": "https://github.com/YinHan-Zhang/SketchIn-between",
-      "upvotes": 19,
-      "readTime": null,
-      "tags": [
-        "generative line-art inbetweening",
-        "video synthesis objective",
-        "sparse point trajectory predictor",
-        "开源代码"
-      ],
-      "publishedAt": "2026-12-29T19:00:00Z"
-    },
-    {
-      "id": "hf-2612.48731",
-      "section": "papers",
-      "sourceId": "hf_papers",
-      "sourceName": "HF Papers",
-      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
-      "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical inte…",
-      "url": "https://huggingface.co/papers/2612.48731",
-      "arxivId": "2612.48731",
-      "arxivUrl": "https://arxiv.org/abs/2612.48731",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48731",
-      "githubUrl": null,
-      "upvotes": 15,
-      "readTime": null,
-      "tags": [
-        "热门论文"
-      ],
-      "publishedAt": "2026-12-29T19:00:00Z"
     },
     {
       "id": "hf-2612.47935",
@@ -317,25 +294,48 @@
       "publishedAt": "2026-12-29T19:00:00Z"
     },
     {
-      "id": "hf-2612.46912",
+      "id": "hf-2612.49296",
       "section": "papers",
       "sourceId": "hf_papers",
       "sourceName": "HF Papers",
-      "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
-      "summary": "StreamingR2V enables open-ended reference-to-video generation with dynamic reference addition/removal by using a reference reflective value gate and a virtual rollout error chain to improve long-term consistency and interaction compliance.",
-      "url": "https://huggingface.co/papers/2612.46912",
-      "arxivId": "2612.46912",
-      "arxivUrl": "https://arxiv.org/abs/2612.46912",
-      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.46912",
-      "githubUrl": null,
-      "upvotes": 10,
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "summary": "A historical regularization method that randomly resamples masks per denoising step and applies unbiased dropout to historical values improves long-horizon autoregressive video generation by making models robust to incomplete history and enabling faster inference.",
+      "url": "https://huggingface.co/papers/2612.49296",
+      "arxivId": "2612.49296",
+      "arxivUrl": "https://arxiv.org/abs/2612.49296",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.49296",
+      "githubUrl": "https://github.com/Zanue/Dropout-Forcing",
+      "upvotes": 9,
       "readTime": null,
       "tags": [
-        "Reference-to-Video (R2V) generation",
-        "Streaming Reference-to-Video (SR2V)",
-        "StreamingR2V"
+        "autoregressive video generators",
+        "temporal continuity",
+        "cached history",
+        "开源代码"
       ],
-      "publishedAt": "2026-12-28T19:00:00Z"
+      "publishedAt": "2026-12-29T19:00:00Z"
+    },
+    {
+      "id": "hf-2612.48314",
+      "section": "papers",
+      "sourceId": "hf_papers",
+      "sourceName": "HF Papers",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "summary": "UniPR expresses omni-modal content as a shared executable program with declarative and realization layers, enabling training-free understanding and generation to remain semantically aligned across modalities, turns, inputs, and time.",
+      "url": "https://huggingface.co/papers/2612.48314",
+      "arxivId": "2612.48314",
+      "arxivUrl": "https://arxiv.org/abs/2612.48314",
+      "alphaXivUrl": "https://www.alphaxiv.org/abs/2612.48314",
+      "githubUrl": "https://github.com/Omni-Galaxies/UniPR",
+      "upvotes": 9,
+      "readTime": null,
+      "tags": [
+        "multimodal large language models",
+        "omni-modality",
+        "unified programmatic representation",
+        "开源代码"
+      ],
+      "publishedAt": "2026-12-29T19:00:00Z"
     },
     {
       "id": "arxiv-2612.51184",
